@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integrador transversal · Repaso C2 · Anatomía Patológica UBB</title>
+<meta name="description" content="Treinta preguntas que cruzan los 16 capítulos: el mismo proceso en órganos distintos.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Integrador transversal · Repaso C2 · Anatomía Patológica UBB">
+<meta property="og:description" content="Treinta preguntas que cruzan los 16 capítulos: el mismo proceso en órganos distintos.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.qa{border-left:3px solid #7f1d1d;padding:.1rem 0 .1rem 1rem;margin:1.4rem 0 .2rem}
+.qa p{margin:.2rem 0}
+.qa strong:first-child{color:#7f1d1d}
+[data-theme="dark"] .qa strong:first-child{color:#e8a5a5}
+.qa + blockquote{margin:.2rem 0 1.5rem 1rem;border-left:2px solid var(--line);color:var(--muted);font-size:.92rem}
+.qa + blockquote p{margin:.2rem 0}
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem}
+.rep-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;background:var(--surface)}
+.rep-grid a:hover{border-color:#7f1d1d}
+.rep-grid .n{font-family:var(--font-mono,monospace);font-size:.8rem;color:var(--muted)}
+.rep-grid h3{margin:.15rem 0 .3rem;font-size:1rem}
+.rep-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Repaso general</p>
+    <h1>Integrador transversal</h1>
+    <p class="lede">Treinta preguntas que cruzan los 16 capítulos: el mismo proceso en órganos distintos.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>30</strong></div><div><span>Ejes</span><strong>6</strong></div><div><span>Capítulos</span><strong>16</strong></div><div><span>Fuente</span><strong>cruce de los 16 temas</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-alcance">Alcance</a></li>
+        <li><a href="#sec-02-1-adaptacion-y-lesion-celular">1. Adaptación y lesión celular</a></li>
+        <li><a href="#sec-03-2-inflamacion-y-reparacion">2. Inflamación y reparación</a></li>
+        <li><a href="#sec-04-3-hemodinamia">3. Hemodinamia</a></li>
+        <li><a href="#sec-05-4-neoplasia">4. Neoplasia</a></li>
+        <li><a href="#sec-06-5-inmunidad-y-genetica">5. Inmunidad y genética</a></li>
+        <li><a href="#sec-07-6-infeccion">6. Infección</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html">Repaso C2</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-alcance" class="card">
+<div class="section-kicker"><span class="n">01</span> Alcance</div>
+<h2>Alcance</h2>
+<blockquote>
+<p>Cruce de los 16 capítulos de repaso (11 a 26). Treinta preguntas que comparan el mismo proceso en órganos distintos. Todo el contenido proviene de los archivos de repaso por capítulo; cada cita conserva la fuente original de ese archivo (diapositiva de clase o página del libro). Sin casos clínicos, tratamiento, tamizaje ni epidemiología.</p>
+</blockquote>
+</section><section id="sec-02-1-adaptacion-y-lesion-celular" class="card">
+<div class="section-kicker"><span class="n">02</span> 1. Adaptación y lesión celular</div>
+<h2>1. Adaptación y lesión celular</h2>
+<div class="qa"><p><strong>1. ¿Qué diferencia hay entre hipertrofia e hiperplasia, y qué respuesta da el corazón frente a la tiroides?</strong> La hipertrofia aumenta el tamaño de la célula; la hiperplasia aumenta su número. El corazón responde a la sobrecarga de presión con hipertrofia del miocardiocito: primero crece el diámetro transversal y después el tamaño celular y nuclear, con fibrosis intersticial y perivascular; el ventrículo izquierdo se hace concéntrico, la pared supera 2,0 cm y el corazón puede pesar más de 500 g sin dilatación inicial <span class="cite">cap 12, diapo 58</span>. La tiroides responde al déficit de yodo con hiperplasia: baja T4/T3, sube la TSH y la glándula aumenta su masa funcional, con una fase hiperplásica de epitelio cilíndrico apiñado que luego involuciona a epitelio aplanado con coloide abundante <span class="cite">cap 24, p. 1082-1084</span>. El contraste es el tejido: el material describe hipertrofia en el miocardio y no hiperplasia; en la tiroides describe proliferación celular. El bocio puede volverse multinodular por hemorragia, fibrosis, calcificación y quistes por sobrecarga física <span class="cite">cap 24, p. 1082-1084</span>.</p></div>
+<blockquote>
+<p>Error típico: decir que el corazón hipertrofiado "tiene más células". La respuesta cardíaca descrita es de tamaño celular; la hiperplasia es la respuesta tiroidea.</p>
+</blockquote>
+<div class="qa"><p><strong>2. ¿Qué es la metaplasia y por qué dos metaplasias del mismo nombre tienen riesgos opuestos?</strong> La metaplasia es la sustitución de un epitelio maduro por otro, y su riesgo depende del epitelio y del contexto, no del nombre. En el esófago distal, el reflujo produce el esófago de Barrett: metaplasia columnar con células caliciformes que asciende desde la unión gastroesofágica y alterna con mucosa escamosa residual; de ahí nace el adenocarcinoma esofágico distal, mientras el epidermoide predomina en el tercio medio <span class="cite">cap 17, diapo 9-12</span>. En el páncreas crónico, el epitelio ductal se vuelve atrófico, hiperplásico o metaplásico escamoso dentro de la fibrosis, sin que el material le atribuya una neoplasia propia <span class="cite">cap 19, diapo 10-11</span>. En la mama, la metaplasia apocrina es un hallazgo del quiste y no una lesión de riesgo: el grupo no proliferativo tiene riesgo relativo 1,0 <span class="cite">cap 23, p. 1042, 1045</span>. La diferencia está en la célula que reemplaza y en la lesión que la acompaña.</p></div>
+<blockquote>
+<p>Error típico: igualar metaplasia con premalignez. Barrett es premaligno para adenocarcinoma; la apocrina del quiste mamario no confiere riesgo.</p>
+</blockquote>
+<div class="qa"><p><strong>3. ¿Qué separa una hiperplasia reactiva de una neoplasia que la imita, en el ganglio y en el endometrio?</strong> La hiperplasia reactiva conserva la arquitectura del órgano; la neoplasia la borra. En el ganglio, la hiperplasia folicular muestra folículos polarizados con zona oscura de centroblastos y clara de centrocitos, collar del manto y macrófagos de cuerpo tingible, y conserva zonas de linfocitos T y sinusoides; BCL2 se tiñe en el manto pero no en los linfocitos B centrofoliculares, mientras el linfoma folicular tiñe BCL2 intensamente en todo el folículo <span class="cite">cap 13, diapo 13, 36</span>. En el endometrio, la hiperplasia típica aumenta la relación glándulas/estroma con glándulas de tamaño y forma variables y estroma interpuesto conservado; la atípica , neoplasia intraepitelial endometrial, muestra glándulas adosadas y ramificadas con atipia nuclear, pierde la orientación perpendicular a la membrana basal y se solapa con el adenocarcinoma bien diferenciado <span class="cite">cap 22, diapo 34-36</span>. En ambos órganos el discriminador es el mismo: lo reactivo conserva el armazón y lo neoplásico lo sustituye con atipia.</p></div>
+<blockquote>
+<p>Error típico: usar el tamaño del folículo o el grosor endometrial como criterio. Lo que decide es la arquitectura y la atipia.</p>
+</blockquote>
+<div class="qa"><p><strong>4. ¿Dónde termina la displasia y empieza el carcinoma en cérvix, colon y boca?</strong> La displasia es atipia nuclear y arquitectural que todavía no atraviesa una frontera anatómica; la frontera cambia con el órgano. En el cérvix, la lesión es LSIL si las células inmaduras quedan en el tercio inferior y HSIL si ocupan los dos tercios superiores, y se vuelve carcinoma invasivo cuando el epitelio maligno atraviesa la membrana basal <span class="cite">cap 22, diapo 19-23</span>. En el colon, el adenoma se define por displasia epitelial con hipercromatismo, alargamiento y estratificación nuclear; el carcinoma sigue siendo intramucoso mientras las células displásicas no pasan la muscular de la mucosa, y como la mucosa colónica no tiene vasos linfáticos funcionales casi no metastatiza; al atravesarla es adenocarcinoma invasivo <span class="cite">cap 17, diapo 89-90</span>. En la boca, la leucoplasia va de hiperqueratosis sobre epitelio ordenado a displasia marcada o carcinoma in situ, la eritroplasia muestra displasia grave o carcinoma in situ en casi el 90%, y el carcinoma epidermoide queratinizante puede progresar por displasia de espesor total antes de infiltrar, aunque el carcinoma in situ no siempre precede a la invasión, a diferencia del cérvix <span class="cite">cap 16, diapo 11-12, 18</span>. La regla: displasia es un diagnóstico citoarquitectural; invasión es un diagnóstico topográfico.</p></div>
+<blockquote>
+<p>Error típico: llamar invasivo a un HSIL, a un carcinoma intramucoso o a un adenocarcinoma in situ. Mientras la frontera esté intacta, no lo son.</p>
+</blockquote>
+<div class="qa"><p><strong>5. ¿Qué lesiones del hígado y del páncreas son reversibles y en qué punto dejan de serlo?</strong> La lesión celular reversible conserva el armazón del órgano; la irreversible lo remodela. En el hígado, la esteatosis macrovesicular es la forma temprana y reversible del daño alcohólico, mientras la fibrosis perivenular en alambre de gallinero progresa a fibrosis portal, puentes y cirrosis micronodular, que es la parte que ya no revierte <span class="cite">cap 18, diapo 31-34</span>. En el páncreas, la pancreatitis aguda se define por lesión e inflamación reversibles por activación enzimática inapropiada, con edema, necrosis grasa y autodigestión; la crónica es inflamación prolongada con destrucción irreversible del parénquima exocrino, fibrosis y pérdida acinar, con islotes conservados hasta fases avanzadas <span class="cite">cap 19, diapo 3, 9-11</span>. El criterio común no es el agente sino el tejido que queda: grasa y edema se reabsorben; fibrosis, pérdida de ácinos y nódulos regenerativos no.</p></div>
+<blockquote>
+<p>Error típico: tratar la esteatosis como irreversible, o la pancreatitis crónica como una pancreatitis aguda que duró más.</p>
+</blockquote>
+
+</section><section id="sec-03-2-inflamacion-y-reparacion" class="card">
+<div class="section-kicker"><span class="n">03</span> 2. Inflamación y reparación</div>
+<h2>2. Inflamación y reparación</h2>
+<div class="qa"><p><strong>6. ¿Qué criterio convierte una inflamación en crónica en el apéndice, el hígado y la vesícula?</strong> El criterio de cronicidad no es el tiempo sino la composición y la fibrosis. En el apéndice, la apendicitis aguda se define por infiltración de neutrófilos en la muscular propia; los neutrófilos mucosos y la úlcera mucosa focal no son específicos <span class="cite">cap 17, diapo 98</span>. En el hígado, la hepatitis crónica exige infiltrado linfocítico portal con fibrosis: hepatitis de interfase, fibrosis portal y periportal, tabiques y fibrosis en puente; sin fibrosis es hepatitis aguda, aunque el infiltrado ya sea linfocitario <span class="cite">cap 18, diapo 16-18</span>. En la vesícula, la colecistitis crónica muestra infiltrado mononuclear, fibrosis y criptas de epitelio enterradas en la pared (senos de Rokitansky-Aschoff) <span class="cite">cap 18, diapo 110-111</span>. Así, agudo se reconoce por el neutrófilo y su profundidad; crónico, por el mononuclear más la fibrosis y la remodelación.</p></div>
+<blockquote>
+<p>Error típico: llamar crónica a cualquier inflamación mononuclear sin fibrosis, o aceptar neutrófilos sólo mucosos como apendicitis.</p>
+</blockquote>
+<div class="qa"><p><strong>7. ¿Todo granuloma es tuberculoso? Compare sarcoidosis, Crohn y tiroiditis de De Quervain.</strong> El granuloma es un patrón de inflamación , macrófagos epitelioides y células gigantes, no un diagnóstico de tuberculosis. En el pulmón, la sarcoidosis muestra granulomas no necrosantes bien formados de macrófagos epitelioides con células gigantes; la necrosis central es poco frecuente y puede haber cuerpos de Schaumann y asteroides <span class="cite">cap 15, diapo 68, 72</span>. En el intestino, el Crohn forma granulomas no necrosantes en alrededor de un tercio de los casos, junto con inflamación transparietal, úlceras profundas en puñalada, fístulas y fibrosis <span class="cite">cap 17, diapo 66-69</span>. En la tiroides, la tiroiditis granulomatosa de De Quervain destruye folículos con células gigantes multinucleadas que engloban coloide, es postvírica y autolimitada <span class="cite">cap 24, p. 1078-1081</span>. La histoplasmosis agrega un cuarto patrón: granulomas laminados con levaduras que llenan los fagocitos <span class="cite">cap 15, diapo 113</span>. Lo que separa a estos granulomas es la necrosis central, el agente y el órgano, no la presencia de células gigantes.</p></div>
+<blockquote>
+<p>Error típico: exigir necrosis central para llamar granuloma, o llamar tuberculosis a todo granuloma pulmonar.</p>
+</blockquote>
+<div class="qa"><p><strong>8. ¿La fibrosis respeta la arquitectura? Compare hígado, pulmón y páncreas.</strong> La fibrosis es el mismo depósito de colágeno con destinos arquitecturales distintos. En el hígado avanza de portal a periportal, a puentes y a cirrosis: nódulos rodeados por bandas fibrosas, superficie irregular y derivación portosistémica <span class="cite">cap 18, diapo 5-6</span>. En el pulmón, la neumonía intersticial habitual da fibrosis subpleural y de predominio inferior, focos fibroblásticos junto a lesiones antiguas y espacios quísticos revestidos por neumocitos de tipo II , panal de abeja, con destrucción de la arquitectura <span class="cite">cap 15, diapo 39</span>. En el páncreas, la pancreatitis crónica deja fibrosis, atrofia y pérdida acinar con dilatación ductal variable, pero los islotes suelen conservarse inmersos en la esclerosis <span class="cite">cap 19, diapo 10-11</span>. La comparación obliga a separar fibrosis que reemplaza un lobulillo de fibrosis que sólo aisla una estructura: el islote pancreático sobrevive donde el alvéolo y el lobulillo hepático no.</p></div>
+<blockquote>
+<p>Error típico: usar cirrosis como sinónimo de fibrosis, o creer que toda fibrosis pulmonar es neumonía intersticial habitual.</p>
+</blockquote>
+<div class="qa"><p><strong>9. ¿Qué tres cicatrices estrechan un lumen y cómo se reconoce cada una?</strong> Una cicatriz estenosa es colágeno que se retrae y fusiona, y su efecto depende de la geometría del lumen. En el estómago, la úlcera péptica crónica tiene base de restos fibrinoides, neutrófilos, tejido de granulación y cicatriz colágena; sus márgenes quedan al mismo nivel que la mucosa, a diferencia del carcinoma <span class="cite">cap 17, diapo 22</span>. En la mitral, la cardiopatía reumática crónica engruesa las valvas, fusiona las comisuras y acorta y fusiona las cuerdas; la estenosis adopta forma en boca de pez, con dilatación auricular izquierda, trombos murales e hipertrofia derecha, y el ventrículo izquierdo suele conservarse <span class="cite">cap 12, diapo 76-77, 93</span>. En la trompa, la salpingitis crónica cicatriza y fusiona los pliegues en espacios seudoglandulares, y esas cicatrices dejan infertilidad o embarazo ectópico tubárico <span class="cite">cap 22, diapo 6</span>. En los tres, la estenosis es secuela de una inflamación previa, no actividad inflamatoria actual.</p></div>
+<blockquote>
+<p>Error típico: leer la estenosis mitral en boca de pez como carditis activa; los cuerpos de Aschoff casi nunca se ven en la enfermedad crónica.</p>
+</blockquote>
+<div class="qa"><p><strong>10. ¿Dónde aparece tejido de granulación y en qué se distingue de una fibrosis ya establecida?</strong> El tejido de granulación es transitorio: capilares, fibroblastos, inflamación y matriz laxa que después madura a colágeno denso. En la endocarditis subaguda aparece en la base de la vegetación, sobre una válvula anómala, como parte de una lesión indolente y poco destructiva <span class="cite">cap 12, diapo 83</span>. En el páncreas, el seudoquiste se forma cuando la necrosis grasa es tabicada por fibrosis y tejido de granulación; su pared no tiene revestimiento epitelial verdadero, y por eso es seudoquiste <span class="cite">cap 19, diapo 12-14</span>. En el hueso, el procallo o callo blando ancla la fractura pero no soporta peso; luego la osificación endocondral del fibrocartílago forma el callo óseo, que se remodela a hueso laminar <span class="cite">cap 26, p. 1183-1185</span>. En el pulmón, la fase proliferativa del SDRA muestra proliferación de neumocitos de tipo II y tejido de granulación antes de la fibrosis tardía <span class="cite">cap 15, diapo 10</span>. La diferencia con la fibrosis establecida es el contenido vascular y celular, no el color.</p></div>
+<blockquote>
+<p>Error típico: llamar quiste verdadero al seudoquiste pancreático porque tiene pared; le falta epitelio.</p>
+</blockquote>
+
+</section><section id="sec-04-3-hemodinamia" class="card">
+<div class="section-kicker"><span class="n">04</span> 3. Hemodinamia</div>
+<h2>3. Hemodinamia</h2>
+<div class="qa"><p><strong>11. ¿Qué mecanismo produce edema en el pulmón, el riñón y el hígado?</strong> El edema es el mismo signo con tres mecanismos: presión hidrostática, presión oncótica y permeabilidad. En el pulmón, el edema hemodinámico sube la presión hidrostática por insuficiencia cardíaca izquierda, sobrecarga de volumen u obstrucción venosa pulmonar, o baja la presión oncótica por hipoalbuminemia; deja capilares ingurgitados y trasudado intraalveolar rosado pálido con macrófagos cargados de hemosiderina. El edema por lesión de la pared alveolar , neumonía, humo, aspiración, sepsis, pancreatitis, produce exudado rico en proteínas y es la puerta del SDRA <span class="cite">cap 15, diapo 4-6</span>. En el riñón, el síndrome nefrótico pierde proteína con proteinuria sobre 3,5 g/día, hipoalbuminemia, hiperlipidemia y lipiduria, y el edema es oncótico <span class="cite">cap 20, diapo 5-6</span>. En el hígado, la ascitis es una de las cuatro consecuencias de la hipertensión portal, junto con encefalopatía, derivaciones portosistémicas y esplenomegalia congestiva <span class="cite">cap 18, diapo 10</span>. El mismo signo puede originarse en el pulmón, el glomérulo o la porta.</p></div>
+<blockquote>
+<p>Error típico: tratar todo edema como cardiogénico; el grupo por lesión de pared alveolar es el que da exudado proteico.</p>
+</blockquote>
+<div class="qa"><p><strong>12. ¿De dónde sale el trombo y a dónde va? Compare el mural cardíaco, el venoso profundo y el de la placa.</strong> El trombo se forma donde hay estasis, lesión endotelial o flujo turbulento, y su destino lo fija el circuito. En el corazón, la estenosis mitral dilata la aurícula izquierda y favorece trombos murales; la miocardiopatía dilatada también los produce en las cavidades dilatadas <span class="cite">cap 12, diapo 76-77, 95-96</span>. En la pared vascular, la placa vulnerable se rompe o erosiona, expone sustancias trombógenas y produce trombosis con oclusión parcial o completa; el trombo puede organizarse e incorporarse a la placa <span class="cite">cap 11, diapo 39-42</span>. En el sistema venoso, la estasis de un lecho dilatado favorece trombosis <span class="cite">cap 11, diapo 3</span>, y prácticamente todos los trombos de las arterias pulmonares grandes son embólicos, originados en las venas profundas distales de la pierna <span class="cite">cap 15, diapo 83, 87</span>. El trombo cardíaco y el arterial van al circuito sistémico; el venoso va al pulmón.</p></div>
+<blockquote>
+<p>Error típico: creer que el trombo pulmonar nace en la arteria pulmonar. Casi siempre llegó desde la pierna.</p>
+</blockquote>
+<div class="qa"><p><strong>13. ¿Todo émbolo infarta? Compare el pulmón, la válvula infectada y la placa.</strong> El émbolo no siempre infarta: depende de la circulación de reserva del órgano y de la carga bacteriana. En el pulmón, si la función cardiovascular es adecuada, las arterias bronquiales mantienen el parénquima y no hay infarto; cuando está comprometida, el infarto es hemorrágico, rojo-azulado, en cuña con el vértice hacia el hilio, más frecuente en lóbulos inferiores y a menudo múltiple. Un émbolo infectado produce infarto séptico y absceso <span class="cite">cap 15, diapo 84</span>. En la endocarditis, la vegetación friable emboliza y da abscesos, infartos sépticos o aneurismas micóticos <span class="cite">cap 12, diapo 79</span>. En la placa ateroesclerótica, la complicación incluye ateroembolia con microémbolos de residuos <span class="cite">cap 11, diapo 39-42</span>. Tres émbolos, tres lesiones: infarto hemorrágico, absceso y microémbolo.</p></div>
+<blockquote>
+<p>Error típico: esperar infarto en toda embolia pulmonar. La mayoría de los émbolos son clínicamente silentes.</p>
+</blockquote>
+<div class="qa"><p><strong>14. ¿Por qué el infarto pulmonar y el intestinal comparten color pero no forma?</strong> El infarto pulmonar y el intestinal comparten el color hemorrágico, pero no la forma ni la capa que destruyen. En el pulmón es rojo-azulado al inicio, en cuña con el vértice hacia el hilio, más frecuente en lóbulos inferiores y a menudo múltiple; la hemosiderina lo torna pardo-rojizo y la fibrosis lo convierte en cicatriz <span class="cite">cap 15, diapo 84</span>. En el intestino, las lesiones son segmentarias, con mucosa hemorrágica y ulcerada y edema de la pared; el infarto transparietal por obstrucción arterial aguda tiene límite neto y congestión rojo-púrpura, y en 1-4 días aparece necrosis coagulativa de la muscular propia con riesgo de perforación. La trombosis venosa da una transición menos brusca pero el mismo resultado final <span class="cite">cap 17, diapo 50-51</span>. El pulmón adopta la forma en cuña del territorio arterial; el intestino, la del segmento, y la necrosis de la muscular es la que abre la puerta a la perforación.</p></div>
+<blockquote>
+<p>Error típico: leer el color rojo como hemorragia activa. En el pulmón el rojo inicial es congestión hemorrágica del infarto.</p>
+</blockquote>
+<div class="qa"><p><strong>15. ¿Cómo se distingue el sangrado de la CID del de la plaqueta y del del factor?</strong> La CID es trombosis y hemorragia por el mismo mecanismo: consumo. La activación excesiva de la coagulación forma trombos en la microvasculatura, que ocluyen y consumen factores y plaquetas; la plasmina activada genera productos de degradación de la fibrina que inhiben la trombina, la agregación plaquetaria y la polimerización de la fibrina. De ahí salen a la vez daño isquémico, anemia hemolítica microangiopática y hemorragia por consumo <span class="cite">cap 14, diapo 59-60</span>. Se desencadena por liberación de factor tisular o procoagulantes y por lesión endotelial extensa, con sepsis, traumatismos graves, cánceres y complicaciones obstétricas como causas habituales <span class="cite">cap 14, diapo 63</span>; la sepsis es también desencadenante del SDRA <span class="cite">cap 15, diapo 8</span>. El patrón hemorrágico separa las diátesis: la plaquetaria es mucocutánea y petequial; la de factor, como la hemofilia, es profunda en tejidos blandos y articulaciones con TTP prolongado <span class="cite">cap 14, diapo 63</span>. La preeclampsia muestra trombos de fibrina focales en capilares hepáticos y glomerulares dentro de una disfunción endotelial sistémica <span class="cite">cap 22, diapo 86</span>; la CID, en cambio, es la que consume factores y plaquetas y por eso sangra <span class="cite">cap 14, diapo 59-60</span>.</p></div>
+<blockquote>
+<p>Error típico: elegir entre trombosis o hemorragia. La CID es las dos, por el mismo consumo.</p>
+</blockquote>
+
+</section><section id="sec-05-4-neoplasia" class="card">
+<div class="section-kicker"><span class="n">05</span> 4. Neoplasia</div>
+<h2>4. Neoplasia</h2>
+<div class="qa"><p><strong>16. ¿Cuándo la benignidad no se decide por la citología? Compare timo, tiroides y próstata.</strong> La benignidad se decide por arquitectura e invasión, no por la citología. En el timo, el timoma se clasifica en citológicamente benigno y no invasivo, citológicamente benigno pero invasivo o metastásico, y citológicamente maligno; el timoma maligno de tipo I es citológicamente idéntico al benigno cortical y lo define el comportamiento invasor <span class="cite">cap 13, diapo 97-99</span>. En la tiroides, el adenoma folicular se separa del carcinoma folicular sólo por la cápsula intacta frente a invasión capsular o vascular demostrada; ni la atipia ni el tamaño diagnostican carcinoma <span class="cite">cap 24, p. 1085-1092</span>. En la próstata, la hiperplasia benigna tiene dos capas , secretora cilíndrica y basal cúbica o aplanada, y el adenocarcinoma acinar tiene una sola capa sin células basales, demostrable por inmunohistoquímica con AMACR potenciado <span class="cite">cap 21, diapo 43-48</span>. Un tumor de aspecto benigno puede invadir; un epitelio de aspecto ordenado puede haber perdido la capa basal.</p></div>
+<blockquote>
+<p>Error típico: graduar el timoma por atipia citológica, o diagnosticar carcinoma folicular por atipia o tamaño.</p>
+</blockquote>
+<div class="qa"><p><strong>17. ¿Qué frontera anatómica define la invasión en cérvix, colon, mama y pulmón?</strong> Invasión significa atravesar una frontera anatómica concreta, y cada órgano tiene la suya:</p></div>
+<div class="table-wrap" role="region" aria-label="Tabla: 4. Neoplasia" tabindex="0"><table>
+<thead>
+<tr>
+<th>Órgano</th>
+<th>Frontera</th>
+<th>Lesión preinvasora</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cérvix</td>
+<td>membrana basal</td>
+<td>HSIL / CIN III</td>
+</tr>
+<tr>
+<td>Colon</td>
+<td>muscular de la mucosa</td>
+<td>carcinoma intramucoso</td>
+</tr>
+<tr>
+<td>Mama</td>
+<td>membrana basal con mioepitelio</td>
+<td>CDIS</td>
+</tr>
+<tr>
+<td>Pulmón</td>
+<td>estroma alveolar</td>
+<td>adenocarcinoma in situ, ≤3 cm, lepídico puro</td>
+</tr>
+</tbody>
+</table></div>
+<p>En el cérvix, el carcinoma invasivo aparece cuando el epitelio maligno atraviesa la membrana basal <span class="cite">cap 22, diapo 22-23</span>. En el colon, mientras las células displásicas no pasan la muscular de la mucosa el carcinoma es intramucoso, y como la mucosa no tiene vasos linfáticos funcionales casi no metastatiza; al atravesarla, incluido el tallo submucoso, es adenocarcinoma invasivo <span class="cite">cap 17, diapo 90</span>. En la mama, el CDIS queda encerrado por la membrana basal con células mioepiteliales conservadas aunque reducidas <span class="cite">cap 23, p. 1053-1055</span>. En el pulmón, el adenocarcinoma in situ mide 3 cm o menos, tiene crecimiento lepídico puro y no invade el estroma <span class="cite">cap 15, diapo 127</span>. El urinario añade un caso aparte: el CIS es plano, de alto grado y sin papilas, y todavía no es infiltrante <span class="cite">cap 21, diapo 15-16</span>.</p>
+<blockquote>
+<p>Error típico: llamar invasivo a un HSIL, a un carcinoma intramucoso o a un adenocarcinoma in situ.</p>
+</blockquote>
+<div class="qa"><p><strong>18. ¿Qué mide el grado tumoral y cuándo no predice el comportamiento?</strong> El grado mide diferenciación y arquitectura, y su valor pronóstico depende de que la biología del tumor acompañe esos rasgos. En la mama, Nottingham suma formación de túbulos, pleomorfismo nuclear y tasa mitótica: grado I tubular o cribiforme con núcleos uniformes y mitosis escasas; grado III sábanas sólidas, pleomorfismo y necrosis <span class="cite">cap 23, p. 1055-1056</span>. En la próstata, Gleason es puramente arquitectural: patrones 1-3 son glándulas discretas bien formadas, el 4 son glándulas cribiformes, mal formadas o fusionadas, y el 5 son láminas, cordones, células aisladas, nidos sólidos o necrosis sin glándulas identificables <span class="cite">cap 21, diapo 52-55</span>. En la boca, en cambio, el grado de diferenciación dado por la queratinización no se correlaciona con el comportamiento ni con la velocidad de crecimiento <span class="cite">cap 16, diapo 18</span>. En los sarcomas de partes blandas, el grado es la diferenciación y el estadio suma tamaño y profundidad <span class="cite">cap 26, p. 1208-1215</span>. El grado es una propiedad histológica; el pronóstico es una propiedad biológica, y no siempre coinciden.</p></div>
+<blockquote>
+<p>Error típico: graduar sólo por el pleomorfismo en mama, o usar el grado oral como pronóstico.</p>
+</blockquote>
+<div class="qa"><p><strong>19. ¿Qué vía de diseminación elige cada tumor y qué dato histológico la anuncia?</strong> Cada tumor elige una vía y deja una huella distinta. En la tiroides, el papilar disemina por vía linfática y da metástasis cervicales que no cambian el pronóstico; el folicular disemina por vía hematógena a hueso, pulmón e hígado, con ganglios habitualmente libres; se separan por núcleos en vidrio esmerilado y psamoma frente a invasión capsular o vascular <span class="cite">cap 24, p. 1085-1092</span>. En la boca, el carcinoma epidermoide infiltra localmente antes de metastatizar; los ganglios cervicales son el sitio locorregional más común y los sitios a distancia son ganglios mediastínicos, pulmones, hígado y huesos <span class="cite">cap 16, diapo 18</span>. En el riñón, el carcinoma de células claras tiende a invadir la vena renal como columna sólida hasta la cava y el corazón derecho <span class="cite">cap 20, diapo 53-57</span>. En el páncreas, el adenocarcinoma crece a lo largo de los nervios e invade vasos y retroperitoneo, con metástasis a hígado y pulmones <span class="cite">cap 19, diapo 21</span>. La huella es el vaso o el nervio invadido, no el tamaño del tumor.</p></div>
+<blockquote>
+<p>Error típico: esperar ganglios en el carcinoma folicular tiroideo; su vía es hematógena.</p>
+</blockquote>
+<div class="qa"><p><strong>20. ¿Qué síndrome paraneoplásico delata qué tumor, y cuál es cutáneo y cuál endocrino?</strong> El síndrome paraneoplásico es un efecto a distancia, y su órgano diana delata el tumor. En la piel, la acantosis nigricans de aparición en el adulto apunta a un adenocarcinoma digestivo, y las queratosis seborreicas brotantes , signo de Leser-Trélat, son un marcador paraneoplásico <span class="cite">cap 25, p. 1142-1148</span>. En el eje suprarrenal, el Cushing por ACTH ectópica se debe sobre todo a carcinoma pulmonar microcítico <span class="cite">cap 24, p. 1115-1120</span>. En el calcio, la hipercalcemia del cáncer actúa por PTHrP en la mayoría de los casos o por metástasis osteolíticas, con PTH baja o indetectable; la PTH alta, en cambio, apunta al hiperparatiroidismo primario <span class="cite">cap 24, p. 1093-1096</span>. Los tres preceden o acompañan al tumor y no se explican por el órgano donde se manifiestan.</p></div>
+<blockquote>
+<p>Error típico: pedir PTHrP cuando la PTH está alta; ahí el problema es la paratiroides.</p>
+</blockquote>
+
+</section><section id="sec-06-5-inmunidad-y-genetica" class="card">
+<div class="section-kicker"><span class="n">06</span> 5. Inmunidad y genética</div>
+<h2>5. Inmunidad y genética</h2>
+<div class="qa"><p><strong>21. ¿Cómo daña un autoanticuerpo: destruye una célula, una glándula o un parénquima? Compare estómago, tiroides e hígado.</strong> El autoanticuerpo puede destruir la célula que fabrica un producto o inflamar y fibrosar el parénquima. En el estómago, la anemia perniciosa se debe a un ataque autoinmunitario a la mucosa gástrica: gastritis atrófica con pérdida de células parietales, infiltrado linfocitario y plasmocítico y cambios megaloblásticos en la mucosa; sin célula parietal no hay factor intrínseco y sin él no se absorbe B12. La atrofia gástrica es permanente, aunque los cambios megaloblásticos de médula e intestino revierten <span class="cite">cap 14, diapo 27, 31-32</span>. En la tiroides, Hashimoto da anti-tiroglobulina y antiperoxidasa, infiltrado linfocítico denso con centros germinales, células de Húrthle y fibrosis que no sobrepasa la cápsula, con hipotiroidismo gradual <span class="cite">cap 24, p. 1078-1081</span>. En el hígado, la hepatitis autoinmunitaria suma autoanticuerpos (ANA y antimúsculo liso en el tipo I, anti-LKM1 en el tipo II), IgG elevada y actividad necroinflamatoria con células plasmáticas, emperipolesis y rosetas, con fibrosis desde el inicio <span class="cite">cap 18, diapo 21-25</span>. La perniciosa pierde una célula; Hashimoto destruye una glándula; la hepatitis autoinmunitaria inflama y fibrosa un parénquima.</p></div>
+<blockquote>
+<p>Error típico: pedir un autoanticuerpo único en la hepatitis autoinmunitaria; el diagnóstico es una suma de criterios.</p>
+</blockquote>
+<div class="qa"><p><strong>22. ¿Qué mecanismo inmunitario produce el asma, la glomerulonefritis postestreptocócica, el pénfigo y el eccema de contacto?</strong> Cuatro mecanismos, cuatro patrones:</p></div>
+<div class="table-wrap" role="region" aria-label="Tabla: 5. Inmunidad y genética" tabindex="0"><table>
+<thead>
+<tr>
+<th>Mecanismo</th>
+<th>Ejemplo</th>
+<th>Dato que lo identifica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IgE y Th2</td>
+<td>asma atópica</td>
+<td>IL-4, IL-5, IL-13, eosinófilos</td>
+</tr>
+<tr>
+<td>Inmunocomplejos</td>
+<td>GN postestreptocócica</td>
+<td>depósitos granulares IgG/C3, jorobas subepiteliales</td>
+</tr>
+<tr>
+<td>Anticuerpo contra antígeno estructural</td>
+<td>pénfigo</td>
+<td>IgG anti desmogleína, acantólisis</td>
+</tr>
+<tr>
+<td>Linfocitos T</td>
+<td>eccema de contacto</td>
+<td>espongiosis, reexposición a 24 h</td>
+</tr>
+</tbody>
+</table></div>
+<p>El asma atópica es una reacción mediada por Th2 e IgE con fase aguda y tardía, con eosinófilos como célula clave <span class="cite">cap 15, diapo 31</span>. La glomerulonefritis aguda postestreptocócica se debe a inmunocomplejos con antígenos estreptocócicos y anticuerpos específicos, con depósitos granulares de IgG y C3 y jorobas subepiteliales <span class="cite">cap 20, diapo 7-9</span>. El pénfigo vulgar y el foliáceo son IgG contra desmogleínas 1 y 3 o sólo 1, con acantólisis <span class="cite">cap 25, p. 1159-1163</span>. El eccema de contacto es hipersensibilidad tipo IV: el hapteno se presenta a linfocitos T CD4 y la reexposición activa la memoria en unas 24 horas, con espongiosis <span class="cite">cap 25, p. 1154-1156</span>. La fiebre reumática añade una variante: reacción cruzada contra el estreptococo del grupo A que da pancarditis <span class="cite">cap 12, diapo 75</span>.</p>
+<blockquote>
+<p>Error típico: atribuir el eccema a IgE y mastocitos; es tipo IV, mediado por linfocitos T.</p>
+</blockquote>
+<div class="qa"><p><strong>23. ¿Qué patrón de inmunofluorescencia separa la lesión por inmunocomplejo de la lesión por anticuerpo contra la membrana basal?</strong> El patrón de inmunofluorescencia dice si el anticuerpo se pegó a un antígeno fijo o si se depositó como complejo. En el pulmón y el riñón, el síndrome de Goodpasture muestra depósitos lineales de inmunoglobulinas a lo largo de las membranas basales, también glomerulares, y esos depósitos lineales son diagnósticos; el anticuerpo va contra el dominio no colágeno de la cadena α3 del colágeno IV <span class="cite">cap 15, diapo 91-92</span>. La glomerulonefritis postestreptocócica, en cambio, da depósitos granulares de IgG, C3 y a veces IgM en el mesangio y a lo largo de la membrana basal glomerular, a menudo focales y dispersos <span class="cite">cap 20, diapo 7-9</span>. En la piel, el pénfigo vulgar da inmunofluorescencia reticular intercelular; el penfigoide ampolloso, depósito lineal subepidérmico contra BPAG2; la dermatitis herpetiforme, depósito granular de IgA en las puntas de las papilas <span class="cite">cap 25, p. 1159-1163</span>. Lineal es anticuerpo contra un antígeno estructural; granular es complejo depositado; reticular es intercelular.</p></div>
+<blockquote>
+<p>Error típico: ubicar el penfigoide como ampolla suprabasal; es subepidérmica y no acantolítica.</p>
+</blockquote>
+<div class="qa"><p><strong>24. ¿Cómo se distingue una enfermedad quística renal dominante de una recesiva, y qué otras herencias aparecen en el hígado y en la coagulación?</strong> Dos enfermedades quísticas del riñón comparten nombre y difieren en herencia y momento. La poliquística del adulto es autosómica dominante, con quistes hepáticos y aneurismas saculares, hematuria, dolor lumbar, infección, litiasis e hipertensión, y lleva a insuficiencia renal crónica entre los 40 y 60 años; los riñones son enormes, con quistes de 3-4 cm y sin parénquima visible. La de la infancia es autosómica recesiva, con fibrosis hepática y muerte en lactancia o infancia; los riñones tienen aspecto externo normal, con quistes pequeños y canales dilatados perpendiculares a la corteza <span class="cite">cap 20, diapo 37-44</span>. En el hígado, dos enfermedades metabólicas hereditarias se heredan de forma recesiva: Wilson, por mutación de ATP7B, con cobre en ganglios basales y anillos de Kayser-Fleischer, y el déficit de α1-antitripsina, con enfisema pulmonar e inclusiones globulares PAS-positivas en los hepatocitos <span class="cite">cap 18, diapo 46-49</span>. En la coagulación, las hemofilias A y B son recesivas ligadas al cromosoma X, por factor VIII y IX <span class="cite">cap 14, diapo 57-58</span>. La herencia no se deduce del órgano: se deduce del patrón familiar y del gen.</p></div>
+<blockquote>
+<p>Error típico: memorizar "poliquística" como una sola entidad; la dominante es del adulto y la recesiva mata en la infancia.</p>
+</blockquote>
+<div class="qa"><p><strong>25. ¿Qué distingue una mutación con pérdida de función de una con ganancia, y qué órgano enferma en cada caso?</strong> La pérdida de función quita un freno o un producto; la ganancia activa una vía. En el hígado, la hemocromatosis se debe a mutaciones con pérdida de función de HFE, que regula la captación intestinal de hierro vía hepcidina; el hierro sobra y se deposita en hígado y páncreas, luego corazón, articulaciones y órganos endocrinos, con cirrosis micronodular, fibrosis pancreática y diabetes <span class="cite">cap 18, diapo 43-44</span>. Wilson también es pérdida de función: ATP7B altera la excreción biliar de cobre y su incorporación a la ceruloplasmina, con daño hepático y de ganglios basales <span class="cite">cap 18, diapo 46-47</span>. En la hipófisis, GNAS anula la GTPasa de Gs en los somatótropos y deja el AMPc constitutivo, y USP8 activadora aparece en los corticótropos; ambas son ganancias de la vía, no pérdidas <span class="cite">cap 24, p. 1066-1069</span>. En la tiroides, RET activadora de línea germinal explica el carcinoma medular familiar y el MEN-2 <span class="cite">cap 24, p. 1129-1130</span>, y las mutaciones de succinato deshidrogenasa explican los paragangliomas hereditarios de cabeza y cuello <span class="cite">cap 16, diapo 51</span>. El mismo gen puede enfermar por exceso o por defecto, y el fenotipo sigue el tejido donde la vía es necesaria.</p></div>
+<blockquote>
+<p>Error típico: llamar "gen del cáncer" a todo gen mutado; HFE y ATP7B enferman por defecto, RET por activación.</p>
+</blockquote>
+
+</section><section id="sec-07-6-infeccion" class="card">
+<div class="section-kicker"><span class="n">07</span> 6. Infección</div>
+<h2>6. Infección</h2>
+<div class="qa"><p><strong>26. ¿Qué infiltrado predice qué agente? Compare pulmón, hígado, miocardio y riñón.</strong> El agente y el compartimento deciden el infiltrado. En el pulmón, la neumonía bacteriana se caracteriza por inflamación neutrofílica intraalveolar y la viral por inflamación intersticial mononuclear <span class="cite">cap 15, diapo 106, 108</span>. En el hígado, la hepatitis vírica aguda da infiltrado portal y lobulillar linfocítico con necrosis y apoptosis, sin fibrosis; la crónica agrega fibrosis <span class="cite">cap 18, diapo 16-18</span>. En el miocardio, la miocarditis activa tiene infiltrado intersticial con miocardiocitos en degeneración o apoptosis, y el más frecuente es difuso, mononuclear y linfocítico; la de hipersensibilidad es perivascular con eosinófilos, la de células gigantes tiene macrófagos fusionados multinucleados y la de Chagas muestra tripanosomas dentro de las miofibrillas <span class="cite">cap 12, diapo 112-115</span>. En el riñón, la pielonefritis aguda da inflamación supurativa intersticial parcheada, agregados intratubulares de neutrófilos y tubulitis neutrófila <span class="cite">cap 20, diapo 16-19</span>. Neutrófilo intraalveolar o intratubular es bacteria; mononuclear intersticial es virus o autoinmunidad.</p></div>
+<blockquote>
+<p>Error típico: confundir el patrón bacteriano con el viral; bacteriana es neutrófilos dentro del alvéolo, viral es linfocitos en el intersticio.</p>
+</blockquote>
+<div class="qa"><p><strong>27. ¿Qué produce el VPH en cérvix, vulva, pene, laringe y piel?</strong> El VPH produce lesiones distintas según el epitelio y el tipo viral. En el cérvix, el VPH de alto riesgo da atipia coilocítica , halo por la proteína E5, y E6/E7 impiden la detención del ciclo, con p16 y Ki-67; la lesión es LSIL o HSIL, y el carcinoma invasivo atraviesa la membrana basal <span class="cite">cap 22, diapo 19-23</span>. En la vulva, la vía VPH-positiva da carcinomas basaloides y verrugosos y neoplasia intraepitelial clásica con células basaloides inmaduras; la vía VPH-negativa es queratinizante, más frecuente en mujeres mayores <span class="cite">cap 22, diapo 8-10</span>. En el pene, el condiloma acuminado muestra coilocitosis, el carcinoma basaloide es VPH-positivo y agresivo, y el verrugoso y el convencional son VPH-negativos <span class="cite">cap 21, diapo 19-22</span>. En la laringe, el papiloma escamoso y la papilomatosis se deben a VPH 6 y 11 adquiridos en el canal del parto <span class="cite">cap 16, diapo 38-42</span>. En la piel, las verrugas son proliferación escamosa con coilocitosis; los subtipos 6 y 11 son anogenitales, el 16 se asocia a carcinoma in situ y los 5 y 8 a epidermodisplasia verruciforme <span class="cite">cap 25, p. 1167-1169</span>. El mismo virus da verruga, papiloma, displasia o carcinoma según el epitelio.</p></div>
+<blockquote>
+<p>Error típico: suponer que todo carcinoma epidermoide de pene es VPH positivo; el convencional y el verrugoso son negativos.</p>
+</blockquote>
+<div class="qa"><p><strong>28. ¿Cómo produce daño la misma cepa de <em>E. coli</em> O157:H7 en el colon y en el riñón?</strong> Una cepa, dos órganos. En el colon, <em>E. coli</em> enterohemorrágica O157:H7 produce una morfología similar a la isquemia, con atrofia y erosión de la superficie <span class="cite">cap 17, diapo 57</span>. A distancia, la misma cepa causa el SHU típico por su toxina de tipo Shiga: trombocitopenia, anemia hemolítica microangiopática e insuficiencia renal, con ADAMTS13 normal; el SHU atípico, en cambio, se debe a deficiencias de reguladores de la vía alternativa del complemento <span class="cite">cap 14, diapo 53-54, 62</span>. La lesión intestinal es mucosal y erosiva; la sistémica es microangiopática y renal.</p></div>
+<blockquote>
+<p>Error típico: usar ADAMTS13 para explicar el SHU. En el SHU es normal; el déficit define la PTT.</p>
+</blockquote>
+<div class="qa"><p><strong>29. ¿Qué deja una infección crónica en el bronquio, el riñón y el hueso?</strong> La infección crónica destruye una estructura de sostén y deja una cavidad o un secuestro. En el bronquio, las bronquiectasias son destrucción del músculo liso y del tejido elástico por inflamación derivada de infecciones persistentes o graves, con dilatación permanente que puede llegar a cuatro veces el tamaño normal y bronquios visibles casi hasta la pleura, con aspecto quístico lleno de secreciones mucopurulentas <span class="cite">cap 15, diapo 32-33</span>. En el riñón, la pielonefritis crónica da inflamación tubulointersticial y cicatrización de cálices y pelvis, con cicatrices corticomedulares groseras en los polos, amputación del cáliz subyacente y tiroidización de los túbulos; si es bilateral, es asimétrica, a diferencia de la glomerulonefritis crónica <span class="cite">cap 20, diapo 16-26</span>. En el hueso, la osteomielitis crónica deja el hueso muerto como secuestro, rodeado por una cáscara de hueso reactivo o involucro, y cronifica con brotes, fracturas patológicas, amiloidosis, endocarditis y sepsis <span class="cite">cap 26, p. 1185-1186</span>. La pérdida es permanente porque la pared bronquial dilatada y la cicatriz renal ya no remodelan, y el secuestro queda como hueso muerto.</p></div>
+<blockquote>
+<p>Error típico: llamar reversible a la dilatación bronquiectásica, o describir la pielonefritis crónica como simétrica.</p>
+</blockquote>
+<div class="qa"><p><strong>30. ¿Qué infección crónica lleva a qué neoplasia y qué marcador la delata?</strong> La infección crónica puede llevar al cáncer por inflamación y fibrosis sostenidas, o por oncogenes virales. En el estómago, <em>H. pylori</em> infecta sobre todo el antro, produce infiltrado superficial rico en células plasmáticas y neutrófilos, abscesos crípticos y agregados linfoides (MALT), y se asocia a adenocarcinoma y linfoma gástricos <span class="cite">cap 17, diapo 16-17</span>. En el hígado, la hepatitis B y C crónicas figuran entre las causas principales de cirrosis, y el carcinoma hepatocelular aparece en su mayoría sobre hepatopatía crónica con cirrosis <span class="cite">cap 18, diapo 5, 100-101</span>. En la nasofaringe, el carcinoma nasofaríngeo tiene relación estrecha con el tejido linfoide y asociación con el virus de Epstein-Barr; la variante indiferenciada forma sincitios infiltrados por linfocitos T, con EBER-1 o LMP-1 demostrables <span class="cite">cap 16, diapo 26-35</span>. El mismo VEB se asocia al linfoma de Hodgkin clásico, junto con NF-κB activado <span class="cite">cap 13, diapo 76</span>. En el estómago y el hígado media inflamación crónica y fibrosis; en la nasofaringe y el ganglio, el virus mismo.</p></div>
+<blockquote>
+<p>Error típico: creer que la infección produce el cáncer de forma directa; en el hígado y el estómago media inflamación crónica y fibrosis.</p>
+</blockquote>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en Robbins y Cotran, <em>Patología Estructural y Funcional</em>, 10ª ed. No se distribuyen los PDF originales.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<dialog id="figDialog" class="fig-dialog" aria-label="Visor de figuras">
+  <button class="fig-dialog-close" type="button" aria-label="Cerrar">Cerrar</button>
+  <img id="figDialogImg" alt="">
+  <p id="figDialogCaption"></p>
+</dialog>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>

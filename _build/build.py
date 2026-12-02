@@ -542,6 +542,15 @@ def index_page(cert: int) -> str:
 
     order = [manual] + chapters if manual else chapters
     cards = "\n".join(card(p) for p in order)
+    if cert == 2:
+        cards += "\n" + (
+            '    <a href="../repaso/index.html">\n'
+            '      <span class="gn">R</span>\n'
+            '      <h3>Repaso general</h3>\n'
+            '      <p>190 preguntas generales por tema, con respuesta y cita, más un integrador transversal.</p>\n'
+            '      <div class="badges"><span>190 preguntas</span><span>16 temas</span><span>integrador</span></div>\n'
+            '    </a>'
+        )
     if cert == 1:
         steps = (
             "<li><strong>Manual:</strong> empieza por el mapa y las cifras. "
@@ -555,6 +564,8 @@ def index_page(cert: int) -> str:
             "de vasos sanguíneos a huesos y partes blandas.</li>"
             "<li><strong>Puntos de examen:</strong> cierra cada guía con esa lista "
             "para repasar sin releer.</li>"
+            "<li><strong>Repaso general:</strong> al final, diez preguntas por tema y un "
+            "integrador que cruza los capítulos.</li>"
         )
     rows = "".join(
         f"<tr><td>{i + 1}</td><td><a href=\"{Path(p['file']).name}\">{html.escape(p['title'])}</a></td>"

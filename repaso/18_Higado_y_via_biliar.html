@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>18. Hígado y vía biliar · Repaso C2 · Anatomía Patológica UBB</title>
+<meta name="description" content="Diez preguntas generales del capítulo 18. Hepatitis, cirrosis y tumores.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="18. Hígado y vía biliar · Repaso C2 · Anatomía Patológica UBB">
+<meta property="og:description" content="Diez preguntas generales del capítulo 18. Hepatitis, cirrosis y tumores.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.qa{border-left:3px solid #7f1d1d;padding:.1rem 0 .1rem 1rem;margin:1.4rem 0 .2rem}
+.qa p{margin:.2rem 0}
+.qa strong:first-child{color:#7f1d1d}
+[data-theme="dark"] .qa strong:first-child{color:#e8a5a5}
+.qa + blockquote{margin:.2rem 0 1.5rem 1rem;border-left:2px solid var(--line);color:var(--muted);font-size:.92rem}
+.qa + blockquote p{margin:.2rem 0}
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem}
+.rep-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;background:var(--surface)}
+.rep-grid a:hover{border-color:#7f1d1d}
+.rep-grid .n{font-family:var(--font-mono,monospace);font-size:.8rem;color:var(--muted)}
+.rep-grid h3{margin:.15rem 0 .3rem;font-size:1rem}
+.rep-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Repaso general</p>
+    <h1>18. Hígado y vía biliar</h1>
+    <p class="lede">Diez preguntas generales del capítulo 18. Hepatitis, cirrosis y tumores.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>10</strong></div><div><span>Fuente</span><strong>Clase, 116 diapositivas</strong></div><div><span>Citas</span><strong>diapositiva</strong></div><div><span>Capítulo</span><strong>18</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-alcance">Alcance</a></li>
+        <li><a href="#sec-02-esqueleto">Esqueleto</a></li>
+        <li><a href="#sec-03-las-diez">Las diez</a></li>
+        <li><a href="#sec-04-erratas-del-material">Erratas del material</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html">Repaso C2</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-alcance" class="card">
+<div class="section-kicker"><span class="n">01</span> Alcance</div>
+<h2>Alcance</h2>
+<blockquote>
+<p>Clase 18 (<code>HIGADO Y VIAS BILIARES</code>, 116 diapositivas), texto <code>18.md</code> y lectura visual <code>18_visual.md</code>. Diez preguntas generales que cubren insuficiencia hepática, hepatitis, alcohol y ENA, cirrosis e hipertensión portal, hepatopatías hereditarias, colestasis, tumores y vesícula. Quedan fuera cifras sueltas, tratamiento, epidemiología y los patrones de la tabla 18.5.</p>
+</blockquote>
+</section><section id="sec-02-esqueleto" class="card">
+<div class="section-kicker"><span class="n">02</span> Esqueleto</div>
+<h2>Esqueleto</h2>
+<ol type="1">
+<li><strong>Insuficiencia hepática:</strong> aguda (encefalopatía + coagulopatía en ≤26 semanas sin hepatopatía previa) o crónica, que casi siempre es cirrosis; también existe la aguda sobre crónica.</li>
+<li><strong>Lesión hepatocelular y colestasis:</strong> hepatitis vírica, autoinmunitaria, alcohólica y ENA comparten morfología; la colestasis es tapones biliares + reacción ductulillar.</li>
+<li><strong>Fibrosis:</strong> portal → periportal → puentes → cirrosis (nódulos + bandas + derivación portosistémica), que genera hipertensión portal.</li>
+<li><strong>Hipertensión portal:</strong> causas pre, intra y posthepáticas; sus cuatro consecuencias son encefalopatía, ascitis, derivaciones portosistémicas y esplenomegalia congestiva.</li>
+<li><strong>Hereditarias:</strong> hemocromatosis (hierro), Wilson (cobre), déficit de α1-antitripsina (proteína mal plegada).</li>
+<li><strong>Tumores:</strong> benignos (HNF, adenoma), malignos primarios (hepatoblastoma, CHC, colangiocarcinoma) y metástasis; en la vesícula, colelitiasis, colecistitis y carcinoma.</li>
+</ol>
+
+</section><section id="sec-03-las-diez" class="card">
+<div class="section-kicker"><span class="n">03</span> Las diez</div>
+<h2>Las diez</h2>
+<div class="qa"><p><strong>1. ¿Cómo se define la insuficiencia hepática aguda y cuáles son sus causas y secuelas graves?</strong> Hepatopatía aguda con encefalopatía y coagulopatía dentro de las 26 semanas posteriores a la lesión inicial, en ausencia de hepatopatía preexistente. <span class="cite">diapo 2</span> La mnemotecnia ABCDEF resume las causas: <strong>A</strong> paracetamol, hepatitis A y autoinmunitaria; <strong>B</strong> hepatitis B; <strong>C</strong> hepatitis C y criptógena; <strong>D</strong> fármacos/toxinas y hepatitis D; <strong>E</strong> hepatitis E y otras (Wilson, Budd-Chiari, linfoma, carcinoma); <strong>F</strong> cambio graso microvesicular (hígado graso del embarazo, valproato, tetraciclina, Reye). <span class="cite">diapo 13</span> Las secuelas graves son coagulopatía, encefalopatía, hipertensión portal, varices esofágicas sangrantes, síndrome hepatorrenal e hipertensión portopulmonar. <span class="cite">diapo 13</span> Morfológicamente hay necrosis hepática masiva con hígado pequeño y retraído; en la sobredosis de paracetamol la necrosis confluente es perivenular (zona 3). <span class="cite">diapo 3, 4</span> Además, un paciente con hepatopatía crónica compensada puede descompensarse de golpe: insuficiencia hepática aguda sobre crónica. <span class="cite">diapo 12</span></p></div>
+<blockquote>
+<p>Error típico: exigir cirrosis para hablar de insuficiencia hepática; la forma aguda ocurre justamente sin hepatopatía previa.</p>
+</blockquote>
+<div class="qa"><p><strong>2. ¿Qué distingue a los cinco virus de la hepatitis y cómo se diferencian la hepatitis aguda y la crónica en la biopsia?</strong> Los virus se separan por material genético, vía de transmisión y riesgo de cronicidad: A y E son ARN monocatenario de transmisión fecal-oral; A nunca cronifica y E solo en inmunodeprimidos. <span class="cite">diapo 15</span> B es parcialmente ADN bicatenario, se transmite por vía parenteral, sexual y perinatal, y cronifica en 5-10 %. <span class="cite">diapo 15</span> C es ARN monocatenario parenteral (incluido el consumo de cocaína intranasal) y cronifica en más del 80 %. <span class="cite">diapo 15</span> D es un ARN monocatenario defectuoso circular, parenteral, con 10 % de cronicidad en coinfección y 90-100 % en superinfección. <span class="cite">diapo 15</span> El diagnóstico es serológico en todos (IgM para A; HBsAg o anti-HBcAg más PCR de ADN para B; ELISA anti-VHC más PCR de ARN para C; IgM/IgG más PCR para D y E). <span class="cite">diapo 15</span> En la biopsia, la hepatitis aguda muestra infiltrado portal y lobulillar linfocítico con necrosis/apoptosis, que en casos graves se hace confluente, panlobulillar o en puente, sin fibrosis. <span class="cite">diapo 16, 18</span> La crónica se define por infiltrado linfocítico portal <strong>con fibrosis</strong>: hepatitis de interfase, fibrosis portal y periportal, tabiques y fibrosis en puente que llevan a cirrosis. <span class="cite">diapo 17, 18</span> Dos marcadores distintivos: en la hepatitis B crónica los hepatocitos con HBsAg acumulado en el retículo endoplásmico dan el aspecto en «vidrio deslustrado»; en la hepatitis C crónica hay agregados o folículos linfoides en los espacios porta y esteatosis. <span class="cite">diapo 17</span></p></div>
+<blockquote>
+<p>Error típico: creer que la hepatitis crónica se diagnostica por el infiltrado; lo definitorio es la fibrosis con inflamación portal.</p>
+</blockquote>
+<div class="qa"><p><strong>3. ¿En qué se basa el diagnóstico de hepatitis autoinmunitaria y qué la caracteriza histológicamente?</strong> Es una hepatitis crónica y progresiva asociada a predisposición genética, autoanticuerpos y respuesta a la inmunodepresión, que predomina en mujeres (78 %). <span class="cite">diapo 21</span> El diagnóstico combina cuatro elementos: autoanticuerpos, IgG sérica elevada, exclusión de otras etiologías (hepatitis vírica, fármacos) y hallazgos histológicos compatibles en la biopsia. <span class="cite">diapo 21, 25</span> El tipo I se caracteriza por ANA y anticuerpos antimúsculo liso (ASMA); el tipo II, por anti-LKM1. <span class="cite">diapo 25</span> Histológicamente hay alta actividad necroinflamatoria con numerosas células plasmáticas, emperipolesis (linfocitos y plasmáticas dentro del citoplasma de hepatocitos), necrosis confluente y rosetas; la fibrosis suele estar presente desde el inicio y algunos casos debutan como «cirrosis quemada». <span class="cite">diapo 22, 25</span></p></div>
+<blockquote>
+<p>Error típico: pedir un autoanticuerpo único; el diagnóstico es una suma de cuatro criterios, con puntaje (definida = 7, probable = 6).</p>
+</blockquote>
+<div class="qa"><p><strong>4. ¿Cuáles son las tres formas de hepatopatía alcohólica y cuál es la secuencia que lleva a la cirrosis?</strong> Tres formas superpuestas: esteatosis o cambio graso, esteatohepatitis alcohólica y fibrosis que conduce a cirrosis. <span class="cite">diapo 30</span> La lesión comienza en la zona centrolobulillar 3 y avanza hacia los espacios porta; la esteatosis es macrovesicular, temprana y completamente reversible con la abstinencia. <span class="cite">diapo 31</span> En la hepatitis alcohólica hay hepatocitos balonizados, hialina de Mallory (queratinas 8 y 18 ubiquitinadas), neutrófilos prominentes y fibrosis perivenular/perisinusoidal en «alambre de gallinero», que progresa a fibrosis portal/periportal, puentes y cirrosis micronodular (Laënnec). <span class="cite">diapo 32, 33</span> La secuencia de la figura 18.17: hígado normal ⇄ esteatosis (reversible con abstinencia); con exposición continuada, esteatosis → cirrosis; y normal ⇄ hepatitis (necrosis, cambio graso, inflamación, cuerpos de Mallory, fibrosis perivenular) → ataques repetidos → cirrosis. Algunos pacientes debutan directamente en cirrosis, sin pasar por las otras formas. <span class="cite">diapo 34</span></p></div>
+<blockquote>
+<p>Error típico: tratar la esteatosis como irreversible; solo la fibrosis avanzada y la cirrosis dejan de revertir.</p>
+</blockquote>
+<div class="qa"><p><strong>5. ¿Cómo se define la esteatosis no alcohólica y qué se exige para hablar de esteatohepatitis no alcohólica (EHNA)?</strong> Presencia de esteatosis hepática en personas que no consumen alcohol o lo hacen en pequeñas cantidades y que no tienen otra causa de acumulación secundaria de grasa (VHC, enfermedad de Wilson, medicamentos). <span class="cite">diapo 38</span> Es el trastorno hepático metabólico más común y se asocia a síndrome metabólico, obesidad, diabetes mellitus tipo 2 e hiperlipidemia. <span class="cite">diapo 41</span> Para el diagnóstico de EHNA se exige biopsia con esteatosis (≥5 % de los hepatocitos), inflamación lobulillar y hepatocitos balonizados; la fibrosis sigue el mismo patrón perisinusoidal en «alambre de gallinero» y luego portal, en puentes y cirrosis. <span class="cite">diapo 39</span> No es posible distinguir de forma fiable la EHNA de la hepatitis alcohólica solo por histología: se necesita la historia clínica. <span class="cite">diapo 41</span> Se piensa que más del 90 % de las llamadas «cirrosis criptógenas» corresponden a una EHNA quemada. <span class="cite">diapo 39</span></p></div>
+<blockquote>
+<p>Error típico: separar ENA y EHNA por la histología; comparten todos los cambios con la hepatopatía alcohólica.</p>
+</blockquote>
+<div class="qa"><p><strong>6. ¿Qué es la cirrosis, cuáles son sus causas principales y qué consecuencias produce la hipertensión portal?</strong> Remodelación difusa del parénquima con nódulos (a menudo regenerativos) rodeados por bandas fibrosas y un grado variable de derivación vascular, frecuentemente portosistémica; la superficie hepática pasa de lisa a irregular, con áreas deprimidas de cicatriz y nódulos abultados. <span class="cite">diapo 5, 6</span> Las causas principales son hepatitis B crónica, hepatitis C crónica, hígado graso no alcohólico y hepatopatía alcohólica. <span class="cite">diapo 5</span> No todo hígado terminal es cirrótico: la hepatopatía terminal es un espectro de lesión, reparación, regeneración y fibrosis. <span class="cite">diapo 6</span> La hipertensión portal se clasifica en <strong>prehepática</strong> (trombosis obstructiva de la vena porta, anomalías estructurales como estenosis), <strong>intrahepática</strong> (cirrosis por cualquier causa, hiperplasia nodular regenerativa, colangitis biliar primaria incluso sin cirrosis, cambio graso masivo, enfermedad fibrosante difusa, tumor primario o metastásico) y <strong>posthepática</strong> (insuficiencia cardíaca derecha, pericarditis constrictiva, obstrucción de la salida de la vena hepática). <span class="cite">diapo 9</span> Sus cuatro consecuencias principales son encefalopatía hepática, ascitis, derivaciones venosas portosistémicas y esplenomegalia congestiva. <span class="cite">diapo 10</span> Clínicamente agrega varices esofágicas, cabeza de medusa periumbilical, hemorroides, angiomas en araña, malnutrición y, en el hombre, atrofia testicular; en la mujer, oligomenorrea, amenorrea y esterilidad por hipogonadismo. <span class="cite">diapo 11</span></p></div>
+<blockquote>
+<p>Error típico: olvidar que la colangitis biliar primaria produce hipertensión portal intrahepática incluso sin cirrosis.</p>
+</blockquote>
+<div class="qa"><p><strong>7. ¿Cómo se distinguen la hemocromatosis, la enfermedad de Wilson y el déficit de α1-antitripsina?</strong> Las tres son enfermedades metabólicas hereditarias, pero cambian el metal o la proteína afectada y el órgano diana. <span class="cite">diapo 42</span> <strong>Hemocromatosis:</strong> absorción excesiva de hierro, por mutaciones con pérdida de función del gen HFE (que regula la captación intestinal de hierro vía hepcidina); el hierro se deposita en hígado y páncreas, luego corazón, articulaciones y órganos endocrinos, y produce cirrosis micronodular, fibrosis pancreática y diabetes. El hierro hepatocelular se ve con azul de Prusia, sin inflamación acompañante; la piel toma color gris pizarra y puede haber artropatía y atrofia testicular. <span class="cite">diapo 43, 44, 51</span> <strong>Wilson:</strong> trastorno autosómico recesivo por mutación de ATP7B, con alteración de la excreción biliar de cobre e incapacidad de incorporarlo a la ceruloplasmina; da esteatosis, hepatitis crónica con balonización y hialina de Mallory, e insuficiencia hepática aguda o cirrosis, más lesión de ganglios basales y anillos de Kayser-Fleischer (depósitos de cobre verde-marrón en la membrana de Descemet). La tinción histoquímica para cobre no es sensible ni específica. <span class="cite">diapo 46, 47, 51</span> <strong>Déficit de α1-antitripsina:</strong> trastorno autosómico recesivo del plegamiento de proteínas con concentraciones circulantes muy bajas; el déficit produce enfisema pulmonar por elastasa no controlada y el mal plegamiento genera estrés de retículo endoplásmico con inclusiones globulares PAS-positivas resistentes a diastasa en los hepatocitos. <span class="cite">diapo 48, 49, 51</span></p></div>
+<blockquote>
+<p>Error típico: buscar la tinción de cobre como prueba diagnóstica de Wilson; no sirve para confirmarlo.</p>
+</blockquote>
+<div class="qa"><p><strong>8. ¿Cuál es el sello morfológico de la colestasis y qué cambia cuando la obstrucción es de grandes conductos?</strong> El sello es la acumulación de tapones marrón verdosos de pigmento biliar en hepatocitos y canalículos dilatados; la rotura de canalículos extravasa bilis que fagocitan las células de Kupffer, y las sales biliares dan al citoplasma aspecto hinchado y espumoso («degeneración plumosa»). <span class="cite">diapo 52, 53</span> La obstrucción de grandes conductos (cálculos, neoplasias de la vía biliar o de la cabeza del páncreas, estenosis posquirúrgicas o isquémicas) dilata el conducto proximal y en la biopsia da edema portal, reacción ductulillar prominente y neutrófilos en los conductillos («pericolangitis»); la colangitis ascendente agrega neutrófilos en el epitelio y la luz, y la obstrucción persistente lleva a fibrosis y cirrosis biliar, con nódulos irregulares «como piezas de rompecabezas». <span class="cite">diapo 54, 55, 58</span> El diferencial de las colangiopatías autoinmunitarias: la <strong>CBP</strong> destruye conductos intrahepáticos pequeños y medianos, con lesión florida y granulomas, 90 % mujeres, AMA positivo en 95 % y radiología normal; la <strong>CEP</strong> inflama y fibrosa los conductos extrahepáticos e intrahepáticos grandes, con fibrosis periductal en «capas de cebolla» y cicatriz en «lápida», 70 % hombres, asociada a enfermedad inflamatoria intestinal en 70 % y con riesgo de colangiocarcinoma. <span class="cite">diapo 70, 71, 73, 74</span></p></div>
+<blockquote>
+<p>Error típico: confundir la CBP con una colestasis obstructiva; en la CBP la bilis se acumula en regiones periportales, no de forma central.</p>
+</blockquote>
+<div class="qa"><p><strong>9. ¿Cómo se ordenan los nódulos y tumores hepáticos, benignos y malignos?</strong> <strong>Benignos:</strong> la hiperplasia nodular focal es una lesión no neoplásica de mujeres adultas, bien circunscrita, sin cápsula, con cicatriz estrellada central hasta en 80 %, tabiques con arterias de pared gruesa, reacción ductulillar pero <strong>sin</strong> conductos biliares interlobulillares, y patrón «similar a un mapa» con glutamina sintetasa. <span class="cite">diapo 92, 93</span> El adenoma hepatocelular es una neoplasia benigna de mujeres jóvenes, fuertemente asociada a anticonceptivos orales y esteroides anabolizantes, formada por cordones de hepatocitos con irrigación arterial y sin espacios porta. <span class="cite">diapo 95, 96</span> <strong>Malignos primarios:</strong> el hepatoblastoma es el tumor hepático más común de la primera infancia, de tipo epitelial o mixto epitelial-mesenquimatoso. <span class="cite">diapo 97, 98</span> El carcinoma hepatocelular ocurre en su mayoría sobre hepatopatía crónica con cirrosis, y 15-20 % en hígados no cirróticos; en el hígado no cirrótico puede surgir de un adenoma con mutación activadora de β-catenina, y en el crónico la secuencia es cambio de células grandes o pequeñas → nódulo displásico → CHC, con el «aspecto de nódulo dentro de nódulo». <span class="cite">diapo 100, 101</span> El colangiocarcinoma intrahepático aparece en hígado no cirrótico como masa firme gris blanquecina, con adenocarcinomas biliares perihiliares (tumores de Klatskin) e invasión perineural frecuente. <span class="cite">diapo 105</span> <strong>Metástasis:</strong> son mucho más frecuentes que los tumores primarios; las fuentes habituales son colon, mama, pulmón y páncreas, y suelen formar múltiples nódulos que reemplazan gran parte del parénquima. <span class="cite">diapo 107</span></p></div>
+<blockquote>
+<p>Error típico: asumir que todo nódulo hepático en cirrosis ya es carcinoma; el nódulo displásico es la lesión precursora.</p>
+</blockquote>
+<div class="qa"><p><strong>10. ¿Qué enfermedades de la vesícula biliar hay que reconocer y cuál es el factor de riesgo del cáncer?</strong> El grupo incluye colelitiasis, colecistitis aguda y crónica, y carcinoma. <span class="cite">diapo 115</span> La mayoría de los cálculos en países occidentales son de colesterol, y sus factores de riesgo son edad avanzada, sexo femenino, consumo de estrógenos, obesidad y herencia; los cálculos pigmentados (bilirrubina y calcio) predominan en Asia. <span class="cite">diapo 115</span> La colecistitis aguda casi siempre se asocia a colelitiasis, aunque en cerca de 10 % ocurre sin cálculos (acalculosa), y la calculosa es el motivo más común de colecistectomía urgente; hay agrandamiento y tensión de la vesícula, exudado fibrinoso, y en casos graves empiema, colecistitis gangrenosa o enfisematosa. <span class="cite">diapo 109, 115</span> La colecistitis crónica muestra infiltrado mononuclear, fibrosis y criptas de epitelio enterradas en la pared (senos de Rokitansky-Aschoff); puede haber vesícula de porcelana, colecistitis xantogranulomatosa o hidropesía. <span class="cite">diapo 110, 111</span> El carcinoma de vesícula es la neoplasia maligna más frecuente de la vía biliar extrahepática, con cálculos presentes en 95 % de los casos; es un adenocarcinoma que suele detectarse tarde y tiene mal pronóstico. <span class="cite">diapo 112, 113, 115</span></p></div>
+<blockquote>
+<p>Error típico: olvidar que el carcinoma infiltra difusamente la pared y puede simular una colecistitis crónica.</p>
+</blockquote>
+
+</section><section id="sec-04-erratas-del-material" class="card">
+<div class="section-kicker"><span class="n">04</span> Erratas del material</div>
+<h2>Erratas del material</h2>
+<ul>
+<li>Diapo 15 (Tabla 18.3): el OCR pone 10 % como frecuencia de hepatopatía crónica del VHC; la diapositiva dice <strong>&gt; 80 %</strong>. Es el dato con más probabilidad de pregunta.</li>
+<li>Diapo 70 (Tabla 18.10): el OCR fusiona las serologías de ambas columnas. CBP: 95 % AMA-positivos y 40-50 % ANA-positivos. CEP: 65 % ANCA-positivos, AMA-negativos habitualmente y 6 % ANA-positivos.</li>
+<li>Diapo 24 (Tabla 18.4): el OCR pierde la columna <code>Puntos</code>; los puntajes están en la ficha visual y el total es 7 para hepatitis autoinmunitaria definida y 6 para probable.</li>
+<li>Diapo 61: el OCR corta la frase final; la diapositiva termina en «…una lesión similar a una masa, que puede parecerse a un tumor en las técnicas de imagen».</li>
+</ul>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en Robbins y Cotran, <em>Patología Estructural y Funcional</em>, 10ª ed. No se distribuyen los PDF originales.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<dialog id="figDialog" class="fig-dialog" aria-label="Visor de figuras">
+  <button class="fig-dialog-close" type="button" aria-label="Cerrar">Cerrar</button>
+  <img id="figDialogImg" alt="">
+  <p id="figDialogCaption"></p>
+</dialog>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>

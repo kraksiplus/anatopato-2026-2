@@ -1,0 +1,784 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>20. Riñón · Repaso C2 · Anatomía Patológica UBB</title>
+<meta name="description" content="Diez preguntas generales del capítulo 20. Glomerulopatías, LTA y tumores.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="20. Riñón · Repaso C2 · Anatomía Patológica UBB">
+<meta property="og:description" content="Diez preguntas generales del capítulo 20. Glomerulopatías, LTA y tumores.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.qa{border-left:3px solid #7f1d1d;padding:.1rem 0 .1rem 1rem;margin:1.4rem 0 .2rem}
+.qa p{margin:.2rem 0}
+.qa strong:first-child{color:#7f1d1d}
+[data-theme="dark"] .qa strong:first-child{color:#e8a5a5}
+.qa + blockquote{margin:.2rem 0 1.5rem 1rem;border-left:2px solid var(--line);color:var(--muted);font-size:.92rem}
+.qa + blockquote p{margin:.2rem 0}
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem}
+.rep-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;background:var(--surface)}
+.rep-grid a:hover{border-color:#7f1d1d}
+.rep-grid .n{font-family:var(--font-mono,monospace);font-size:.8rem;color:var(--muted)}
+.rep-grid h3{margin:.15rem 0 .3rem;font-size:1rem}
+.rep-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Repaso general</p>
+    <h1>20. Riñón</h1>
+    <p class="lede">Diez preguntas generales del capítulo 20. Glomerulopatías, LTA y tumores.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>10</strong></div><div><span>Fuente</span><strong>Clase, 59 diapositivas</strong></div><div><span>Citas</span><strong>diapositiva</strong></div><div><span>Capítulo</span><strong>20</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-alcance">Alcance</a></li>
+        <li><a href="#sec-02-esqueleto">Esqueleto</a></li>
+        <li><a href="#sec-03-las-diez">Las diez</a></li>
+        <li><a href="#sec-04-erratas-del-material">Erratas del material</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html">Repaso C2</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-alcance" class="card">
+<div class="section-kicker"><span class="n">01</span> Alcance</div>
+<h2>Alcance</h2>
+<blockquote>
+<p>Clase 20 (<code>RIÑON</code>), 59 diapositivas. Diez preguntas generales. Quedan fuera la epidemiología, los datos de una sola línea y todo lo terapéutico. Las tablas 20.8, 20.12 y 20.13 se citan por diapositiva, con las cifras restituidas por la ficha visual.</p>
+</blockquote>
+</section><section id="sec-02-esqueleto" class="card">
+<div class="section-kicker"><span class="n">02</span> Esqueleto</div>
+<h2>Esqueleto</h2>
+<ol type="1">
+<li><strong>Cuatro componentes:</strong> glomérulos, túbulos, intersticio y vasos; la nefropatía se nombra por el componente que lesiona <span class="cite">diapo 2</span>.</li>
+<li><strong>Glomérulo:</strong> cinco síndromes clínicos; la GN aguda proliferativa es el prototipo del nefrítico, con hipercelularidad, exudado leucocitario y jorobas subepiteliales <span class="cite">diapo 5-9</span>.</li>
+<li><strong>Túbulo-intersticio:</strong> lesión tubular aguda (isquemia o tóxico) y nefritis tubulointersticial (pielonefritis, fármacos), que cursa sin síndrome nefrítico ni nefrótico y con defectos de función tubular <span class="cite">diapo 10-31</span>.</li>
+<li><strong>Vaso:</strong> nefroesclerosis, esclerosis de arteriolas y pequeñas arterias ligada a hipertensión, con superficie granular y atrofia isquémica parcheada <span class="cite">diapo 32-36</span>.</li>
+<li><strong>Quistes y congénitas:</strong> cuatro anomalías del desarrollo y siete entidades quísticas, con la poliquística como causa mayor de nefropatía crónica <span class="cite">diapo 37-44</span>.</li>
+<li><strong>Obstrucción, litiasis y tumores:</strong> hidronefrosis por bloqueo en cualquier nivel; cálculos sobre todo de oxalato y fosfato cálcico; tres tumores benignos frente al carcinoma de células renales y al urotelial de la pelvis <span class="cite">diapo 45-58</span>.</li>
+</ol>
+
+</section><section id="sec-03-las-diez" class="card">
+<div class="section-kicker"><span class="n">03</span> Las diez</div>
+<h2>Las diez</h2>
+<div class="qa"><p><strong>1. ¿Cómo se clasifican las nefropatías según el componente morfológico que afectan y para qué sirve?</strong> El estudio de las nefropatías se facilita dividiéndolas en las que afectan a los <strong>cuatro componentes morfológicos básicos</strong>: <strong>glomérulos, túbulos, intersticio y vasos sanguíneos</strong>. Sobre ese eje se ordenan las glomerulopatías, las enfermedades tubulares e intersticiales y las vasculopatías. <span class="cite">diapo 2</span></p></div>
+<blockquote>
+<p>Error típico: ordenar el tema por etiología (inmunitaria, infecciosa, tóxica) y no por componente. El componente es lo que se ve en la biopsia y lo que explica el síndrome.</p>
+</blockquote>
+<div class="qa"><p><strong>2. ¿Cuáles son los cinco síndromes glomerulares y qué manifestaciones define cada uno?</strong> | Síndrome | Manifestaciones | |---|---| | <strong>Nefrítico</strong> | Hematuria, azoemia, proteinuria variable, oliguria, edema e hipertensión | | <strong>GN rápidamente progresiva</strong> | Nefritis aguda, proteinuria e insuficiencia renal aguda | | <strong>Nefrótico</strong> | Proteinuria &gt; 3,5 g/día, hipoalbuminemia, hiperlipidemia, lipiduria | | <strong>Enfermedad renal crónica</strong> | Azoemia → uremia que evoluciona durante meses o años | | <strong>Anomalías urinarias aisladas</strong> | Hematuria glomerular o proteinuria subnefrótica |</p></div>
+<p>El nefrítico se define por <strong>inflamación glomerular</strong>: hematuria con <strong>eritrocitos y cilindros eritrocitarios</strong> en la orina, proteinuria habitualmente subnefrótica, azoemia e hipertensión. Es la presentación típica de las glomerulonefritis <strong>proliferativas</strong>: postinfecciosa, con semilunas y lúpica proliferativa. <span class="cite">diapo 5-6</span></p>
+<blockquote>
+<p>Error típico: pedir proteinuria &gt; 3,5 g/día para hablar de nefrítico. Esa cifra define el nefrótico; en el nefrítico la proteinuria es variable y casi siempre subnefrótica.</p>
+</blockquote>
+<div class="qa"><p><strong>3. ¿Qué define histológicamente la glomerulonefritis aguda proliferativa, de dónde vienen los inmunocomplejos y qué se ve en la inmunofluorescencia?</strong> Se caracteriza por <strong>proliferación difusa de las células del glomérulo</strong> más <strong>entrada (exudado) de leucocitos</strong>, habitualmente debidos a <strong>inmunocomplejos</strong>. La hipercelularidad suma tres cosas: infiltración por neutrófilos y monocitos, proliferación de células endoteliales y mesangiales y, en casos graves, <strong>semilunas</strong>. La proliferación y el infiltrado son <strong>globales y difusos</strong> , todos los lóbulos de todos los glomérulos, tumefactan el endotelio y obliteran la luz capilar; los túbulos suelen contener <strong>cilindros hemáticos</strong>. En la <strong>postestreptocócica</strong> los inmunocomplejos contienen <strong>antígenos estreptocócicos</strong> y anticuerpos específicos. En <strong>inmunofluorescencia</strong>, depósitos <strong>granulares</strong> de <strong>IgG, C3</strong> y a veces IgM en el mesangio y a lo largo de la membrana basal glomerular, a menudo focales y dispersos. En <strong>microscopía electrónica</strong>, depósitos <strong>amorfos, electrodensos, en la vertiente epitelial</strong> de la membrana, con aspecto de <strong>«jorobas»</strong>, que representan los complejos antígeno-anticuerpo en la superficie de la célula subepitelial; también hay depósitos subendoteliales al inicio, mesangiales e intramembranosos. <span class="cite">diapo 7-9</span></p></div>
+<blockquote>
+<p>Error típico: llamarla focal y segmentaria, o ubicar la joroba en el lado endotelial. Es difusa y global, y la joroba es <strong>subepitelial</strong>: ese es el dato que la separa de las glomerulopatías con depósitos subendoteliales o intramembranosos.</p>
+</blockquote>
+<div class="qa"><p><strong>4. ¿Qué es la lesión tubular aguda, qué dos mecanismos la producen y en qué se diferencian el patrón isquémico y el tóxico?</strong> Se caracteriza por <strong>insuficiencia renal aguda</strong> y, con frecuencia pero <strong>no invariablemente</strong>, por necrosis de las células epiteliales tubulares. Dos causas: <strong>isquemia</strong> por reducción o interrupción del flujo sanguíneo, y <strong>lesión tóxica directa</strong> de los túbulos. El <strong>isquémico</strong> da necrosis <strong>parcheada</strong>, en tramos cortos, con zonas intactas entre ellos, tubulorrexis y cilindros; los segmentos más vulnerables son la <strong>porción recta del túbulo proximal (TPR)</strong> y la <strong>rama ascendente gruesa del asa de Henle</strong>. El <strong>tóxico</strong> da necrosis <strong>extensa y continua del túbulo contorneado proximal (TCP)</strong>, con necrosis adicional de la rama ascendente. En ambos, las luces del túbulo contorneado distal y de los conductos colectores contienen cilindros. <span class="cite">diapo 10-12</span></p></div>
+<blockquote>
+<p>Error típico: exigir necrosis histológica para el diagnóstico. La lesión morfológica puede faltar, y su intensidad no se correlaciona con la gravedad clínica.</p>
+</blockquote>
+<div class="qa"><p><strong>5. ¿Cómo se reconoce clínicamente una nefritis tubulointersticial y cuáles son sus causas por grupo?</strong> Se distingue de las glomerulopatías por: <strong>ausencia de síndrome nefrítico o nefrótico</strong>, <strong>defectos de la función tubular</strong>, deterioro de la capacidad de concentrar orina (<strong>poliuria, nicturia</strong>), <strong>pérdida de sal</strong>, menor excreción de ácidos (<strong>acidosis metabólica</strong>) y defectos aislados de reabsorción o secreción tubulares. El inicio es gradual y se manifiesta sobre todo por <strong>azoemia</strong>. Causas: infecciones (pielonefritis aguda y crónica, incluida la nefropatía por reflujo), toxinas (fármacos como la nefritis intersticial aguda por hipersensibilidad y los analgésicos; metales pesados como plomo y cadmio), enfermedades metabólicas (uratos, nefrocalcinosis, oxalato), factores físicos (obstrucción crónica; mieloma con cilindros de cadenas ligeras), reacciones inmunitarias (rechazo de trasplante, Sjögren, sarcoidosis) y miscelánea (nefronoptisis, nefritis «idiopática»). <span class="cite">diapo 10, 14-15</span></p></div>
+<blockquote>
+<p>Error típico: esperar hematuria y edema como en la glomerulopatía. Aquí manda el defecto tubular: poliuria, pérdida de sal y acidosis.</p>
+</blockquote>
+<div class="qa"><p><strong>6. ¿Qué define la pielonefritis, por qué vía llega la infección y cómo se distinguen la aguda y la crónica?</strong> Es la <strong>inflamación que afecta a los túbulos, el intersticio y la pelvis renal</strong>; más del 85% de las infecciones urinarias son por <strong>bacilos gram negativos</strong> habitantes del tubo digestivo. La vía <strong>ascendente</strong> , colonización vesical, reflujo vesicoureteral y reflujo intrarrenal, es la causa más frecuente de pielonefritis clínica (<em>E. coli</em>, <em>Proteus</em>, <em>Enterobacter</em>); la <strong>hematógena</strong> es diseminación bacteriémica (estafilococos, <em>E. coli</em>) y siembra la corteza. <strong>Aguda:</strong> inflamación <strong>supurativa intersticial parcheada</strong>, agregados intratubulares de neutrófilos, <strong>tubulitis neutrófila</strong> y lesión tubular; forma abscesos focales o zonas en cuña, con glomérulos relativamente resistentes. <strong>Crónica:</strong> inflamación tubulointersticial crónica y cicatrización que afectan <strong>cálices y pelvis</strong>, con <strong>cicatrices corticomedulares groseras</strong> que recubren cálices dilatados o deformados, en los <strong>polos</strong>, con <strong>amputación del cáliz</strong> subyacente, tiroidización de los túbulos y, si es bilateral, asimetría (a diferencia de la GN crónica, difusa y simétrica). <span class="cite">diapo 16-19, 23-26</span></p></div>
+<blockquote>
+<p>Error típico: describir la pielonefritis crónica como simétrica. La asimetría con cicatrices polares y cáliz amputado es justamente lo que la separa de la glomerulonefritis crónica.</p>
+</blockquote>
+<div class="qa"><p><strong>7. ¿Qué es la nefroesclerosis y qué dos lesiones vasculares la caracterizan?</strong> Es la patología renal asociada a la <strong>esclerosis de las arteriolas y pequeñas arterias renales</strong>, estrechamente ligada a <strong>hipertensión</strong>, que puede ser tanto causa como consecuencia. Riñones de tamaño normal o moderadamente reducido (110-130 g), con superficie cortical de <strong>granularidad fina y homogénea</strong> que parece cuero áspero. Dos lesiones: <strong>arterioloesclerosis hialina</strong> , engrosamiento y hialinización de la pared que estrecha la luz, y <strong>hiperplasia fibroelástica</strong> de las arterias interlobulillares y arciformes , hipertrofia de la media, replicación de la lámina elástica interna y aumento de tejido miofibroblástico en la íntima, que aumenta con la edad y la hipertensión. El resultado es una <strong>atrofia isquémica parcheada</strong>: focos de atrofia tubular y fibrosis intersticial, con colapso de la membrana basal, fibrosis periglomerular y esclerosis glomerular total. <span class="cite">diapo 32-34</span></p></div>
+<blockquote>
+<p>Error típico: atribuirle riñones grandes. La nefroesclerosis benigna reduce o deja igual el tamaño; los riñones enormes son de la poliquística.</p>
+</blockquote>
+<div class="qa"><p><strong>8. ¿Qué anomalías congénitas y qué enfermedades quísticas describe la clase, y cómo se separan por herencia y pronóstico?</strong> Anomalías del desarrollo: <strong>agenesia renal, hipoplasia, riñones ectópicos y riñones en herradura</strong>. Las nefropatías quísticas son heterogéneas , hereditarias, del desarrollo y adquiridas, razonablemente frecuentes, algunas (la poliquística) causa mayor de nefropatía crónica y otras se confunden con tumores malignos.</p></div>
+<div class="table-wrap" role="region" aria-label="Tabla: Las diez" tabindex="0"><table>
+<thead>
+<tr>
+<th>Enfermedad</th>
+<th>Herencia</th>
+<th>Clínica y evolución</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Poliquística del adulto</td>
+<td>Autosómica <strong>dominante</strong></td>
+<td>Quistes hepáticos, aneurismas saculares; hematuria, dolor lumbar, infección, litiasis, hipertensión → IRC a los 40-60 años</td>
+</tr>
+<tr>
+<td>Poliquística de la infancia</td>
+<td>Autosómica <strong>recesiva</strong></td>
+<td>Fibrosis hepática; muerte en lactancia o infancia</td>
+</tr>
+<tr>
+<td>Riñón esponjoso medular</td>
+<td>Ninguna</td>
+<td>Quistes medulares; litiasis recurrente e infección; <strong>benigna</strong></td>
+</tr>
+<tr>
+<td>Nefronoptisis juvenil familiar</td>
+<td>Autosómica <strong>recesiva</strong></td>
+<td>Pérdida de sal, poliuria, retraso del crecimiento, anemia; insuficiencia renal progresiva desde la infancia</td>
+</tr>
+<tr>
+<td>Displasia renal multiquística</td>
+<td>Ninguna</td>
+<td>IR si es bilateral; quirúrgica si es unilateral</td>
+</tr>
+<tr>
+<td>Enfermedad quística adquirida</td>
+<td>Ninguna</td>
+<td>En nefropatía terminal; hemorragia, eritrocitosis, neoplasia; depende de diálisis</td>
+</tr>
+<tr>
+<td>Quistes simples</td>
+<td>Ninguna</td>
+<td>Hematuria microscópica; <strong>benigna</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Morfológicamente, la del adulto da riñones enormes con quistes de hasta 3-4 cm sin parénquima visible y nefronas funcionantes dispersas; la de la infancia, riñones de aspecto externo normal con quistes pequeños y canales dilatados <strong>perpendiculares a la superficie cortical</strong>, y quistes hepáticos con fibrosis portal. <span class="cite">diapo 37-44</span></p>
+<blockquote>
+<p>Error típico: memorizar solo la del adulto. La dominante se presenta a los 40-60 años; la recesiva mata en la lactancia y siempre trae fibrosis hepática.</p>
+</blockquote>
+<div class="qa"><p><strong>9. ¿Qué es la hidronefrosis, qué la causa y de qué está hecho un cálculo renal?</strong> La obstrucción urinaria aumenta la susceptibilidad a <strong>infección y cálculos</strong>, y si no se resuelve provoca <strong>atrofia renal permanente</strong>: <strong>hidronefrosis</strong> es la dilatación de la pelvis y los cálices con atrofia progresiva del riñón por obstrucción de la salida de la orina. Las causas se ordenan por nivel: <strong>pelvis</strong> (cálculos, tumores, estenosis ureteropélvica); <strong>uréter intrínseco</strong> (cálculos, tumores, coágulos, papilas desprendidas, inflamación); <strong>uréter extrínseco</strong> (embarazo, tumores pélvicos, fibrosis retroperitoneal, reflujo vesicoureteral); <strong>vejiga</strong> (cálculos, tumores, vejiga neurógena); <strong>próstata</strong> (hiperplasia, carcinoma, prostatitis) y <strong>uretra</strong> (válvula posterior, tumores). Mientras más distal el bloqueo, más tardía la hidronefrosis; en casos avanzados el riñón queda como estructura quística de pared fina de 15-20 cm.</p></div>
+<p>Litiasis: <strong>oxalato y fosfato cálcico 70%</strong> (hipercalciuria idiopática 50%, hipercalciuria con hipercalcemia 10%, hiperoxaluria 5%, entérica 4,5%, primaria 0,5%), <strong>estruvita 5-10%</strong>, <strong>ácido úrico 5-10%</strong>, <strong>cistina 1-2%</strong>, otras o desconocidas ±5%. Son unilaterales en el 80%, se forman en cálices, pelvis y vejiga, miden 2-3 mm en la pelvis y pueden adoptar la forma ramificada de <strong>cálculo coraliforme</strong> que moldea el sistema pielocalicial. <span class="cite">diapo 45-47, 49-51</span></p>
+<blockquote>
+<p>Error típico: decir que el ácido úrico es el cálculo más frecuente. Manda el oxalato cálcico; el ácido úrico comparte el 5-10% con la estruvita.</p>
+</blockquote>
+<div class="qa"><p><strong>10. ¿Qué tumores renales benignos y malignos describe la clase y qué distingue a los subtipos del carcinoma de células renales?</strong> <strong>Benignos:</strong> adenoma papilar renal (la diapositiva lo escribe entre signos de interrogación), <strong>angiomiolipoma</strong> y <strong>oncocitoma</strong>. <strong>Malignos:</strong> <strong>carcinoma de células renales</strong> en sus variantes de <strong>células claras, papilar, cromófobo, con translocación de Xp11 y del conducto colector (de Bellini)</strong>, más el <strong>carcinoma urotelial de la pelvis renal</strong>. El de <strong>células claras</strong> nace del <strong>epitelio tubular proximal</strong>, suele ser solitario y unilateral, es una masa esférica <strong>amarilla</strong> por los lípidos, con necrosis y hemorragia y márgenes bien definidos; el patrón va de sólido a trabecular o tubular, con citoplasma claro rico en glucógeno y lípidos, vasculatura delicada y <strong>tendencia a invadir la vena renal</strong> como columna sólida hasta la cava y el corazón derecho. El <strong>papilar</strong> se origina en los <strong>túbulos contorneados distales</strong>, es multifocal y bilateral, hemorrágico y quístico, con papilas de células cúbicas, <strong>macrófagos espumosos</strong> en el eje y <strong>cuerpos de psamoma</strong>. El <strong>cromófobo</strong> tiene células eosinófilas pálidas con <strong>halo perinuclear</strong> en láminas sólidas alrededor de los vasos. El del <strong>conducto colector</strong> es raro, con canales irregulares tapizados por epitelio muy atípico <strong>en tachuela</strong>. Los cambios <strong>sarcomatoides</strong> son infrecuentes en todos los tipos y de mal pronóstico. <span class="cite">diapo 53-57</span></p></div>
+<blockquote>
+<p>Error típico: reducir el carcinoma renal a la variante de células claras y olvidar la invasión venosa, que es su rasgo macroscópico más característico. También es error llamar benigno al adenoma papilar sin la reserva que pone la diapositiva.</p>
+</blockquote>
+
+</section><section id="sec-04-erratas-del-material" class="card">
+<div class="section-kicker"><span class="n">04</span> Erratas del material</div>
+<h2>Erratas del material</h2>
+<ul>
+<li>Diapo 38: la diapositiva escribe «TUMOR MALIGNOS»; es <strong>tumores malignos</strong>.</li>
+<li>Diapo 53: «EL CARCINOMA CON TRASLOCACION DE XP11»; es <strong>translocación de Xp11</strong>.</li>
+<li>Diapo 44: pie de figura «NP autosómica recesiva dela infancia»; falta el espacio.</li>
+<li>Diapo 15: la fila <strong>Vasculopatías</strong> de la tabla 20.8 queda sin ítems en la diapositiva.</li>
+<li>Diapo 50: el OCR pierde tres cifras de la tabla 20.13 («70», «10%» y «±5»); las cifras de la respuesta 9 provienen de la tabla restituida.</li>
+</ul>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en Robbins y Cotran, <em>Patología Estructural y Funcional</em>, 10ª ed. No se distribuyen los PDF originales.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<dialog id="figDialog" class="fig-dialog" aria-label="Visor de figuras">
+  <button class="fig-dialog-close" type="button" aria-label="Cerrar">Cerrar</button>
+  <img id="figDialogImg" alt="">
+  <p id="figDialogCaption"></p>
+</dialog>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>16. Cabeza y cuello · Repaso C2 · Anatomía Patológica UBB</title>
+<meta name="description" content="Diez preguntas generales del capítulo 16. Precancerosas, laringe y salivales.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="16. Cabeza y cuello · Repaso C2 · Anatomía Patológica UBB">
+<meta property="og:description" content="Diez preguntas generales del capítulo 16. Precancerosas, laringe y salivales.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.qa{border-left:3px solid #7f1d1d;padding:.1rem 0 .1rem 1rem;margin:1.4rem 0 .2rem}
+.qa p{margin:.2rem 0}
+.qa strong:first-child{color:#7f1d1d}
+[data-theme="dark"] .qa strong:first-child{color:#e8a5a5}
+.qa + blockquote{margin:.2rem 0 1.5rem 1rem;border-left:2px solid var(--line);color:var(--muted);font-size:.92rem}
+.qa + blockquote p{margin:.2rem 0}
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem}
+.rep-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;background:var(--surface)}
+.rep-grid a:hover{border-color:#7f1d1d}
+.rep-grid .n{font-family:var(--font-mono,monospace);font-size:.8rem;color:var(--muted)}
+.rep-grid h3{margin:.15rem 0 .3rem;font-size:1rem}
+.rep-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Repaso general</p>
+    <h1>16. Cabeza y cuello</h1>
+    <p class="lede">Diez preguntas generales del capítulo 16. Precancerosas, laringe y salivales.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>10</strong></div><div><span>Fuente</span><strong>Clase, 71 diapositivas</strong></div><div><span>Citas</span><strong>diapositiva</strong></div><div><span>Capítulo</span><strong>16</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-alcance">Alcance</a></li>
+        <li><a href="#sec-02-esqueleto">Esqueleto</a></li>
+        <li><a href="#sec-03-las-diez">Las diez</a></li>
+        <li><a href="#sec-04-erratas-del-material">Erratas del material</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html">Repaso C2</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-alcance" class="card">
+<div class="section-kicker"><span class="n">01</span> Alcance</div>
+<h2>Alcance</h2>
+<blockquote>
+<p>Clase 16 (Cabeza y cuello), 71 diapositivas. Diez preguntas generales. Quedan fuera las cifras aisladas, el tratamiento y los casos clínicos.</p>
+</blockquote>
+</section><section id="sec-02-esqueleto" class="card">
+<div class="section-kicker"><span class="n">02</span> Esqueleto</div>
+<h2>Esqueleto</h2>
+<ol type="1">
+<li><strong>Cavidad oral:</strong> caries, gingivitis y periodontitis; lesiones reactivas (aftas, fibroma irritativo, granuloma piógeno); precancerosas (leucoplasia, eritroplasia, leucoeritroplasia).</li>
+<li><strong>Carcinoma epidermoide:</strong> 95% de los cánceres de cabeza y cuello; variante queratinizante VPH negativa con precursor, y variante no queratinizante VPH positiva sin precursor; p16 como marcador; metástasis ganglionar cervical.</li>
+<li><strong>Odontógenos:</strong> quistes inflamatorios frente a del desarrollo; tumores del epitelio, del mesénquima o de ambos.</li>
+<li><strong>Nariz, senos y nasofaringe:</strong> rinitis y pólipos; papiloma nasosinusal; angiofibroma, estesioneuroblastoma y carcinoma NUT; carcinoma nasofaríngeo asociado a VEB.</li>
+<li><strong>Laringe:</strong> nódulo reactivo, papiloma por VPH 6 y 11, carcinoma epidermoide del fumador crónico.</li>
+<li><strong>Cuello y salivales:</strong> quiste branquial, quiste tirogloso, paraganglioma; adenoma pleomorfo y Warthin como benignos, mucoepidermoide y adenoideo quístico como malignos.</li>
+</ol>
+
+</section><section id="sec-03-las-diez" class="card">
+<div class="section-kicker"><span class="n">03</span> Las diez</div>
+<h2>Las diez</h2>
+<div class="qa"><p><strong>1. ¿Cuáles son las lesiones inflamatorias y reactivas más frecuentes de la cavidad oral y cómo se distinguen?</strong> La caries es desmineralización focal del esmalte y la dentina por ácidos de la fermentación bacteriana del azúcar, y es la causa más común de pérdida dental en menores de 35 años. La gingivitis es inflamación de la mucosa que rodea los dientes por placa y cálculos, y es reversible. La periodontitis es inflamación crónica que destruye ligamento periodontal, hueso alveolar y cemento, con pérdida eventual del diente. Las úlceras aftosas son superficiales, dolorosas, frecuentes y recidivantes, de etiología desconocida. El fibroma por irritación, también llamado fibroma traumático o hiperplasia fibrosa focal, y el granuloma piógeno son lesiones reactivas frecuentes; se suman el fibroma osificante periférico y el granuloma periférico de células gigantes. <span class="cite">diapo 2, 3, 23</span></p></div>
+<blockquote>
+<p>Error típico: confundir gingivitis (mucosa, reversible) con periodontitis (destruye el soporte dentario).</p>
+</blockquote>
+<div class="qa"><p><strong>2. ¿Cómo se definen la leucoplasia, la eritroplasia y la leucoeritroplasia, y cuál es más ominosa?</strong> La OMS define la leucoplasia como una mancha o placa blanca que no se puede desprender y no puede caracterizarse clínica ni patológicamente como otra enfermedad. La eritroplasia es menos común y más ominosa: un área roja, aterciopelada y posiblemente erosionada. La leucoeritroplasia moteada es una forma intermedia. Histológicamente la leucoplasia va desde hiperqueratosis sobre epitelio acantósico ordenado hasta displasia marcada o carcinoma in situ; en la eritroplasia casi el 90% muestra displasia grave, carcinoma in situ o carcinoma mínimamente invasivo. <span class="cite">diapo 11, 12</span></p></div>
+<blockquote>
+<p>Error típico: creer que toda leucoplasia es benigna o que la eritroplasia es la lesión blanca habitual.</p>
+</blockquote>
+<div class="qa"><p><strong>3. ¿Cuáles son las dos variantes del carcinoma epidermoide de cabeza y cuello y en qué se diferencian?</strong> El 95% de los tumores malignos de cabeza y cuello son carcinoma epidermoide; el resto son sobre todo adenocarcinomas de glándulas salivales. En la orofaringe hasta el 80% alberga variantes oncogénicas del VPH, en particular el VPH-16. El carcinoma queratinizante «clásico» VPH negativo predomina en la cara ventral de la lengua, el suelo de la boca, el labio inferior, el paladar blando y la encía, y suele estar precedido por leucoplasia o eritroplasia; se presenta como placas elevadas, firmes y nacaradas que luego se ulceran e induran. El carcinoma asociado al VPH es en general no queratinizante, surge en las criptas amigdalinas, la base de la lengua, el paladar blando y la faringe, tiende a crecer sin lesión premaligna identificable y se manifiesta como un tumor primario pequeño con adenopatías cervicales relevantes. <span class="cite">diapo 14, 16</span></p></div>
+<blockquote>
+<p>Error típico: atribuir todo carcinoma epidermoide oral al tabaco y al alcohol; el de orofaringe se asocia sobre todo a VPH.</p>
+</blockquote>
+<div class="qa"><p><strong>4. ¿Cómo progresa el carcinoma epidermoide queratinizante, qué valor tiene el grado histológico y por dónde disemina?</strong> Comienza como lesión displásica que puede progresar o no a displasia de espesor total (carcinoma in situ) antes de infiltrar el estroma; a diferencia del cáncer de cérvix, el carcinoma in situ no siempre precede a la invasión. El grado de diferenciación, dado por la queratinización, no se correlaciona con el comportamiento ni con la velocidad de crecimiento. Infiltra localmente antes de metastatizar: los ganglios cervicales son el sitio más común de metástasis locorregional y los sitios a distancia son los ganglios mediastínicos, los pulmones, el hígado y los huesos, a menudo ya presentes al diagnóstico. En la variante VPH positiva los nidos basaloides no queratinizantes crecen dentro de láminas de linfocitos y la fuerte expresión de p16 es el marcador inmunohistoquímico, confirmable con PCR o hibridación in situ para ARNm de E6 y E7. <span class="cite">diapo 18</span></p></div>
+<blockquote>
+<p>Error típico: usar el grado de diferenciación como pronóstico; no predice el comportamiento.</p>
+</blockquote>
+<div class="qa"><p><strong>5. ¿Cómo se clasifican los quistes y los tumores odontógenos?</strong> Los quistes odontógenos se dividen en inflamatorios , quiste radicular, quiste residual y quiste paradental, y del desarrollo , quiste dentígero, queratoquiste odontógeno, quiste gingival, quiste de erupción, quiste periodontal lateral, quiste odontógeno glandular, quiste odontógeno epitelial calcificante y quiste del conducto nasopalatino. Los tumores se agrupan según el tejido de origen: del epitelio odontógeno (ameloblastoma, tumor odontógeno epitelial calcificante, escamoso y adenomatoide; carcinomas ameloblástico, esclerosante, de células claras, de células fantasma y epidermoide intraóseo primario), del mesénquima odontógeno (fibroma odontógeno, mixoma odontógeno, cementoblastoma) y de epitelio más mesénquima (odontoma compuesto y complejo, fibroma ameloblástico, fibrodontoma ameloblástico, tumor de células fantasma dentinógeno; el fibrosarcoma ameloblástico como maligno). <span class="cite">diapo 21, 22</span></p></div>
+<blockquote>
+<p>Error típico: asumir que todo quiste odontógeno es inflamatorio; los del desarrollo son la mitad de la clasificación.</p>
+</blockquote>
+<div class="qa"><p><strong>6. ¿Qué lesiones inflamatorias y necrosantes afectan la nariz y los senos paranasales?</strong> Las inflamatorias son rinitis infecciosa, rinitis alérgica, pólipos nasales, rinitis crónica y sinusitis. Los pólipos corresponden a un estroma edematoso revestido por epitelio respiratorio, con infiltrado rico en eosinófilos. Las lesiones necrosantes de la nariz y las vías respiratorias superiores incluyen infecciones fúngicas agudas, granulomatosis con polivasculitis (granulomatosis de Wegener) y linfoma extraganglionar de linfocitos NK/T de tipo nasal. <span class="cite">diapo 24, 25</span></p></div>
+<blockquote>
+<p>Error típico: reducir la patología nasal a la rinitis alérgica y olvidar las lesiones necrosantes, que son las de peor pronóstico.</p>
+</blockquote>
+<div class="qa"><p><strong>7. ¿Qué tumores caracterizan la nariz, los senos y la nasofaringe?</strong> El papiloma nasosinusal es una neoplasia benigna de la mucosa respiratoria con formas exofítica, endofítica o invertida , el epitelio neoplásico crece hacia el estroma, y oncocítica. El angiofibroma nasofaríngeo es un tumor benigno muy vascularizado que se presenta casi exclusivamente en hombres adolescentes. El neuroblastoma olfativo o estesioneuroblastoma surge de células olfatorias neuroectodérmicas de la parte superior de la cavidad nasal, tiene distribución bimodal a los 15 y 50 años, se compone de células pequeñas, redondas y azules y es positivo para enolasa neuronal específica, sinaptofisina, CD56 y cromogranina. El carcinoma de la línea media NUT es raro, ocurre en nasofaringe, glándula salival o estructuras de la línea media, se asocia a translocaciones y se confunde con carcinoma escamoso. El carcinoma nasofaríngeo tiene distribución geográfica distintiva, relación estrecha con el tejido linfoide y asociación con el virus de Epstein Barr; se clasifica en queratinizante, no queratinizante y basaloide, y la variante indiferenciada forma sincitios infiltrados por linfocitos T, con EBER-1 o LMP-1 demostrables. <span class="cite">diapo 26, 27, 29, 31, 33, 34, 35</span></p></div>
+<blockquote>
+<p>Error típico: confundir el papiloma invertido con un carcinoma por su crecimiento endofítico; es benigno.</p>
+</blockquote>
+<div class="qa"><p><strong>8. ¿Cómo se diferencian el nódulo reactivo, el papiloma y el carcinoma de laringe?</strong> Los nódulos reactivos o pólipos de cuerdas vocales están revestidos por epitelio escamoso que puede queratinizarse, hiperplasarse o mostrar displasia leve, sobre un núcleo de tejido conjuntivo mixoide laxo, a veces fibroso, fibrinoide o muy vascularizado. El papiloma escamoso y la papilomatosis son neoplasias benignas de las cuerdas vocales verdaderas, con proliferaciones exofíticas blandas que rara vez superan 1 cm; la papilomatosis infantil se debe a VPH 6 y 11 adquirido en el canal del parto. El carcinoma de laringe es característicamente un carcinoma epidermoide en hombres fumadores crónicos; cerca del 95% de los carcinomas laríngeos son carcinoma epidermoide, la mayoría se origina en las cuerdas vocales y puede afectar epiglotis, pliegues aritenoepiglóticos o senos piriformes, pasando de lesión in situ a masas fungiformes ulceradas. <span class="cite">diapo 38, 39, 41, 42</span></p></div>
+<blockquote>
+<p>Error típico: llamar «pólipo» al carcinoma; la masa grande, ulcerada e infiltrante es carcinoma, no nódulo del cantante.</p>
+</blockquote>
+<div class="qa"><p><strong>9. ¿Cómo se distinguen el quiste branquial, el quiste del conducto tirogloso y el paraganglioma cervical?</strong> El quiste branquial deriva en su mayoría de restos del segundo arco branquial (segunda bolsa), está revestido por epitelio cilíndrico estratificado, escamoso o seudoestratificado, tiene pared con tejido linfoide y centros germinales prominentes y contenido claro, acuoso o mucinoso; aparece en adultos jóvenes. El quiste del conducto tirogloso se reviste por epitelio escamoso estratificado o cilíndrico seudoestratificado y su pared incluye agregados linfoides o restos tiroideos; se relaciona con un descenso incompleto del primordio tiroideo desde el orificio ciego de la base de la lengua. El paraganglioma se origina en células neuroendocrinas de los sistemas simpático y parasimpático: los paravertebrales tienen conexiones simpáticas y los de los grandes vasos de cabeza y cuello están inervados por el parasimpático. El tumor del cuerpo carotídeo es el paraganglioma parasimpático característico, con nidos o zellballen de células principales rodeados por tabiques vasculares, positividad para cromogranina, sinaptofisina, enolasa neuronal específica, CD56 y CD57, y células sustentaculares positivas para S-100; el 60% de los paragangliomas extrasuprarrenales son de cabeza y cuello, y los hereditarios se asocian a mutaciones de la succinato deshidrogenasa. <span class="cite">diapo 46, 47, 48, 49, 51</span></p></div>
+<blockquote>
+<p>Error típico: ubicar el quiste branquial en la línea media; el del tirogloso es el de la línea media y se mueve con la deglución.</p>
+</blockquote>
+<div class="qa"><p><strong>10. ¿Cuáles son los cuatro tumores de glándulas salivales que hay que saber y qué los define?</strong> El adenoma pleomorfo es la neoplasia más frecuente de glándulas salivales y está compuesto por células ductales, mioepiteliales y mesenquimatosas; su cápsula no está completamente desarrollada en algunos sitios, sobre todo el paladar, por lo que la enucleación simple recidiva. El tumor de Warthin es la segunda neoplasia más frecuente, surge casi exclusivamente en la parótida y muestra una doble capa de células oncocíticas , cilíndrica en la luz y cúbica por fuera, sobre un estroma linfoide con centros germinales. El carcinoma mucoepidermoide es el tumor maligno primario más frecuente, la mayoría en parótida, con células escamosas, mucosas e intermedias, sin cápsula bien definida, y se subclasifica en grado bajo, intermedio y alto. El carcinoma adenoideo quístico ocurre en el 50% de los casos en glándulas salivales menores, tiene patrón cribiforme «en queso suizo» , además de tubular y sólido, y se caracteriza por infiltración perineural. <span class="cite">diapo 54, 55, 56, 59, 60, 62, 63, 65, 66, 67</span></p></div>
+<blockquote>
+<p>Error típico: recordar solo el adenoma pleomorfo; el mucoepidermoide es el maligno más frecuente y el adenoideo quístico el de las glándulas menores.</p>
+</blockquote>
+
+</section><section id="sec-04-erratas-del-material" class="card">
+<div class="section-kicker"><span class="n">04</span> Erratas del material</div>
+<h2>Erratas del material</h2>
+<ul>
+<li>Diapos 37, 41 y 43: la clase escribe <strong>«CARCIMOMA»</strong> de laringe; es carcinoma.</li>
+<li>Diapo 45: escribe <strong>«otoesclerosis»</strong>; el término correcto es otosclerosis, como dice la diapo 44.</li>
+<li>Diapo 2: «ESTRUCTURAVDEL» e «INFLAMATORIOQUE» son erratas del material; leer «estructura del» e «inflamatorio que».</li>
+<li>Diapo 46: atribuye el quiste branquial al «2 arco branquial»; la diapo 51 y el Robbins hablan de segunda bolsa o hendidura branquial.</li>
+<li>Diapo 54: la tabla trae «mucoepidermolde» y «Adenorna»; leer mucoepidermoide y adenoma.</li>
+<li>Diapo 51: el OCR omite que los paragangliomas hereditarios de cabeza y cuello se asocian a mutaciones del gen de la succinato deshidrogenasa.</li>
+</ul>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en Robbins y Cotran, <em>Patología Estructural y Funcional</em>, 10ª ed. No se distribuyen los PDF originales.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<dialog id="figDialog" class="fig-dialog" aria-label="Visor de figuras">
+  <button class="fig-dialog-close" type="button" aria-label="Cerrar">Cerrar</button>
+  <img id="figDialogImg" alt="">
+  <p id="figDialogCaption"></p>
+</dialog>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>

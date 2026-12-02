@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15. Pulmón · Repaso C2 · Anatomía Patológica UBB</title>
+<meta name="description" content="Diez preguntas generales del capítulo 15. SDRA, EPOC, intersticiales y tumores.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="15. Pulmón · Repaso C2 · Anatomía Patológica UBB">
+<meta property="og:description" content="Diez preguntas generales del capítulo 15. SDRA, EPOC, intersticiales y tumores.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.qa{border-left:3px solid #7f1d1d;padding:.1rem 0 .1rem 1rem;margin:1.4rem 0 .2rem}
+.qa p{margin:.2rem 0}
+.qa strong:first-child{color:#7f1d1d}
+[data-theme="dark"] .qa strong:first-child{color:#e8a5a5}
+.qa + blockquote{margin:.2rem 0 1.5rem 1rem;border-left:2px solid var(--line);color:var(--muted);font-size:.92rem}
+.qa + blockquote p{margin:.2rem 0}
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem}
+.rep-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;background:var(--surface)}
+.rep-grid a:hover{border-color:#7f1d1d}
+.rep-grid .n{font-family:var(--font-mono,monospace);font-size:.8rem;color:var(--muted)}
+.rep-grid h3{margin:.15rem 0 .3rem;font-size:1rem}
+.rep-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Repaso general</p>
+    <h1>15. Pulmón</h1>
+    <p class="lede">Diez preguntas generales del capítulo 15. SDRA, EPOC, intersticiales y tumores.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>10</strong></div><div><span>Fuente</span><strong>Clase, 140 diapositivas</strong></div><div><span>Citas</span><strong>diapositiva</strong></div><div><span>Capítulo</span><strong>15</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-alcance">Alcance</a></li>
+        <li><a href="#sec-02-esqueleto">Esqueleto</a></li>
+        <li><a href="#sec-03-las-diez">Las diez</a></li>
+        <li><a href="#sec-04-erratas-del-material">Erratas del material</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html">Repaso C2</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-alcance" class="card">
+<div class="section-kicker"><span class="n">01</span> Alcance</div>
+<h2>Alcance</h2>
+<blockquote>
+<p>Clase 15 (<code>PULMON.pptx</code>, diapos 1-48, y <code>PULMON 2.pptx</code>, diapos 49-140), 140 diapositivas. Diez preguntas generales. Quedan fuera las anomalías congénitas (diapo 2), la atelectasia (diapo 3), la neumonitis por hipersensibilidad (73-75), las intersticiales del tabaquismo (76-79), la proteinosis alveolar (80-82), el trasplante (119-121) y las cifras sueltas.</p>
+</blockquote>
+</section><section id="sec-02-esqueleto" class="card">
+<div class="section-kicker"><span class="n">02</span> Esqueleto</div>
+<h2>Esqueleto</h2>
+<ol type="1">
+<li><strong>Dos patrones funcionales:</strong> obstructivas (aumento de la resistencia al flujo en cualquier nivel de la vía) y restrictivas (menor expansión del parénquima y capacidad pulmonar total disminuida).</li>
+<li><strong>Edema y lesión alveolar:</strong> edema hemodinámico por presión hidrostática (insuficiencia cardíaca izquierda) frente a edema por lesión de la pared alveolar; el SDRA es daño alveolar difuso con membranas hialinas.</li>
+<li><strong>Obstructivas:</strong> EPOC = enfisema (ácino, destrucción de pared) + bronquitis crónica (bronquio, moco); asma (obstrucción reversible, eosinófilos) y bronquiectasias (dilatación permanente por destrucción de músculo y elástico).</li>
+<li><strong>Restrictivas intersticiales:</strong> fibrosis con focos fibroblásticos y panal de abeja (neumonía intersticial habitual/FPI), neumoconiosis por carbón, sílice y amianto.</li>
+<li><strong>Vasculares:</strong> tromboembolia (émbolo venoso, infarto hemorrágico en cuña), hipertensión pulmonar (≥25 mmHg, lesión plexiforme) y Goodpasture (anticuerpos anti-membrana basal).</li>
+<li><strong>Infecciones y tumores:</strong> neumonía lobular en cuatro estadios; carcinoma (adenocarcinoma, epidermoide, células pequeñas) y pleura (mesotelioma frente a tumor fibroso solitario).</li>
+</ol>
+
+</section><section id="sec-03-las-diez" class="card">
+<div class="section-kicker"><span class="n">03</span> Las diez</div>
+<h2>Las diez</h2>
+<div class="qa"><p><strong>1. ¿Cuáles son los dos grandes mecanismos del edema pulmonar y qué causas entran en cada uno?</strong> El edema pulmonar puede ser consecuencia de alteraciones hemodinámicas o del incremento de la permeabilidad capilar. <span class="cite">diapo 4</span> <strong>Hemodinámico:</strong> aumento de la presión hidrostática por insuficiencia cardíaca izquierda (la causa frecuente), sobrecarga de volumen u obstrucción de una vena pulmonar; descenso de la presión oncótica por hipoalbuminemia, síndrome nefrótico, hepatopatía o enteropatía con pérdida de proteínas; y obstrucción linfática, poco frecuente. <span class="cite">diapo 5</span> <strong>Por lesión de la pared alveolar:</strong> directa, por neumonía bacteriana, concentraciones altas de O₂, humo, aspiración (gástrico, seudoahogamiento), radiación o traumatismo pulmonar; e indirecta, por síndrome de respuesta inmunitaria sistémica (sepsis, quemaduras, pancreatitis, traumatismo extenso), transfusión y fármacos o tóxicos (bleomicina, metadona, anfotericina B, heroína, cocaína, queroseno, paraquat). <span class="cite">diapo 5</span> Queda un grupo de origen desconocido: grandes altitudes y edema neurógeno por traumatismo del sistema nervioso central. <span class="cite">diapo 5</span> En el edema hemodinámico la histología muestra capilares alveolares ingurgitados y un trasudado intraalveolar rosado pálido, finamente granuloso, con hemorragias y macrófagos cargados de hemosiderina. <span class="cite">diapo 6</span></p></div>
+<blockquote>
+<p>Error típico: tratar todo edema como cardiogénico. El grupo por lesión de pared alveolar es el que produce exudado rico en proteínas y es la puerta de entrada al SDRA.</p>
+</blockquote>
+<div class="qa"><p><strong>2. ¿Qué es el SDRA, cómo se desencadena y cuál es su hallazgo histológico característico?</strong> La lesión pulmonar aguda se caracteriza por hipoxemia de inicio brusco y edema pulmonar bilateral en ausencia de insuficiencia cardíaca, es decir, edema de pulmón no cardiogénico; el SDRA es la manifestación grave de esa lesión. <span class="cite">diapo 7</span> Se asocia a infección (sepsis, neumonía difusa, aspirado gástrico), lesiones físicas (traumatismo incluido el craneal, contusión, seudoahogamiento, embolia grasa, quemaduras, radiación), irritantes inhalados, lesión química (heroína, metadona, ácido acetilsalicílico, barbitúricos, paraquat), causas hematológicas (lesión pulmonar asociada a transfusión, CID) y otras (pancreatitis, uremia, derivación cardiopulmonar, hipersensibilidad). Cuatro de ellas , sepsis, infecciones pulmonares difusas, aspirado gástrico y traumatismo craneal, reúnen más de la mitad de los casos. <span class="cite">diapo 8</span> Mecanismo: se lesionan las células endoteliales y el epitelio alveolar (célula de tipo I necrótica, surfactante inactivado); el macrófago alveolar libera TNF, IL-1, quimiocinas, especies reactivas del oxígeno y proteasas, lo que secuestra y atrae neutrófilos al alvéolo, con fibrina, membrana hialina, edema intersticial y procolágeno del fibroblasto. La lesión epitelial y endotelial con la inflamación secundaria es la clave que inicia el daño. <span class="cite">diapo 9</span> <span class="cite">diapo 12</span> Histología: membranas hialinas céreas que recubren las paredes alveolares, formadas por líquido de edema rico en fibrina mezclado con restos de células epiteliales necróticas, acompañadas de edema, neutrófilos y macrófagos dispersos y necrosis epitelial. <span class="cite">diapo 10</span> <span class="cite">diapo 12</span> Fases: exudativa aguda (pulmón denso, firme, rojo y empastado), proliferativa u organizada (proliferan neumocitos de tipo II y se forma tejido de granulación) y fibrótica tardía (engrosamiento fibrótico de los tabiques). <span class="cite">diapo 10</span></p></div>
+<blockquote>
+<p>Error típico: buscar un infiltrado neutrofílico masivo como criterio. El hallazgo característico es la membrana hialina que tapiza el alvéolo.</p>
+</blockquote>
+<div class="qa"><p><strong>3. ¿Qué distingue una enfermedad obstructiva de una restrictiva y cómo se ordena el espectro de la EPOC?</strong> Las obstructivas aumentan la resistencia al flujo de aire por una enfermedad respiratoria difusa que afecta a cualquier nivel de las vías respiratorias; las restrictivas reducen la expansión del parénquima pulmonar y tienen una capacidad pulmonar total disminuida. <span class="cite">diapo 13</span> Obstructivas frecuentes: enfermedad pulmonar obstructiva crónica (enfisema y bronquitis crónica), asma y bronquiectasias. <span class="cite">diapo 14</span> El espectro de la EPOC se ordena por localización y cambio anatomopatológico: bronquitis crónica (bronquio: hiperplasia de glándulas mucosas e hipersecreción; tabaco y contaminantes; tos con esputo), bronquiectasias (bronquio: dilatación y cicatrización; infecciones persistentes o graves; tos con esputo purulento y fiebre), asma (bronquio: hiperplasia del músculo liso, exceso de moco e inflamación; causas inmunitarias o no definidas; sibilancias, tos y disnea episódicas), enfisema (ácino: aumento del espacio aéreo y destrucción de la pared; tabaco; disnea) y bronquiolitis o enfermedad de vías pequeñas (bronquiolo: cicatrización u obliteración inflamatoria; tabaco, contaminantes; tos y disnea). <span class="cite">diapo 15</span> Las formas se superponen: la lesión crónica por tabaco produce enfisema, bronquitis crónica y enfermedad de vías pequeñas, mientras el asma queda aparte como hiperrespuesta bronquial con obstrucción reversible. <span class="cite">diapo 16</span></p></div>
+<blockquote>
+<p>Error típico: ubicar el enfisema en el bronquio. El enfisema es acinar, distal al bronquiolo terminal; la bronquitis y el asma son enfermedades bronquiales.</p>
+</blockquote>
+<div class="qa"><p><strong>4. ¿Cómo se definen el enfisema y la bronquitis crónica, y en qué se oponen clínicamente?</strong> El enfisema es el aumento de tamaño irreversible de los espacios aéreos distales al bronquiolo terminal, con destrucción de sus paredes; tiene cuatro patrones: centroacinar o centrolobulillar, panacinar o panlobulillar, paraseptal o acinar distal, e irregular. <span class="cite">diapo 17</span> El centroacinar dilata primero el bronquiolo respiratorio y el panacinar el alvéolo y el conducto alveolar; <span class="cite">diapo 18</span> el panacinar extenso es el patrón del déficit de α1-antitripsina. <span class="cite">diapo 19</span> <span class="cite">diapo 25</span> Patogenia: al tabaquismo o los contaminantes con predisposición genética, o al déficit congénito de α1-antitripsina, siguen estrés oxidativo, apoptosis y células inflamatorias con liberación de mediadores y un desequilibrio proteasa-antiproteasa que destruye la pared alveolar; el efecto lo producen sobre todo elastasas y oxidantes de los neutrófilos. <span class="cite">diapo 20</span> <span class="cite">diapo 25</span> La bronquitis crónica se define clínicamente como tos persistente con expectoración durante al menos 3 meses, al menos 2 años consecutivos, sin otra causa identificable. <span class="cite">diapo 22</span> Su morfología es inflamación crónica, hipertrofia del músculo liso, hiperplasia de células caliciformes y aumento de las glándulas secretoras de moco; el cambio más llamativo es el aumento de las glándulas, que se mide con el índice de Reid (normal 0,4, aumentado en proporción a la intensidad y duración). <span class="cite">diapo 23</span> El contraste clásico: la bronquitis aparece a los 40-45 años, con disnea leve y tardía, tos temprana con esputo abundante, infecciones frecuentes, insuficiencia respiratoria precoz y corazón pulmonar frecuente, resistencia de vías aumentada, retracción elástica normal, radiografía con vasos prominentes y corazón grande, y aspecto «abotargado azul». El enfisema aparece a los 50-75 años, con disnea intensa y temprana, tos tardía con esputo escaso, infecciones ocasionales, insuficiencia respiratoria terminal y corazón pulmonar infrecuente, resistencia normal o levemente aumentada, retracción elástica baja, hiperinsuflación con corazón de tamaño normal y aspecto «soplador rosado». <span class="cite">diapo 24</span></p></div>
+<blockquote>
+<p>Error típico: decir que el enfisema aumenta la retracción elástica. La pierde: por eso hay hiperinsuflación y el aire queda atrapado.</p>
+</blockquote>
+<div class="qa"><p><strong>5. ¿Qué separa la obstrucción del asma de la de las bronquiectasias?</strong> El asma es una enfermedad heterogénea con inflamación crónica de las vías respiratorias y obstrucción variable del flujo espiratorio, que da sibilancias, disnea, opresión torácica y tos variables en tiempo e intensidad; se clasifica en atópica (hipersensibilidad mediada por IgE), no atópica, medicamentosa y ocupacional. <span class="cite">diapo 28</span> La atópica es una reacción mediada por Th2 e IgE con fase aguda y tardía, cuyas citocinas importantes son IL-4, IL-5 e IL-13; los eosinófilos son la célula inflamatoria clave, con participación de mastocitos, neutrófilos y linfocitos T. La obstrucción es reversible por broncoconstricción, edema agudo y taponamiento por moco. <span class="cite">diapo 31</span> Su morfología incluye tapones de moco firmes con epitelio desprendido, espirales de Curschmann, eosinófilos abundantes y cristales de Charcot-Leyden, más la remodelación: engrosamiento de la pared, fibrosis de la membrana subbasal por colágeno I y III, aumento de la vascularización, de glándulas submucosas y de células caliciformes, e hipertrofia o hiperplasia del músculo liso. <span class="cite">diapo 29</span> Esa remodelación añade un componente irreversible a la obstrucción. <span class="cite">diapo 31</span> Las bronquiectasias son la destrucción del músculo liso y del tejido elástico por inflamación derivada de infecciones persistentes o graves, que provoca dilatación permanente de bronquios y bronquiolos. Se desarrollan en relación con afecciones congénitas o hereditarias que predisponen a infección crónica, neumonía necrosante grave, obstrucción bronquial y trastornos inmunitarios; la mitad son idiopáticas. <span class="cite">diapo 32</span> Morfología: afectan bilateralmente los lóbulos inferiores y las vías de trayecto vertical, más intensamente los bronquios distales; la dilatación puede llegar a cuatro veces el tamaño normal y los bronquios se siguen casi hasta la pleura (en el pulmón normal no se ven a menos de 2-3 cm de la superficie), con aspecto quístico lleno de secreciones mucopurulentas. <span class="cite">diapo 33</span></p></div>
+<blockquote>
+<p>Error típico: llamar reversible a la obstrucción de las bronquiectasias. La dilatación es permanente porque se destruyó músculo liso y tejido elástico.</p>
+</blockquote>
+<div class="qa"><p><strong>6. ¿Cómo se clasifican las enfermedades intersticiales difusas crónicas y cómo se distinguen la neumonía intersticial habitual, la inespecífica y la en organización criptógena?</strong> Los trastornos restrictivos se dividen en enfermedades intersticiales e infiltrantes crónicas (neumoconiosis, fibrosis intersticial de etiología desconocida) y trastornos de la pared torácica. <span class="cite">diapo 35</span> Las intersticiales crónicas se agrupan en fibrosantes (neumonía intersticial habitual o fibrosis pulmonar idiopática, neumonía intersticial inespecífica, neumonía en organización criptógena, asociada a enfermedad del tejido conjuntivo, neumoconiosis, reacciones medicamentosas, neumonitis por radiación), granulomatosas (sarcoidosis, neumonitis por hipersensibilidad), eosinófila, relacionadas con el tabaquismo (neumonía intersticial descamativa, EPID asociada a bronquiolitis) y otras (histiocitosis de células de Langerhans, proteinosis alveolar, neumonía intersticial linfoide). <span class="cite">diapo 36</span> La fibrosis pulmonar idiopática es un síndrome clínico-patológico de fibrosis intersticial progresiva e insuficiencia respiratoria, sinónimo de alveolitis fibrosante criptógena; su patrón histológico es la neumonía intersticial habitual, que <strong>no</strong> es patognomónico porque también se ve en enfermedad del tejido conjuntivo, neumonitis por hipersensibilidad crónica y asbestosis. <span class="cite">diapo 37</span> Morfología de la neumonía intersticial habitual: superficie pleural en empedrado, fibrosis subpleural y de predominio en lóbulos inferiores, focos fibroblásticos junto a lesiones fibróticas antiguas, y fibrosis densa con espacios quísticos revestidos por neumocitos de tipo II o epitelio bronquiolar (panal de abeja). <span class="cite">diapo 39</span> La neumonía intersticial inespecífica tiene patrón celular (inflamación intersticial crónica leve o moderada) o fibrosante (lesiones difusas o parcheadas, todas en el mismo estadio de desarrollo), sin focos fibroblásticos, panal de abeja, membranas hialinas ni granulomas; esa uniformidad es la distinción importante con la neumonía intersticial habitual. <span class="cite">diapo 43</span> La neumonía en organización criptógena muestra tapones polipoides de tejido conjuntivo laxo organizado (cuerpos de Masson) dentro de conductos alveolares, alvéolos y a menudo bronquiolos, de la misma antigüedad en todas las zonas, con estructura pulmonar normal y sin fibrosis intersticial ni panal de abeja. <span class="cite">diapo 44</span> En la sarcoidosis, la granulomatosa prototípica, el tejido afectado contiene granulomas no necrosantes bien formados de macrófagos epitelioides con células gigantes; la necrosis central es poco frecuente y puede haber cuerpos de Schaumann y asteroides. <span class="cite">diapo 68</span> La afectación pulmonar se describe en el 90% de los casos. <span class="cite">diapo 72</span> Regla funcional de todas ellas: disminución de la distensibilidad y de la capacidad vital forzada, con relación VEMS/CVF normal. <span class="cite">diapo 47</span></p></div>
+<blockquote>
+<p>Error típico: usar «neumonía intersticial habitual» como sinónimo de fibrosis pulmonar idiopática. Es el patrón histológico, y aparece en varias enfermedades.</p>
+</blockquote>
+<div class="qa"><p><strong>7. ¿Qué distingue las tres neumoconiosis principales?</strong> La neumoconiosis es la reacción de un pulmón no neoplásico ante la inhalación de polvos minerales del entorno laboral, y hoy incluye también las enfermedades inducidas por humos y vapores químicos. <span class="cite">diapo 50</span> Depende de la retención del polvo, el tamaño de las partículas, su solubilidad y citotoxicidad, su captación por células epiteliales, la activación del inflamasoma y el tabaquismo; <span class="cite">diapo 52</span> los macrófagos alveolares tienen el papel central, porque favorecen la inflamación y producen citocinas fibrogénicas. <span class="cite">diapo 66</span> <strong>Carbón:</strong> el espectro va de la antracosis asintomática a la neumoconiosis complicada o fibrosis masiva progresiva. <span class="cite">diapo 53</span> Hay máculas de 1-2 mm (macrófagos cargados de pigmento) y nódulos con una red delicada de colágeno, más intensos en lóbulos superiores y junto a los bronquiolos respiratorios; la fibrosis masiva progresiva son cicatrices ennegrecidas de 1 cm o más, con centro a menudo necrótico por isquemia. <span class="cite">diapo 54</span> <strong>Sílice:</strong> enfermedad por inhalación de dióxido de silicio cristalino proinflamatorio. <span class="cite">diapo 56</span> Da nódulos pequeños en ganglios hiliares y zonas superiores que coalescen en cicatrices duras; la lesión típica tiene un centro de fibras de colágeno arremolinadas y una periferia de macrófagos cargados de polvo, con partículas birrefringentes. Puede haber cavitación por tuberculosis sobreañadida o isquemia y calcificación en cáscara de huevo en los ganglios. <span class="cite">diapo 57</span> Añade mayor susceptibilidad a tuberculosis y duplica el riesgo de cáncer de pulmón. <span class="cite">diapo 66</span> <strong>Amianto:</strong> familia de silicatos hidratados cristalinos que se asocian a fibrosis y a varias formas de cáncer. <span class="cite">diapo 60</span> Se relaciona con seis procesos: fibrosis intersticial parenquimatosa (asbestosis), placas pleurales localizadas o fibrosis pleural difusa, derrames pleurales recurrentes, carcinoma de pulmón, mesotelioma y cáncer de laringe. <span class="cite">diapo 61</span> La asbestosis es una fibrosis intersticial difusa que se distingue de otras solo por los cuerpos de amianto: bastones fusiformes o arrosariados de color marrón dorado, con un centro translúcido, formados por fibra recubierta de proteína con hierro. <span class="cite">diapo 62</span> A diferencia del carbón y de la sílice, empieza en los lóbulos inferiores y subpleurales, y puede estrechar arterias y producir hipertensión pulmonar y corazón pulmonar. <span class="cite">diapo 62</span> Las placas pleurales son la manifestación más frecuente, de colágeno denso y a menudo calcificadas, en pleura parietal y diafragma. <span class="cite">diapo 63</span></p></div>
+<blockquote>
+<p>Error típico: ubicar la asbestosis en los lóbulos superiores. Empieza en los inferiores y en la subpleura; el carbón y la sílice, en los superiores.</p>
+</blockquote>
+<div class="qa"><p><strong>8. ¿Cuáles son las enfermedades vasculares del pulmón y qué define a cada una?</strong> <strong>Tromboembolia e infarto:</strong> se presenta en pacientes con una afección predisponente (trombofilia), y prácticamente todos los trombos de arterias pulmonares grandes son embólicos, originados en las venas profundas distales de la pierna. <span class="cite">diapo 83</span> <span class="cite">diapo 87</span> Los factores de riesgo son reposo prolongado, cirugía de la pierna, traumatismo grave, insuficiencia cardíaca congestiva, anticonceptivos orales, cáncer diseminado y formas hereditarias de hipercoagulabilidad. <span class="cite">diapo 87</span> Los émbolos grandes se alojan en la arteria pulmonar principal, sus ramas mayores o la bifurcación (émbolo en silla de montar); los pequeños van a vasos periféricos y pueden dar hemorragia o infarto. Si la función cardiovascular es adecuada, las arterias bronquiales mantienen el parénquima y no hay infarto; cuando está comprometida, el infarto es más probable. El infarto es hemorrágico, rojo-azulado al inicio, en forma de cuña con el vértice hacia el hilio, más frecuente en lóbulos inferiores y a menudo múltiple; con el tiempo la hemosiderina lo torna pardo-rojizo y la fibrosis lo convierte en cicatriz. Un émbolo infectado produce infarto séptico y absceso. <span class="cite">diapo 84</span> La mayoría de los émbolos son clínicamente silentes; una minoría causa corazón pulmonar agudo, shock o muerte, y el resto da síntomas por desequilibrio ventilación-perfusión o infarto, sobre todo disnea y dolor pleurítico. La embolia de repetición puede llevar a hipertensión pulmonar y corazón pulmonar. <span class="cite">diapo 87</span> <strong>Hipertensión pulmonar:</strong> presión arterial pulmonar media igual o mayor a 25 mmHg en reposo, clasificada por la OMS en cinco grupos: arterial (arterias musculares pulmonares pequeñas), por insuficiencia cardíaca izquierda, por enfermedades pulmonares o hipoxemia, tromboembólica crónica y otras obstrucciones, y con mecanismos poco claros o multifactoriales. <span class="cite">diapo 88</span> Morfología: hipertrofia de la media de las arterias musculares y elásticas, fibrosis de la íntima, hipertrofia ventricular derecha y, en el extremo del espectro, la lesión plexiforme: un penacho de formaciones capilares que llena la luz de arterias pequeñas dilatadas y puede extenderse fuera del vaso. <span class="cite">diapo 89</span> Esa lesión es característica de la hipertensión pulmonar avanzada. <span class="cite">diapo 90</span> <strong>Síndrome de Goodpasture:</strong> enfermedad autoinmunitaria poco frecuente por autoanticuerpos circulantes contra el dominio no colágeno de la cadena α3 del colágeno IV, con lesión pulmonar y renal. <span class="cite">diapo 91</span> Los pulmones son pesados, con consolidación pardo-rojiza, necrosis focal de las paredes alveolares y hemorragia intraalveolar con macrófagos cargados de hemosiderina; la inmunofluorescencia muestra depósitos lineales de inmunoglobulinas a lo largo de las membranas basales, también glomerulares, y esos depósitos lineales son diagnósticos. <span class="cite">diapo 92</span></p></div>
+<blockquote>
+<p>Error típico: esperar infarto en toda embolia. Solo una minoría infarta, porque la circulación bronquial sostiene el parénquima cuando el corazón funciona.</p>
+</blockquote>
+<div class="qa"><p><strong>9. ¿Cómo se reconoce una neumonía bacteriana, qué estadios sigue la lobular y qué añaden el absceso y las micosis?</strong> Los mecanismos de defensa local que se comprometen son la pérdida del reflejo tusígeno, la disfunción mucociliar, la acumulación de secreciones, la interferencia en la actividad fagocítica y bactericida de los macrófagos alveolares y la congestión con edema. <span class="cite">diapo 94</span> Los síndromes de neumonía se agrupan en aguda extrahospitalaria (S. pneumoniae, H. influenzae, M. catarrhalis, S. aureus, Legionella, enterobacterias y Pseudomonas, Mycoplasma, Chlamydia, Coxiella y virus), crónica (Nocardia, Actinomyces; granulomatosa por micobacterias, Histoplasma, Coccidioides y Blastomyces), necrosante y absceso (anaerobios), asociada a la atención sanitaria, nosocomial, en el huésped inmunodeprimido y por aspiración. <span class="cite">diapo 95</span> La neumonía bacteriana sigue dos patrones: bronconeumonía lobulillar, con consolidación parcheada, y neumonía lobular, con consolidación de gran parte o todo un lóbulo; ambos se superponen y los mismos microorganismos pueden producir cualquiera según la susceptibilidad del paciente. <span class="cite">diapo 97</span> La neumonía lobular tiene cuatro estadios: congestión (pulmón pesado, pastoso y rojo, con líquido de edema, escasos neutrófilos y bacterias), hepatización roja (exudado confluente con neutrófilos, eritrocitos y fibrina), hepatización gris (eritrocitos degradados y exudado fibrinopurulento, color gris-pardo) y resolución (digestión enzimática, reabsorción por macrófagos, expectoración u organización por fibroblastos). La reacción pleural fibrinosa se organiza a menudo en engrosamiento o adherencias. <span class="cite">diapo 97</span> <span class="cite">diapo 101</span> Complicaciones: absceso por necrosis tisular (frecuente con neumococo o Klebsiella), empiema por diseminación a la cavidad pleural y diseminación bacteriémica a válvulas cardíacas, pericardio, cerebro, riñones, bazo o articulaciones. <span class="cite">diapo 102</span> El absceso pulmonar es un proceso supurativo local que produce necrosis del tejido; se origina por aspiración, infección pulmonar primaria, embolia séptica o neoplasia. <span class="cite">diapo 109</span> Los de aspiración son únicos y derechos, porque el bronquio principal derecho es más vertical; los de neumonía o bronquiectasias son múltiples y basales, y los sépticos múltiples en cualquier zona. La lesión fundamental es la destrucción supurativa del parénquima en el centro de la cavitación; si se extiende como cavidades multiloculadas mal delimitadas, fétidas y verde-negruzcas, es gangrena de pulmón. <span class="cite">diapo 110</span> Micosis crónicas: la histoplasmosis forma granulomas laminados y levaduras que llenan los fagocitos; <span class="cite">diapo 113</span> la blastomicosis da granulomas supurativos, con levaduras redondas de 5-15 μm que se dividen por gemación de base amplia, pared gruesa de doble contorno y núcleos visibles; <span class="cite">diapo 114</span> la coccidioidomicosis muestra esférulas de doble pared de 20-60 μm llenas de endosporas, cuya ruptura añade una reacción piógena. <span class="cite">diapo 116</span> En las virales predomina la inflamación intersticial mononuclear, mientras las bacterianas se caracterizan por inflamación neutrofílica intraalveolar. <span class="cite">diapo 106</span> <span class="cite">diapo 108</span></p></div>
+<blockquote>
+<p>Error típico: confundir el patrón inflamatorio. Bacteriana es neutrófilos dentro del alvéolo; viral es linfocitos en el intersticio.</p>
+</blockquote>
+<div class="qa"><p><strong>10. ¿Qué tipos de carcinoma pulmonar distingue la clase y cómo se separan los tumores pleurales?</strong> Los tres subtipos histológicos principales son adenocarcinoma (el más frecuente), carcinoma epidermoide y carcinoma de células pequeñas. <span class="cite">diapo 127</span> La clasificación epitelial maligna incluye adenocarcinoma (lepídico, acinar, micropapilar, papilar y sólido según el patrón predominante; mucinoso invasivo; mínimamente invasivo), carcinoma epidermoide (queratinizante, no queratinizante, basaloide), tumores neuroendocrinos (células pequeñas y combinado, neuroendocrino de células grandes y combinado, carcinoide típico y atípico) y otros infrecuentes (células grandes, mucoepidermoide, sarcomatoide, tipo linfoepitelioma, NUT y tipo glándulas salivales). <span class="cite">diapo 123</span> Morfológicamente, el adenocarcinoma forma glándulas y expresa TTF-1; el epidermoide muestra queratinización; el de células pequeñas forma islotes de células intensamente basófilas con necrosis; y el de células grandes es pleomorfo, sin diferenciación escamosa ni glandular. <span class="cite">diapo 124</span> Las lesiones precursoras son la hiperplasia adenomatosa atípica y el adenocarcinoma in situ en el adenocarcinoma, y la displasia escamosa en el epidermoide; el adenocarcinoma in situ es un tumor de 3 cm o menos con crecimiento lepídico puro, sin invasión del estroma. <span class="cite">diapo 127</span> Efectos locales de la diseminación: tos por afectación de vías centrales, hemoptisis por hemorragia hacia la vía respiratoria, dolor torácico por extensión a mediastino, pleura o pared, neumonía, absceso y colapso lobular por obstrucción, neumonía lipoidea, derrame pleural, ronquera por invasión del laríngeo recurrente, disfagia por invasión del esófago, parálisis del diafragma por invasión del frénico, destrucción costal, síndrome de la vena cava superior, síndrome de Horner por invasión de ganglios simpáticos y pericarditis o taponamiento. <span class="cite">diapo 126</span> El pulmón es la localización más frecuente de las neoplasias metastásicas, que suelen aparecer como nódulos delimitados en «bola de cañón», periféricos y dispersos. <span class="cite">diapo 131</span> En la pleura, el tumor fibroso solitario muestra espirales de reticulina y colágeno con células fusiformes, es positivo para CD34 y STAT6 y negativo para queratina, y no guarda relación con el amianto. <span class="cite">diapo 135</span> El mesotelioma maligno es difuso, nace de la pleura visceral o parietal, se extiende por el espacio pleural con derrame e invasión directa y envuelve el pulmón; puede ser epitelioide (60-80%), sarcomatoide (10-20%) o bifásico (10-15%), y es positivo para queratina, calretinina, WT-1, citoqueratina 5/6 y podoplanina, negativo para claudina 4. <span class="cite">diapo 138</span> La exposición al amianto produce tanto carcinomas de pulmón como mesoteliomas. <span class="cite">diapo 63</span></p></div>
+<blockquote>
+<p>Error típico: separar estos dos tumores pleurales solo por la forma. El fenotipo es opuesto: CD34/STAT6 en el fibroso solitario, queratina y calretinina en el mesotelioma.</p>
+</blockquote>
+
+</section><section id="sec-04-erratas-del-material" class="card">
+<div class="section-kicker"><span class="n">04</span> Erratas del material</div>
+<h2>Erratas del material</h2>
+<ul>
+<li>Diapo 42: invierte el pronóstico. Dice que la neumonía intersticial inespecífica tiene pronóstico «mucho peor» que la neumonía intersticial habitual; lo estándar es lo contrario (la neumonía intersticial habitual es la de peor supervivencia). Reproducir la diapositiva solo si el certamen la cita textual.</li>
+<li>Diapos 51 y 95: el OCR rompe nombres y encabezados («Polysi o dad», «preumonioe», «pneumonige», «Stophylococcus», «Hoemophilus») y desplaza «Neumonía crónica» fuera de su columna en la tabla 15.7.</li>
+<li>Diapo 66: el OCR mezcla las dos columnas paralelas de «Conceptos clave» (carbón y silicosis a la izquierda, amianto a la derecha), por eso las frases aparecen cortadas.</li>
+<li>Diapo 103: el pie dice «masas fibromixoidesricas en macrófagos»; debe leerse «masas fibromixoides ricas en macrófagos y fibroblastos».</li>
+<li>Diapo 118: micrografía sin texto ni rótulo; el agente no es legible.</li>
+<li>Diapo 133: anuncia derrames pleurales inflamatorios y no inflamatorios y neumotórax, pero la clase pasa a los tumores pleurales sin desarrollarlos; ese contenido no está en el material.</li>
+</ul>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en Robbins y Cotran, <em>Patología Estructural y Funcional</em>, 10ª ed. No se distribuyen los PDF originales.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<dialog id="figDialog" class="fig-dialog" aria-label="Visor de figuras">
+  <button class="fig-dialog-close" type="button" aria-label="Cerrar">Cerrar</button>
+  <img id="figDialogImg" alt="">
+  <p id="figDialogCaption"></p>
+</dialog>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>

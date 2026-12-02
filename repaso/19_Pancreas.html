@@ -1,0 +1,759 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>19. Páncreas · Repaso C2 · Anatomía Patológica UBB</title>
+<meta name="description" content="Diez preguntas generales del capítulo 19. Pancreatitis y adenocarcinoma.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="19. Páncreas · Repaso C2 · Anatomía Patológica UBB">
+<meta property="og:description" content="Diez preguntas generales del capítulo 19. Pancreatitis y adenocarcinoma.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.qa{border-left:3px solid #7f1d1d;padding:.1rem 0 .1rem 1rem;margin:1.4rem 0 .2rem}
+.qa p{margin:.2rem 0}
+.qa strong:first-child{color:#7f1d1d}
+[data-theme="dark"] .qa strong:first-child{color:#e8a5a5}
+.qa + blockquote{margin:.2rem 0 1.5rem 1rem;border-left:2px solid var(--line);color:var(--muted);font-size:.92rem}
+.qa + blockquote p{margin:.2rem 0}
+.rep-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:.8rem}
+.rep-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;background:var(--surface)}
+.rep-grid a:hover{border-color:#7f1d1d}
+.rep-grid .n{font-family:var(--font-mono,monospace);font-size:.8rem;color:var(--muted)}
+.rep-grid h3{margin:.15rem 0 .3rem;font-size:1rem}
+.rep-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Certamen 2 · Repaso general</p>
+    <h1>19. Páncreas</h1>
+    <p class="lede">Diez preguntas generales del capítulo 19. Pancreatitis y adenocarcinoma.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>10</strong></div><div><span>Fuente</span><strong>Clase, 25 diapositivas</strong></div><div><span>Citas</span><strong>diapositiva</strong></div><div><span>Capítulo</span><strong>19</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+        <li><a href="#sec-01-alcance">Alcance</a></li>
+        <li><a href="#sec-02-esqueleto">Esqueleto</a></li>
+        <li><a href="#sec-03-las-diez">Las diez</a></li>
+        <li><a href="#sec-04-erratas-del-material">Erratas del material</a></li>
+      </ul>
+      <div class="figs">
+<a href="index.html">Repaso C2</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="sec-01-alcance" class="card">
+<div class="section-kicker"><span class="n">01</span> Alcance</div>
+<h2>Alcance</h2>
+<blockquote>
+<p>Clase 19 (<code>PANCREAS</code>), 25 diapositivas. Diez preguntas generales. Quedan fuera las cifras aisladas y los dos tumores raros de la última diapositiva (carcinoma de células acinares y pancreatoblastoma), que la clase solo nombra.</p>
+</blockquote>
+</section><section id="sec-02-esqueleto" class="card">
+<div class="section-kicker"><span class="n">02</span> Esqueleto</div>
+<h2>Esqueleto</h2>
+<ol type="1">
+<li><strong>Congénitas:</strong> páncreas dividido (la más frecuente), anular, ectópico y agenesia <span class="cite">diapo 2</span>.</li>
+<li><strong>Pancreatitis aguda:</strong> lesión e inflamación <strong>reversibles</strong> por activación inapropiada de enzimas; cinco familias etiológicas (metabólica, genética, mecánica, vascular, infecciosa) <span class="cite">diapo 3-4</span>.</li>
+<li><strong>Tres vías:</strong> obstrucción ductal, lesión de células acinares y transporte intracelular defectuoso convergen en lesión acinar → enzimas activadas → pancreatitis <span class="cite">diapo 5</span>.</li>
+<li><strong>Morfología aguda:</strong> edema, necrosis grasa con saponificación, inflamación aguda, autodigestión y hemorragia; el extremo es la forma hemorrágica <span class="cite">diapo 6-8</span>.</li>
+<li><strong>Crónica:</strong> fibrosis y pérdida acinar irreversibles, con islotes conservados; el contraste que importa es autoinmunitaria tipo 1 (IgG4) frente a tipo 2 (lesiones granulocíticas) <span class="cite">diapo 9-11</span>.</li>
+<li><strong>Quistes y cáncer:</strong> congénitos frente a seudoquiste sin epitelio; cuatro neoplasias quísticas; adenocarcinoma ductal desde PanIN con desmoplasia <span class="cite">diapo 12-23</span>.</li>
+</ol>
+
+</section><section id="sec-03-las-diez" class="card">
+<div class="section-kicker"><span class="n">03</span> Las diez</div>
+<h2>Las diez</h2>
+<div class="qa"><p><strong>1. ¿Cuáles son las anomalías congénitas del páncreas y cuál es la más frecuente?</strong> <strong>Páncreas dividido</strong>, que es la alteración congénita más frecuente del páncreas. La clase enumera además <strong>páncreas anular</strong>, <strong>páncreas ectópico</strong> y <strong>agenesia</strong>, sin desarrollar su morfología. <span class="cite">diapo 2</span></p></div>
+<blockquote>
+<p>Error típico: confundir el páncreas dividido con el anular. El material solo caracteriza al dividido, y lo hace por frecuencia, no por anatomía.</p>
+</blockquote>
+<div class="qa"><p><strong>2. ¿Qué define la pancreatitis aguda y cuál es su mecanismo central?</strong> Se caracteriza por <strong>lesión del parénquima pancreático e inflamación reversibles</strong>. Es consecuencia de la <strong>producción y activación inapropiadas de enzimas pancreáticas</strong>, que destruyen el tejido pancreático e inducen una reacción inflamatoria aguda. Obedece a causas diversas: exposición a tóxicos (alcohol), obstrucción de conductos (cálculos biliares), defectos genéticos hereditarios, lesión vascular e infecciones. <span class="cite">diapo 3</span></p></div>
+<blockquote>
+<p>Error típico: explicarla por la sola obstrucción ductal. La obstrucción es un desencadenante; lo que produce la lesión es la activación enzimática.</p>
+</blockquote>
+<div class="qa"><p><strong>3. ¿Cómo se agrupan las causas de pancreatitis aguda?</strong> En cinco familias <span class="cite">diapo 4</span>:</p></div>
+<ul>
+<li><strong>Metabólicas:</strong> alcoholismo, hiperlipoproteinemia, hipercalcemia y fármacos (azatioprina, estatinas, agonistas de GLP-1, inhibidores de DPP-4).</li>
+<li><strong>Genéticas:</strong> mutaciones de la tripsina (<strong>PRSS1</strong>), de sus reguladores (<strong>SPINK1</strong>) o de proteínas que regulan el metabolismo del calcio (<strong>CASR</strong>); fibrosis quística (<strong>CFTR</strong>).</li>
+<li><strong>Mecánicas:</strong> cálculos biliares, traumatismo, lesión yatrógena (quirúrgica o endoscópica con inyección de contraste, p. ej. CPRE).</li>
+<li><strong>Vasculares:</strong> shock, ateroembolia, vasculitis (p. ej. panarteritis nudosa).</li>
+<li><strong>Infecciosas:</strong> parotiditis y virus de Coxsackie.</li>
+</ul>
+<p>El alcoholismo y los cálculos biliares son las etiologías más frecuentes. <span class="cite">diapo 4</span></p>
+<blockquote>
+<p>Error típico: olvidar las vías no obstructivas. La mitad de las categorías (metabólica, vascular, infecciosa) no tocan el conducto.</p>
+</blockquote>
+<div class="qa"><p><strong>4. ¿Cuáles son las tres vías patogénicas de la pancreatitis aguda y dónde convergen?</strong> Las tres terminan en <strong>lesión de las células acinares</strong> y en <strong>enzimas activadas</strong>, que ramifican en inflamación y edema intersticial, proteólisis, necrosis grasa y daño de paredes vasculares con hemorragia <span class="cite">diapo 5</span>:</p></div>
+<ul>
+<li><strong>Obstrucción ductal:</strong> colelitiasis, obstrucción ampollar, alcoholismo crónico o concreciones ductales → edema intersticial → flujo sanguíneo alterado → isquemia.</li>
+<li><strong>Lesión de células acinares:</strong> alcohol, fármacos, traumatismo, isquemia, virus, hipercalcemia → liberación de proenzimas intracelulares e hidrolasas lisosómicas → activación enzimática intra- o extracelular.</li>
+<li><strong>Transporte intracelular defectuoso:</strong> lesión metabólica, alcohol u obstrucción ductal → las proenzimas se liberan al compartimento lisosómico → activación de enzimas intracelulares.</li>
+</ul>
+<p>La isquemia aparece dos veces: como eslabón final de la vía ductal y como desencadenante de la vía acinar. <span class="cite">diapo 5</span></p>
+<blockquote>
+<p>Error típico: tratar las tres vías como alternativas excluyentes. Son tres puertas de entrada al mismo nodo, la activación enzimática intracelular.</p>
+</blockquote>
+<div class="qa"><p><strong>5. ¿Cuáles son las alteraciones básicas de la pancreatitis aguda y cómo se ve la necrosis grasa?</strong> Cinco: <strong>1)</strong> fuga microvascular y edema; <strong>2)</strong> necrosis grasa; <strong>3)</strong> inflamación aguda; <strong>4)</strong> afectación del parénquima con autodigestión; <strong>5)</strong> destrucción de vasos con hemorragia intersticial. Su alcance depende de la duración y la gravedad. <span class="cite">diapo 6</span></p></div>
+<p>La <strong>necrosis grasa</strong> la induce la lipasa: los ácidos grasos se combinan con calcio (<strong>saponificación</strong>) y forman jabones cálcicos insolubles, que dan a las células grasas supervivientes un aspecto microscópico <strong>azulado y granular</strong>. <span class="cite">diapo 6-7</span></p>
+<p>Espectro: en la pancreatitis <strong>intersticial</strong> hay solo inflamación leve, edema y necrosis grasa focal; en la <strong>necrosante</strong> se necrosan ácinos, conductos e incluso islotes; en la <strong>hemorrágica</strong> la necrosis extensa se acompaña de hemorragia intraparenquimatosa, con coloración <strong>rojizo-negra</strong> mezclada con focos blanquecino-amarillentos "como tiza". El líquido peritoneal es seroso, pardo y turbio, con glóbulos grasos. <span class="cite">diapo 6, 8</span></p>
+<blockquote>
+<p>Error típico: leer el color como necrosis. El rojizo-negro es hemorragia; el blanquecino-amarillento tiza es necrosis grasa saponificada.</p>
+</blockquote>
+<div class="qa"><p><strong>6. ¿Cómo se define la pancreatitis crónica y qué la distingue morfológicamente?</strong> <strong>Inflamación prolongada del páncreas asociada a destrucción irreversible del parénquima exocrino, fibrosis y, en fases avanzadas, pérdida del parénquima endocrino.</strong> <span class="cite">diapo 9</span></p></div>
+<p>Morfología: <strong>fibrosis parenquimatosa, atrofia y pérdida de tejido acinar, y dilatación ductal variable</strong>; la glándula es dura, con conductos dilatados que contienen concreciones calcificadas, e infiltrado inflamatorio crónico que rodea lobulillos y conductos. Los <strong>islotes de Langerhans suelen conservarse</strong> inmersos en la esclerosis, y pueden fusionarse e hipertrofiarse; el epitelio ductal es atrófico, hiperplásico o metaplásico escamoso. La forma <strong>alcohólica</strong> añade dilatación ductal con <strong>tapones proteicos y calcificaciones intraluminales</strong>. <span class="cite">diapo 10-11</span></p>
+<blockquote>
+<p>Error típico: esperar diabetes por pérdida insular precoz. Los islotes se conservan hasta fases avanzadas; lo que se pierde primero es el parénquima acinar.</p>
+</blockquote>
+<div class="qa"><p><strong>7. ¿Cómo se diferencian las pancreatitis autoinmunitarias tipo 1 y tipo 2?</strong> | Rasgo | Tipo 1 | Tipo 2 | |---|---|---| | Estroma | Fibrosis <strong>arremolinada o estoriforme</strong> | Infiltrados linfoplasmocitarios, sin las células plasmáticas IgG4 del tipo 1 | | Vasos | <strong>Flebitis obliterante</strong> | No descrita | | Infiltrado | Linfoplasmocitario denso con abundantes <strong>células plasmáticas IgG4</strong> | Escaso en células plasmáticas IgG4 | | Lesión distintiva | Fibrosis estoriforme positiva para IgG4 | <strong>Neutrófilos en el epitelio y la luz</strong> de conductos de tamaño medio (<strong>lesiones epiteliales granulocíticas</strong>) |</p></div>
+<p>La inflamación por IgG4 puede verse también en otros órganos. <span class="cite">diapo 10-11</span></p>
+<blockquote>
+<p>Error típico: separarlas por la presencia de linfocitos. Ambos tipos los tienen; el discriminador es IgG4/estoriforme frente a neutrófilos intraepiteliales.</p>
+</blockquote>
+<div class="qa"><p><strong>8. ¿Cómo se distingue un quiste congénito de un seudoquiste pancreático?</strong> <strong>Quiste congénito:</strong> <strong>unilocular y de pared delgada</strong>, formado probablemente por desarrollo anómalo de los conductos pancreáticos. <strong>Seudoquiste:</strong> se forma cuando áreas de <strong>necrosis grasa intra o peripancreática son tabicadas por fibrosis y tejido de granulación</strong>; no tiene revestimiento epitelial verdadero. <span class="cite">diapo 12, 14</span></p></div>
+<p>El seudoquiste es habitualmente <strong>solitario</strong> y se localiza en el páncreas o, más a menudo, en la <strong>transcavidad de los epiplones</strong> o el retroperitoneo (entre estómago y colon transverso, entre estómago e hígado, o subdiafragmático); su pared es fibrosa y de tejido de granulación, y su tamaño va de 2 a 30 cm. <span class="cite">diapo 13-14</span></p>
+<blockquote>
+<p>Error típico: llamarlo quiste verdadero. Le falta epitelio: su pared es fibrina y tejido de granulación, y por eso es un seudoquiste.</p>
+</blockquote>
+<div class="qa"><p><strong>9. ¿Qué neoplasias quísticas existen y cómo se reconocen?</strong> Son tumores de tipos diversos, desde quistes benignos inofensivos hasta lesiones precursoras de cánceres infiltrantes; solo el 5-15% de los quistes pancreáticos son neoplásicos y menos del 5% de las neoplasias pancreáticas son quísticas <span class="cite">diapo 15</span>:</p></div>
+<ul>
+<li><strong>Serosa (cistoadenoma seroso):</strong> <strong>cola</strong>; microquística, quistes pequeños con líquido translúcido amarillo pajizo y cicatriz central; epitelio <strong>cúbico sin atipia</strong> <span class="cite">diapo 16</span>.</li>
+<li><strong>Mucinosa:</strong> cuerpo-cola, <strong>multiloculada</strong>; quistes grandes con mucina firme; epitelio mucinoso cilíndrico con displasia y <strong>estroma denso "ovárico"</strong> <span class="cite">diapo 17</span>.</li>
+<li><strong>Mucinosa papilar intraductal (IPMN):</strong> <strong>cabeza</strong>, con dilatación del conducto principal; neoplasia papilar llamativa que se extiende a conductos y conductillos menores <span class="cite">diapo 18</span>.</li>
+<li><strong>Sólida-seudopapilar:</strong> la clase solo la nombra, sin morfología <span class="cite">diapo 15</span>.</li>
+</ul>
+<blockquote>
+<p>Error típico: asignar el estroma ovárico a cualquier quiste mucinoso de la cabeza. El estroma ovárico define a la neoplasia mucinosa; la topografía cefálica y la papila intraductal definen a la IPMN.</p>
+</blockquote>
+<div class="qa"><p><strong>10. ¿De qué lesión precursora nace el adenocarcinoma ductal y por qué es una masa dura?</strong> Los cánceres invasivos se desarrollan a partir de lesiones <strong>precursoras no infiltrantes</strong> designadas en conjunto <strong>neoplasia intraepitelial pancreática (PanIN)</strong>: proliferación del epitelio que estenosa la luz de conductos pequeños sin infiltrar. <span class="cite">diapo 19-20</span></p></div>
+<p>La mayoría son <strong>adenocarcinomas</strong> que forman glándulas y secretan mucina, con dos rasgos característicos: son <strong>altamente invasivos</strong> y producen una <strong>intensa desmoplasia</strong> con depósito de colágeno denso. De ahí que la masa sea <strong>dura, estrellada, gris-blanquecina y poco definida</strong>. La desmoplasia, además, hace que buena parte del tumor no sea neoplásica y dificulta interpretar biopsias con aguja, igual que distinguirlo de la pancreatitis crónica. <span class="cite">diapo 21, 23</span></p>
+<p>Topografía y consecuencias: 60% en la <strong>cabeza</strong>, 15% en el cuerpo, 5% en la cola y 20% en todo el órgano; los de cabeza obstruyen el colédoco distal y dilatan el árbol biliar, mientras los de cuerpo y cola no afectan las vías biliares y pueden ser grandes y diseminados al diagnóstico. Crece <strong>a lo largo de los nervios</strong> e invade vasos y retroperitoneo; infiltra bazo, suprarrenales, colon transverso y estómago, con metástasis a <strong>hígado y pulmones</strong>. <span class="cite">diapo 21</span></p>
+<blockquote>
+<p>Error típico: correlacionar la histología con el sitio. Cabeza, cuerpo y cola son histológicamente indiferenciables; lo que cambia es la obstrucción biliar y el tamaño al diagnóstico.</p>
+</blockquote>
+
+</section><section id="sec-04-erratas-del-material" class="card">
+<div class="section-kicker"><span class="n">04</span> Erratas del material</div>
+<h2>Erratas del material</h2>
+<ul>
+<li>Diapo 15: la diapositiva escribe "SOLO ENTRE <strong>EI</strong> 5 Y <strong>EI</strong> 15%" por "el 5 y el 15%", y deja "NEOPLASIAS QUISTICAS" sin tilde en el subtítulo.</li>
+<li>Diapo 24: falta el verbo en "neoplasias infrecuentes que <strong>tan</strong> principalmente a niños de 1 a 15 años"; debe leerse "que <strong>afectan</strong> principalmente a niños".</li>
+</ul>
+
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en Robbins y Cotran, <em>Patología Estructural y Funcional</em>, 10ª ed. No se distribuyen los PDF originales.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<dialog id="figDialog" class="fig-dialog" aria-label="Visor de figuras">
+  <button class="fig-dialog-close" type="button" aria-label="Cerrar">Cerrar</button>
+  <img id="figDialogImg" alt="">
+  <p id="figDialogCaption"></p>
+</dialog>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+</script>
+</body>
+</html>
