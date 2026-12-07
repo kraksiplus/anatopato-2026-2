@@ -1,0 +1,843 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>23 · Mama · Examen final</title>
+<meta name="description" content="77 preguntas: Trastornos del desarrollo y presentación clínica · Trastornos inflamatorios · Lesiones epiteliales benignas · Carcinoma de mama…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="23 · Mama · Examen final">
+<meta property="og:description" content="77 preguntas: Trastornos del desarrollo y presentación clínica · Trastornos inflamatorios · Lesiones epiteliales benignas · Carcinoma de mama…">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.wrap-links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.2rem;
+  padding:.8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.toolbar input[type=search]{flex:1;min-width:12rem;font:inherit;padding:.5rem .7rem;
+  border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.toolbar .count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{height:6px;flex-basis:100%;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar > span{display:block;height:100%;width:0;background:var(--brand-2);transition:width .2s}
+.item{border:1px solid var(--line);border-top:0;background:var(--surface)}
+.item:first-of-type{border-top:1px solid var(--line);border-radius:10px 10px 0 0}
+.item:last-of-type{border-radius:0 0 10px 10px}
+.item summary{display:flex;gap:.7rem;align-items:baseline;padding:.7rem .9rem;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary:hover{background:var(--surface-2)}
+.item[open] summary{border-bottom:1px solid var(--line)}
+.num{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted);
+  min-width:2em;font-variant-numeric:tabular-nums}
+.q{flex:1;font-weight:600}
+.item[open] .q{color:var(--brand)}
+.chev{width:.5rem;height:.5rem;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);transition:transform .15s;margin-left:auto;flex:none}
+.item[open] .chev{transform:rotate(-135deg)}
+.a{padding:.5rem .9rem .9rem 3.6rem}
+.a .ans{margin:0 0 .5rem}
+.a .meta{display:flex;flex-wrap:wrap;gap:.35rem;margin:0}
+.cite{font-family:var(--font-mono,monospace);font-size:.72rem;padding:.1rem .4rem;
+  border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--surface-2)}
+.tag{font-size:.7rem;padding:.1rem .45rem;border-radius:99px;letter-spacing:.02em}
+.tag-libro{background:var(--accent-2);color:var(--accent);border:1px solid currentColor}
+.tag-profe{background:var(--brand-3);color:var(--brand);border:1px solid currentColor}
+.vacios ul{margin:.4rem 0 0}
+.pager{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;margin:2rem 0 0}
+.pager a{flex:1;min-width:14rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.pager a:hover{border-color:var(--brand)}
+.pager span{display:block;font-size:.75rem;color:var(--muted)}
+.final-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
+.final-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.final-grid a:hover{border-color:var(--brand);transform:translateY(-1px)}
+.final-grid .n{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted)}
+.final-grid h3{margin:.2rem 0 .35rem;font-size:1rem}
+.final-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+.final-grid .chip{display:inline-block;margin-top:.5rem;font-size:.72rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:99px;padding:.05rem .45rem}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--surface-2)}
+@media print{.toolbar{display:none}.item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Examen final · C2 23</p>
+    <h1>Mama</h1>
+    <p class="lede">77 preguntas: Trastornos del desarrollo y presentación clínica · Trastornos inflamatorios · Lesiones epiteliales benignas · Carcinoma de mama…</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>77</strong></div><div><span>Bloque</span><strong>C2 23</strong></div><div><span>Formato</span><strong>pregunta y respuesta</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Contenido de la página">
+    <h2>Contenido</h2>
+    <nav><ul class="toc"><li><a href="#s01-trastornos_del_desarrollo_y_presentacion_clinica">Trastornos del desarrollo y presentación clínica</a></li>
+<li><a href="#s02-trastornos_inflamatorios">Trastornos inflamatorios</a></li>
+<li><a href="#s03-lesiones_epiteliales_benignas">Lesiones epiteliales benignas</a></li>
+<li><a href="#s04-carcinoma_de_mama">Carcinoma de mama</a></li>
+<li><a href="#s05-cancer_de_mama_masculino_y_tumores_estromales">Cáncer de mama masculino y tumores estromales</a></li>
+<li><a href="#vacios">Vacíos de la clase</a></li></ul></nav>
+  </aside>
+  <main id="contenido">
+<section class="card">
+<div class="toolbar">
+<input id="search" type="search" placeholder="Buscar en este tema…" aria-label="Buscar en este tema">
+<button class="btn" type="button" data-abrir="1">Mostrar todas</button>
+<button class="btn" type="button" data-abrir="0">Ocultar todas</button>
+<span class="count" id="count"></span>
+<div class="bar"><span id="barFill"></span></div>
+</div>
+<section data-items id="s01-trastornos_del_desarrollo_y_presentacion_clinica">
+<div class="section-kicker"><span class="n">01</span> Trastornos del desarrollo y presentación clínica</div>
+<h2>Trastornos del desarrollo y presentación clínica</h2>
+<details class="item" id="c2_23_mama-01"><summary><span class="num">01</span><span class="q">¿Cuáles son los trastornos del desarrollo de la mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Restos de las líneas de leche · tejido mamario axilar accesorio · inversión congénita del pezón</p><p class="meta"><span class="cite">diapo 2</span></p></div></details>
+<details class="item" id="c2_23_mama-02"><summary><span class="num">02</span><span class="q">¿Cuáles son las presentaciones clínicas de la mastopatía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dolor (mastalgia o mastodinia) · inflamación · secreción del pezón · aparición de bultos · masas palpables</p><p class="meta"><span class="cite">diapo 3</span></p></div></details>
+<details class="item" id="c2_23_mama-03"><summary><span class="num">03</span><span class="q">¿Cuál es la prueba de detección selectiva más utilizada para el cáncer de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mamografía</p><p class="meta"><span class="cite">diapo 4</span></p></div></details>
+<details class="item" id="c2_23_mama-04"><summary><span class="num">04</span><span class="q">¿Qué porcentaje de carcinomas de mama invasivos no es visible en mamografía bidimensional ordinaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">10%</p><p class="meta"><span class="cite">diapo 4</span></p></div></details>
+</section>
+<section data-items id="s02-trastornos_inflamatorios">
+<div class="section-kicker"><span class="n">02</span> Trastornos inflamatorios</div>
+<h2>Trastornos inflamatorios</h2>
+<details class="item" id="c2_23_mama-05"><summary><span class="num">05</span><span class="q">¿Cuáles son los trastornos inflamatorios de la mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mastitis aguda · metaplasia escamosa de los conductos galactóforos · ectasia ductal · esteatonecrosis · mastopatía linfocítica (lobulitis linfocítica esclerosante) · mastitis granulomatosa</p><p class="meta"><span class="cite">diapo 5</span></p></div></details>
+<details class="item" id="c2_23_mama-06"><summary><span class="num">06</span><span class="q">¿Qué simula un trastorno inflamatorio no neoplásico y siempre debe recordarse?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El carcinoma inflamatorio</p><p class="meta"><span class="cite">diapo 6</span></p></div></details>
+<details class="item" id="c2_23_mama-07"><summary><span class="num">07</span><span class="q">¿Qué complica la metaplasia escamosa de los conductos galactóforos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Queratina atrapada que se acumula; si el conducto se rompe, masa eritematosa dolorosa y fístula que se abre al borde de la aréola</p><p class="meta"><span class="cite">diapo 7</span></p></div></details>
+<details class="item" id="c2_23_mama-08"><summary><span class="num">08</span><span class="q">¿Qué produce la ectasia ductal en la palpación o mamografía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa irregular dura que imita al carcinoma invasivo</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+</section>
+<section data-items id="s03-lesiones_epiteliales_benignas">
+<div class="section-kicker"><span class="n">03</span> Lesiones epiteliales benignas</div>
+<h2>Lesiones epiteliales benignas</h2>
+<details class="item" id="c2_23_mama-09"><summary><span class="num">09</span><span class="q">¿Cuáles son los grupos de lesiones epiteliales benignas según riesgo de cáncer?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cambios mamarios no proliferativos · mastopatía proliferativa sin atipia · hiperplasia atípica</p><p class="meta"><span class="cite">diapo 9</span></p></div></details>
+<details class="item" id="c2_23_mama-10"><summary><span class="num">10</span><span class="q">¿Cuáles son los tres cambios morfológicos no proliferativos principales?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cambio quístico (con metaplasia apocrina) · fibrosis · adenosis</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="c2_23_mama-11"><summary><span class="num">11</span><span class="q">¿Qué son los quistes de cúpula azul?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Quistes con contenido líquido turbio, semitranslúcido, de color marrón o azul</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="c2_23_mama-12"><summary><span class="num">12</span><span class="q">¿Qué es el adenoma de la lactancia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa palpable en embarazadas o lactantes, remite tras el cese de la lactancia</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="c2_23_mama-13"><summary><span class="num">13</span><span class="q">¿Cómo se ven los quistes apocrinos al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Revestidos por células apocrinas de núcleo redondo y citoplasma granular abundante, con calcificaciones luminales que se forman sobre los restos secretores</p><p class="meta"><span class="cite">diapo 11</span></p></div></details>
+<details class="item" id="c2_23_mama-14"><summary><span class="num">14</span><span class="q">¿Qué es la atipia epitelial plana?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Proceso clonal con ácinos dilatados y quistes con atipia citológica leve; lesión clonal morfológicamente reconocible más temprana de la mama; se asocia a deleción del cromosoma 16q</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="c2_23_mama-15"><summary><span class="num">15</span><span class="q">¿Qué rasgo caracteriza a la hiperplasia epitelial (sin atipia)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Luces irregulares en la periferia de las masas celulares (forma de hendidura)</p><p class="meta"><span class="cite">diapo 13</span></p></div></details>
+<details class="item" id="c2_23_mama-16"><summary><span class="num">16</span><span class="q">¿Cómo es la unidad ducto-lobulillar normal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Una capa luminal (núcleos abiertos, citoplasma abundante) sobre una capa de células mioepiteliales basales (núcleos oscuros compactos, escaso citoplasma)</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="c2_23_mama-17"><summary><span class="num">17</span><span class="q">¿Cómo se ve la adenosis esclerosante al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lobulillo aumentado de tamaño con ácinos comprimidos y distorsionados por estroma denso, dispuestos en remolino y con margen externo bien delimitado (a diferencia del carcinoma); puede haber calcificaciones</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+<details class="item" id="c2_23_mama-18"><summary><span class="num">18</span><span class="q">¿Cómo se ve la lesión esclerosante radial al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nido central de pequeños túbulos atrapados en estroma densamente fibrótico, con proyecciones que contienen epitelio en formación quística e hiperplasia; a simple vista fibrótica de bordes irregulares, pero no tan dura como un carcinoma</p><p class="meta"><span class="cite">diapo 17</span></p></div></details>
+<details class="item" id="c2_23_mama-19"><summary><span class="num">19</span><span class="q">¿Cómo se ve el papiloma intraductal al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Eje fibrovascular central desde la pared del conducto, con papilas arboladas revestidas por células mioepiteliales y luminales</p><p class="meta"><span class="cite">diapo 18</span></p></div></details>
+<details class="item" id="c2_23_mama-20"><summary><span class="num">20</span><span class="q">¿Qué lesión benigna imita al carcinoma infiltrante por cordones sólidos en estroma denso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adenosis esclerosante</p><p class="meta"><span class="cite">diapo 13</span></p></div></details>
+<details class="item" id="c2_23_mama-21"><summary><span class="num">21</span><span class="q">¿Qué es la lesión esclerosante radial?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">"Cicatriz radial"; lesión esclerosante compleja que asemeja al carcinoma infiltrante en imagen, macroscopía e histología; no se asocia a traumatismo ni cirugía previos</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="c2_23_mama-22"><summary><span class="num">22</span><span class="q">¿Qué manifestación produce el papiloma de grandes conductos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Secreción a través del pezón, a menudo hemorrágica por torsión del eje con infarto; en más del 80% de los casos</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="c2_23_mama-23"><summary><span class="num">23</span><span class="q">¿Qué es la hiperplasia atípica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Proliferación clonal con algunas, pero no todas, las características histológicas del carcinoma in situ; riesgo moderadamente aumentado</p><p class="meta"><span class="cite">diapo 19</span></p></div></details>
+<details class="item" id="c2_23_mama-24"><summary><span class="num">24</span><span class="q">¿Cuáles son las dos formas de hiperplasia atípica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hiperplasia ductal atípica · hiperplasia lobulillar atípica</p><p class="meta"><span class="cite">diapo 19</span></p></div></details>
+<details class="item" id="c2_23_mama-25"><summary><span class="num">25</span><span class="q">¿Cómo se distingue la hiperplasia ductal atípica del CDIS?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Llena solo parcialmente los conductos afectados</p><p class="meta"><span class="cite">diapo 20</span></p></div></details>
+<details class="item" id="c2_23_mama-26"><summary><span class="num">26</span><span class="q">¿Cómo se distingue la hiperplasia lobulillar atípica del CLIS?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células idénticas al CLIS, pero no llenan ni distienden más del 50% de los ácinos del lobulillo</p><p class="meta"><span class="cite">diapo 20</span></p></div></details>
+<details class="item" id="c2_23_mama-27"><summary><span class="num">27</span><span class="q">¿Cómo se ve la hiperplasia ductal atípica al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Población mixta de células cilíndricas en la periferia y redondas al centro; algunos espacios redondos y regulares, pero los periféricos son irregulares en hendidura; atípica sin llegar a CDIS</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="c2_23_mama-28"><summary><span class="num">28</span><span class="q">¿Cuál es el riesgo relativo de carcinoma según la lesión epitelial de la mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">No proliferativos 1,0 (~3%) · proliferativa sin atipia 1,5-2 (~5-7%) · proliferativa con atipia 4-5 (~13-17%) · carcinoma in situ 8-10 (~25-30%)</p><p class="meta"><span class="cite">diapo 22</span></p></div></details>
+<details class="item" id="c2_23_mama-29"><summary><span class="num">29</span><span class="q">¿De qué son precursoras la mayoría de las lesiones epiteliales benignas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">De nada: la mayoría no son precursoras del cáncer</p><p class="meta"><span class="cite">diapo 23</span></p></div></details>
+</section>
+<section data-items id="s04-carcinoma_de_mama">
+<div class="section-kicker"><span class="n">04</span> Carcinoma de mama</div>
+<h2>Carcinoma de mama</h2>
+<details class="item" id="c2_23_mama-30"><summary><span class="num">30</span><span class="q">¿Cuál es la neoplasia maligna más frecuente y mortal de las mujeres en el mundo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El carcinoma de mama</p><p class="meta"><span class="cite">diapo 24</span></p></div></details>
+<details class="item" id="c2_23_mama-31"><summary><span class="num">31</span><span class="q">¿Cuáles son los tres grupos moleculares del cáncer de mama invasivo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Luminal (RE positivo, HER2 negativo) · HER2 positivo · triple negativo (RE negativo, HER2 negativo)</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="c2_23_mama-32"><summary><span class="num">32</span><span class="q">¿Cómo se estima la proliferación en el cáncer de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Contando mitosis o con la tinción de Ki-67</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="c2_23_mama-33"><summary><span class="num">33</span><span class="q">¿Qué caracteriza molecularmente al cáncer de mama triple negativo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Inestabilidad genómica, alta tasa proliferativa y expresión de queratinas basales</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="c2_23_mama-34"><summary><span class="num">34</span><span class="q">¿Cuál es la vía más frecuente de aparición del cáncer de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La de los carcinomas luminales positivos para RE (50-65% de los cánceres)</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+<details class="item" id="c2_23_mama-35"><summary><span class="num">35</span><span class="q">¿Cuáles son las lesiones precursoras no obligadas de la vía luminal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Atipia epitelial plana · hiperplasia atípica</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+<details class="item" id="c2_23_mama-36"><summary><span class="num">36</span><span class="q">¿Qué mutación germinal se asocia a los cánceres luminales familiares?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">BRCA2</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+<details class="item" id="c2_23_mama-37"><summary><span class="num">37</span><span class="q">¿Qué mutación germinal se asocia a los cánceres triple negativos familiares?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">BRCA1</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+<details class="item" id="c2_23_mama-38"><summary><span class="num">38</span><span class="q">¿Qué genes de alto riesgo se asocian al cáncer de mama familiar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">BRCA1 · BRCA2 · TP53</p><p class="meta"><span class="cite">diapo 27</span></p></div></details>
+<details class="item" id="c2_23_mama-39"><summary><span class="num">39</span><span class="q">¿Cómo se divide el grupo luminal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Luminal A (proliferación baja) y luminal B (proliferación alta)</p><p class="meta"><span class="cite">diapo 27</span></p></div></details>
+<details class="item" id="c2_23_mama-40"><summary><span class="num">40</span><span class="q">¿De qué células se originan los carcinomas de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">De células en la unidad lobulillar del conducto terminal</p><p class="meta"><span class="cite">diapo 28</span></p></div></details>
+<details class="item" id="c2_23_mama-41"><summary><span class="num">41</span><span class="q">¿Cuáles son los tipos de carcinoma de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Carcinoma in situ: ductal (CDIS) y lobulillar (CLIS) · carcinoma infiltrante: ductal infiltrante y tipos histológicos especiales</p><p class="meta"><span class="cite">diapo 28</span></p></div></details>
+<details class="item" id="c2_23_mama-42"><summary><span class="num">42</span><span class="q">¿Cuáles son los patrones arquitecturales del CDIS?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Comedoniano · cribiforme · micropapilar · papilar</p><p class="meta"><span class="cite">diapo 29</span></p></div></details>
+<details class="item" id="c2_23_mama-43"><summary><span class="num">43</span><span class="q">¿Qué dos características definen al CDIS comedoniano?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Núcleos polimorfos de gran malignidad y necrosis central</p><p class="meta"><span class="cite">diapo 29</span></p></div></details>
+<details class="item" id="c2_23_mama-44"><summary><span class="num">44</span><span class="q">¿Cómo se detecta habitualmente el CDIS comedoniano?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Calcificaciones agrupadas o lineales y ramificadas</p><p class="meta"><span class="cite">diapo 29</span></p></div></details>
+<details class="item" id="c2_23_mama-45"><summary><span class="num">45</span><span class="q">¿Cómo se ve el CDIS cribiforme y micropapilar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cribiforme: espacios redondos y regulares "en molde" con material secretor calcificante · micropapilar: proyecciones papilares sin centros fibrovasculares</p><p class="meta"><span class="cite">diapo 30</span></p></div></details>
+<details class="item" id="c2_23_mama-46"><summary><span class="num">46</span><span class="q">¿Por qué el pezón en la enfermedad de Paget forma costra?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Las células malignas rompen la barrera impermeable del epitelio escamosos y el líquido extracelular se filtra, formando una costra descamativa exudativa</p><p class="meta"><span class="cite">diapo 32</span></p></div></details>
+<details class="item" id="c2_23_mama-47"><summary><span class="num">47</span><span class="q">¿Qué es la enfermedad de Paget del pezón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Extensión del CDIS por los senos galactóforos hasta la piel del pezón sin romper la membrana basal, con células de Paget en la epidermis</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="c2_23_mama-48"><summary><span class="num">48</span><span class="q">¿Qué frecuencia tiene la enfermedad de Paget del pezón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">1-4% de los cánceres de mama</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="c2_23_mama-49"><summary><span class="num">49</span><span class="q">¿Qué carcinoma subyace a la enfermedad de Paget con masa palpable?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Carcinoma infiltrante, generalmente negativo para RE y sobreexpresor de HER2</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="c2_23_mama-50"><summary><span class="num">50</span><span class="q">¿Qué caracteriza al CLIS?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células monomorfas redondas u ovaladas, células en anillo de sello positivas para mucina, pérdida de cadherina E, diseminación pagetoide, sin necrosis ni calcificaciones</p><p class="meta"><span class="cite">diapo 34</span></p></div></details>
+<details class="item" id="c2_23_mama-51"><summary><span class="num">51</span><span class="q">¿Qué expresión molecular tiene el CLIS?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">RE y RP positivos, HER2 negativo</p><p class="meta"><span class="cite">diapo 34</span></p></div></details>
+<details class="item" id="c2_23_mama-52"><summary><span class="num">52</span><span class="q">¿Con qué escala se grada el carcinoma infiltrante y por qué parámetros?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nottingham; formación de túbulos · pleomorfismo nuclear · tasa mitótica</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="c2_23_mama-53"><summary><span class="num">53</span><span class="q">¿Cómo crece el carcinoma infiltrante de grado 1?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Patrón tubular o cribiforme, núcleos uniformes pequeños, proliferación baja (bien diferenciado)</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="c2_23_mama-54"><summary><span class="num">54</span><span class="q">¿Cómo crece el carcinoma infiltrante de grado 3?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nidos irregulares o sábanas sólidas, núcleos pleomorfos aumentados, proliferación elevada y necrosis (poco diferenciado)</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="c2_23_mama-55"><summary><span class="num">55</span><span class="q">¿Qué rasgo histológico distingue al carcinoma lobulillar infiltrante?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células tumorales infiltrantes no cohesivas, a menudo en anillo de sello con gotitas de mucina, sin formación de túbulos, mínima desmoplasia</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+<details class="item" id="c2_23_mama-56"><summary><span class="num">56</span><span class="q">¿Cuáles son los tipos histológicos especiales casi siempre luminales?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lobulillar · mucinoso (coloide) · tubular · papilar</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+<details class="item" id="c2_23_mama-57"><summary><span class="num">57</span><span class="q">¿Qué tipos histológicos especiales sobreexpresan con frecuencia HER2?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Apocrino · micropapilar</p><p class="meta"><span class="cite">diapo 44</span></p></div></details>
+<details class="item" id="c2_23_mama-58"><summary><span class="num">58</span><span class="q">¿Cuáles son los rasgos del carcinoma con patrón medular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Láminas sólidas de células grandes · mitosis frecuentes · infiltrado linfoplasmocítico · borde compresivo (no infiltrante)</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="c2_23_mama-59"><summary><span class="num">59</span><span class="q">¿Cuáles son los tipos histológicos especiales de TNBC con pronóstico favorable?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Secretor · adenoescamoso bien diferenciado · adenoideo quístico</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="c2_23_mama-60"><summary><span class="num">60</span><span class="q">¿Qué produce el aspecto macroscópico del carcinoma inflamatorio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Taponamiento extenso de los espacios linfovasculares de la dermis por células de carcinoma</p><p class="meta"><span class="cite">diapo 46</span></p></div></details>
+<details class="item" id="c2_23_mama-61"><summary><span class="num">61</span><span class="q">¿Por qué se llama piel de naranja?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La piel edematosa está unida a la mama por los ligamentos de Cooper</p><p class="meta"><span class="cite">diapo 46</span></p></div></details>
+<details class="item" id="c2_23_mama-62"><summary><span class="num">62</span><span class="q">¿Cuál es el factor pronóstico más importante del carcinoma infiltrante?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Metástasis a distancia; después, los ganglios linfáticos regionales y el tamaño tumoral</p><p class="meta"><span class="cite">diapo 48</span></p></div></details>
+<details class="item" id="c2_23_mama-63"><summary><span class="num">63</span><span class="q">¿Qué proporción de los carcinomas infiltrantes corresponde a tipos histológicos especiales?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aproximadamente un tercio</p><p class="meta"><span class="cite">diapo 36</span></p></div></details>
+<details class="item" id="c2_23_mama-64"><summary><span class="num">64</span><span class="q">¿Cómo se manifiesta el carcinoma infiltrante NST sin tamizaje mamográfico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa de al menos 2-3 cm, radiodensa, irregular y dura por reacción desmoplásica; al cortar produce un sonido chirriante característico</p><p class="meta"><span class="cite">diapo 37</span></p></div></details>
+<details class="item" id="c2_23_mama-65"><summary><span class="num">65</span><span class="q">¿Qué signos cutáneos producen los carcinomas grandes de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Retracción de la piel (hoyuelos) por invasión de la dermis y retracción del pezón cuando afecta la parte central; pueden fijarse a la pared torácica</p><p class="meta"><span class="cite">diapo 38</span></p></div></details>
+<details class="item" id="c2_23_mama-66"><summary><span class="num">66</span><span class="q">¿Qué es el carcinoma primario "oculto" de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cáncer que se manifiesta primero como metástasis axilar o a distancia, con primario pequeño u oculto por mama densa o sin respuesta desmoplásica</p><p class="meta"><span class="cite">diapo 38</span></p></div></details>
+<details class="item" id="c2_23_mama-67"><summary><span class="num">67</span><span class="q">¿Cómo se distingue el carcinoma infiltrante NST de los tipos especiales en su crecimiento?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">NST: patrón aleatorio de invasión estromal con márgenes irregulares · especiales: masas expansivas de células con bordes compresivos y fibrosis limitada al margen</p><p class="meta"><span class="cite">diapo 40</span></p></div></details>
+<details class="item" id="c2_23_mama-68"><summary><span class="num">68</span><span class="q">¿Cómo se ve el fibroadenoma en la mamografía y al corte?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa elástica, blanca y bien delimitada, claramente demarcada del tejido adiposo amarillo; la ausencia de grasa explica su radiodensidad</p><p class="meta"><span class="cite">diapo 53</span></p></div></details>
+<details class="item" id="c2_23_mama-69"><summary><span class="num">69</span><span class="q">¿Qué combinación de receptores da el pronóstico más favorable?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">RE y RP altos con HER2 ausente</p><p class="meta"><span class="cite">diapo 48</span></p></div></details>
+<details class="item" id="c2_23_mama-70"><summary><span class="num">70</span><span class="q">¿Qué factor es pronóstico de mal pronóstico en la periferia del carcinoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Invasión linfovascular</p><p class="meta"><span class="cite">diapo 49</span></p></div></details>
+</section>
+<section data-items id="s05-cancer_de_mama_masculino_y_tumores_estromales">
+<div class="section-kicker"><span class="n">05</span> Cáncer de mama masculino y tumores estromales</div>
+<h2>Cáncer de mama masculino y tumores estromales</h2>
+<details class="item" id="c2_23_mama-71"><summary><span class="num">71</span><span class="q">¿Qué porcentaje de la incidencia del cáncer de mama masculino representa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Solo 1% de la de las mujeres</p><p class="meta"><span class="cite">diapo 51</span></p></div></details>
+<details class="item" id="c2_23_mama-72"><summary><span class="num">72</span><span class="q">¿Cuál es el factor familiar más importante del cáncer de mama masculino?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mutación germinal de BRCA2</p><p class="meta"><span class="cite">diapo 51</span></p></div></details>
+<details class="item" id="c2_23_mama-73"><summary><span class="num">73</span><span class="q">¿Qué tipo molecular predomina en el cáncer de mama masculino?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Luminal, más del 90%</p><p class="meta"><span class="cite">diapo 51</span></p></div></details>
+<details class="item" id="c2_23_mama-74"><summary><span class="num">74</span><span class="q">¿De qué estromas surgen los tumores estromales de la mama y qué producen?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Intralobulillar: fibroadenoma y tumor filodes · interlobulillar: miofibroblastoma, lipoma, fibromatosis y angiosarcoma</p><p class="meta"><span class="cite">diapo 52</span></p></div></details>
+<details class="item" id="c2_23_mama-75"><summary><span class="num">75</span><span class="q">¿Cuál es el tumor benigno más frecuente de la mama femenina?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Fibroadenoma</p><p class="meta"><span class="cite">diapo 52</span></p></div></details>
+<details class="item" id="c2_23_mama-76"><summary><span class="num">76</span><span class="q">¿Cuál es la neoplasia maligna del estroma mamario más frecuente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Angiosarcoma</p><p class="meta"><span class="cite">diapo 55</span></p></div></details>
+<details class="item" id="c2_23_mama-77"><summary><span class="num">77</span><span class="q">¿Qué caracteriza arquitecturalmente al tumor filodes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aumento de la celularidad y crecimiento excesivo del estroma que produce la típica arquitectura en forma de hoja</p><p class="meta"><span class="cite">diapo 54</span></p></div></details>
+</section>
+</section>
+<section class="card vacios" id="vacios">
+<div class="section-kicker"><span class="n">+</span> Límites</div>
+<h2>Vacíos de la clase</h2><ul>
+<li>La clase no cubrió el papel funcional de BRCA1/BRCA2 (reparación del ADN) ni los criterios de la estadificación AJCC 8.ª en detalle.</li>
+<li>No se dio el comportamiento clínico del CDIS vs CLIS más allá de "CDIS se trata localmente, CLIS riesgo bilateral" [diapo 50].</li>
+<li>No se nombró el linfoma de la mama ni las metástasis a la mama.</li>
+<li>No se especificaron las variantes histológicas del carcinoma papilar más allá de células altas y esclerosante difusa.</li>
+</ul></section>
+<nav class="pager" aria-label="Temas"><a href="c2_22_genital_femenino.html"><span>Anterior</span>22 · Genital Femenino</a><a href="c2_24_endocrino.html"><span>Siguiente</span>24 · Endocrino</a></nav>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Banco construido desde las presentaciones del profesor. Las citas remiten a la diapositiva o a la página de los apuntes.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+
+(function(){
+  const items = Array.from(document.querySelectorAll('details.item'));
+  if (!items.length) return;
+  const total = items.length;
+  const count = document.getElementById('count');
+  const fill = document.getElementById('barFill');
+  const search = document.getElementById('search');
+  const sections = Array.from(document.querySelectorAll('main section[data-items]'));
+
+  function abiertos(){ return items.filter(d => d.open).length; }
+  function pintar(){
+    const n = abiertos();
+    if (count) count.textContent = n + ' de ' + total + ' respuestas';
+    if (fill) fill.style.width = (100 * n / total) + '%';
+  }
+  items.forEach(d => d.addEventListener('toggle', pintar));
+  pintar();
+
+  document.querySelectorAll('[data-abrir]').forEach(b => b.addEventListener('click', () => {
+    items.forEach(d => { if (d.hidden !== true) d.open = b.dataset.abrir === '1'; });
+    pintar();
+  }));
+
+  if (search) search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    let visibles = 0;
+    items.forEach(d => {
+      const txt = d.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const ok = !q || txt.includes(q);
+      d.hidden = !ok;
+      if (ok) visibles++;
+    });
+    sections.forEach(s => {
+      const hay = Array.from(s.querySelectorAll('details.item')).some(d => !d.hidden);
+      s.hidden = !hay && !!q;
+    });
+    if (count) count.textContent = visibles + ' de ' + total + ' a la vista';
+  });
+})();
+</script>
+</body>
+</html>

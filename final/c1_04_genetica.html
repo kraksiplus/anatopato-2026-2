@@ -1,0 +1,896 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C1 · Trastornos genéticos · Examen final</title>
+<meta name="description" content="94 preguntas: Tipos de trastornos genéticos y herencia · Marfan y Ehlers-Danlos · Hipercolesterolemia familiar · Enfermedades de depósito lisosomal: Tay-Sachs…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="C1 · Trastornos genéticos · Examen final">
+<meta property="og:description" content="94 preguntas: Tipos de trastornos genéticos y herencia · Marfan y Ehlers-Danlos · Hipercolesterolemia familiar · Enfermedades de depósito lisosomal: Tay-Sachs…">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.wrap-links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.2rem;
+  padding:.8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.toolbar input[type=search]{flex:1;min-width:12rem;font:inherit;padding:.5rem .7rem;
+  border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.toolbar .count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{height:6px;flex-basis:100%;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar > span{display:block;height:100%;width:0;background:var(--brand-2);transition:width .2s}
+.item{border:1px solid var(--line);border-top:0;background:var(--surface)}
+.item:first-of-type{border-top:1px solid var(--line);border-radius:10px 10px 0 0}
+.item:last-of-type{border-radius:0 0 10px 10px}
+.item summary{display:flex;gap:.7rem;align-items:baseline;padding:.7rem .9rem;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary:hover{background:var(--surface-2)}
+.item[open] summary{border-bottom:1px solid var(--line)}
+.num{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted);
+  min-width:2em;font-variant-numeric:tabular-nums}
+.q{flex:1;font-weight:600}
+.item[open] .q{color:var(--brand)}
+.chev{width:.5rem;height:.5rem;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);transition:transform .15s;margin-left:auto;flex:none}
+.item[open] .chev{transform:rotate(-135deg)}
+.a{padding:.5rem .9rem .9rem 3.6rem}
+.a .ans{margin:0 0 .5rem}
+.a .meta{display:flex;flex-wrap:wrap;gap:.35rem;margin:0}
+.cite{font-family:var(--font-mono,monospace);font-size:.72rem;padding:.1rem .4rem;
+  border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--surface-2)}
+.tag{font-size:.7rem;padding:.1rem .45rem;border-radius:99px;letter-spacing:.02em}
+.tag-libro{background:var(--accent-2);color:var(--accent);border:1px solid currentColor}
+.tag-profe{background:var(--brand-3);color:var(--brand);border:1px solid currentColor}
+.vacios ul{margin:.4rem 0 0}
+.pager{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;margin:2rem 0 0}
+.pager a{flex:1;min-width:14rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.pager a:hover{border-color:var(--brand)}
+.pager span{display:block;font-size:.75rem;color:var(--muted)}
+.final-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
+.final-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.final-grid a:hover{border-color:var(--brand);transform:translateY(-1px)}
+.final-grid .n{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted)}
+.final-grid h3{margin:.2rem 0 .35rem;font-size:1rem}
+.final-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+.final-grid .chip{display:inline-block;margin-top:.5rem;font-size:.72rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:99px;padding:.05rem .45rem}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--surface-2)}
+@media print{.toolbar{display:none}.item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Examen final · C1 04</p>
+    <h1>Trastornos genéticos</h1>
+    <p class="lede">94 preguntas: Tipos de trastornos genéticos y herencia · Marfan y Ehlers-Danlos · Hipercolesterolemia familiar · Enfermedades de depósito lisosomal: Tay-Sachs…</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>94</strong></div><div><span>Bloque</span><strong>C1 04</strong></div><div><span>Formato</span><strong>pregunta y respuesta</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Contenido de la página">
+    <h2>Contenido</h2>
+    <nav><ul class="toc"><li><a href="#s01-tipos_de_trastornos_geneticos_y_herencia">Tipos de trastornos genéticos y herencia</a></li>
+<li><a href="#s02-marfan_y_ehlers_danlos">Marfan y Ehlers-Danlos</a></li>
+<li><a href="#s03-hipercolesterolemia_familiar">Hipercolesterolemia familiar</a></li>
+<li><a href="#s04-enfermedades_de_deposito_lisosomal_tay_sachs">Enfermedades de depósito lisosomal: Tay-Sachs</a></li>
+<li><a href="#s05-niemann_pick">Niemann-Pick</a></li>
+<li><a href="#s06-gaucher">Gaucher</a></li>
+<li><a href="#s07-glucogenosis">Glucogenosis</a></li>
+<li><a href="#s08-trastornos_multifactoriales">Trastornos multifactoriales</a></li>
+<li><a href="#s09-cromosomopatias_autosomas">Cromosomopatías autósomas</a></li>
+<li><a href="#s10-klinefelter_y_turner">Klinefelter y Turner</a></li>
+<li><a href="#s11-x_fragil_y_tripletes">X frágil y tripletes</a></li>
+<li><a href="#s12-imprinta_genomica_y_herencia_atipica">Imprinta genómica y herencia atípica</a></li>
+<li><a href="#vacios">Vacíos de la clase</a></li></ul></nav>
+  </aside>
+  <main id="contenido">
+<section class="card">
+<div class="toolbar">
+<input id="search" type="search" placeholder="Buscar en este tema…" aria-label="Buscar en este tema">
+<button class="btn" type="button" data-abrir="1">Mostrar todas</button>
+<button class="btn" type="button" data-abrir="0">Ocultar todas</button>
+<span class="count" id="count"></span>
+<div class="bar"><span id="barFill"></span></div>
+</div>
+<section data-items id="s01-tipos_de_trastornos_geneticos_y_herencia">
+<div class="section-kicker"><span class="n">01</span> Tipos de trastornos genéticos y herencia</div>
+<h2>Tipos de trastornos genéticos y herencia</h2>
+<details class="item" id="c1_04_genetica-01"><summary><span class="num">01</span><span class="q">¿Cuáles son los tipos de trastornos genéticos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Trastornos por mutación de un gen único con efectos amplios · trastornos cromosómicos · trastornos multigénicos complejos</p><p class="meta"><span class="cite">p. 44</span></p></div></details>
+<details class="item" id="c1_04_genetica-02"><summary><span class="num">02</span><span class="q">¿Qué caracteriza a los trastornos de un gen único?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Muy penetrantes; siguen el patrón de herencia mendeliana (trastornos mendelianos)</p><p class="meta"><span class="cite">p. 44</span></p></div></details>
+<details class="item" id="c1_04_genetica-03"><summary><span class="num">03</span><span class="q">¿Qué son los trastornos cromosómicos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Alteraciones estructurales o numéricas de los autosomas y cromosomas sexuales; infrecuentes, con elevada penetrancia</p><p class="meta"><span class="cite">p. 44</span></p></div></details>
+<details class="item" id="c1_04_genetica-04"><summary><span class="num">04</span><span class="q">¿Qué son los trastornos multigénicos complejos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Los más frecuentes; interacción de múltiples variantes génicas (polimorfismos) con factores ambientales</p><p class="meta"><span class="cite">p. 44</span></p></div></details>
+<details class="item" id="c1_04_genetica-05"><summary><span class="num">05</span><span class="q">¿Qué trastornos autosómicos dominantes se listan por sistema?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nervioso: Huntington · neurofibromatosis · distrofia miotónica · esclerosis tuberosa</p><p class="meta"><span class="cite">p. 45</span></p></div></details>
+<details class="item" id="c1_04_genetica-06"><summary><span class="num">06</span><span class="q">¿Qué trastornos autosómicos dominantes se listan en el resto de sistemas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Urinario: poliquistosis renal · digestivo: poliposis familiar del colon · hematopoyético: esferocitosis hereditaria · von Willebrand · esquelético: Marfan · osteogenia imperfecta · acondroplasia</p><p class="meta"><span class="cite">p. 45</span></p></div></details>
+<details class="item" id="c1_04_genetica-07"><summary><span class="num">07</span><span class="q">¿Qué trastorno autosómico dominante metabólico se lista?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hipercolesterolemia familiar · porfiria intermitente aguda</p><p class="meta"><span class="cite">p. 45</span></p></div></details>
+<details class="item" id="c1_04_genetica-08"><summary><span class="num">08</span><span class="q">¿Qué trastornos autosómicos recesivos se listan por sistema?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Metabólico: fibrosis quística · fenilcetonuria · galactosemia · homocistinuria · depósito lisosómico · déficit de α-antitripsina · Wilson · hemocromatosis · hematopoyético: drepanocitosis · talasemias</p><p class="meta"><span class="cite">p. 45</span></p></div></details>
+<details class="item" id="c1_04_genetica-09"><summary><span class="num">09</span><span class="q">¿Qué trastornos recesivos se listan en endocrino y nervioso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Endocrino: hiperplasia suprarrenal congénita · esquelético: alcaptonuria · nervioso: atrofia muscular espinal · ataxia de Friedreich</p><p class="meta"><span class="cite">p. 45</span></p></div></details>
+<details class="item" id="c1_04_genetica-10"><summary><span class="num">10</span><span class="q">¿Qué trastornos recesivos ligados al X se listan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Distrofia muscular de Duchenne · hemofilias A y B · enfermedad granulomatosa crónica · deficiencia de glucosa-6-fosfato deshidrogenasa · agammaglobulinemia · X frágil</p><p class="meta"><span class="cite">p. 45</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+</section>
+<section data-items id="s02-marfan_y_ehlers_danlos">
+<div class="section-kicker"><span class="n">02</span> Marfan y Ehlers-Danlos</div>
+<h2>Marfan y Ehlers-Danlos</h2>
+<details class="item" id="c1_04_genetica-11"><summary><span class="num">11</span><span class="q">¿Qué es el síndrome de Marfan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Trastorno de los tejidos conjuntivos con cambios en esqueleto, ojos y aparato cardiovascular; herencia autosómica dominante (70-85% familiar, resto esporádico)</p><p class="meta"><span class="cite">p. 46</span></p></div></details>
+<details class="item" id="c1_04_genetica-12"><summary><span class="num">12</span><span class="q">¿Qué proteína y gen se alteran en Marfan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Fibrilina 1, gen FBN1 en 15q21</p><p class="meta"><span class="cite">p. 46</span></p></div></details>
+<details class="item" id="c1_04_genetica-13"><summary><span class="num">13</span><span class="q">¿Cuáles son los dos mecanismos patogénicos de Marfan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pérdida de soporte estructural del tejido conjuntivo rico en microfibrillas · activación excesiva de la señalización de TGF-β</p><p class="meta"><span class="cite">p. 46</span></p></div></details>
+<details class="item" id="c1_04_genetica-14"><summary><span class="num">14</span><span class="q">¿Qué tejidos son más afectados en Marfan por la pérdida de fibrilina?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aorta · ligamentos · zónulas ciliares que dan soporte al cristalino</p><p class="meta"><span class="cite">p. 46</span></p></div></details>
+<details class="item" id="c1_04_genetica-15"><summary><span class="num">15</span><span class="q">¿Qué complicación cardiovascular causa la muerte en Marfan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dilatación de la raíz aórtica con disección</p><p class="meta"><span class="cite">p. 46</span></p></div></details>
+<details class="item" id="c1_04_genetica-16"><summary><span class="num">16</span><span class="q">¿Qué es el síndrome de Ehlers-Danlos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Grupo de defectos genéticos del colágeno (o de sus enzimas de modificación); puede seguir los tres patrones mendelianos</p><p class="meta"><span class="cite">p. 47</span></p></div></details>
+<details class="item" id="c1_04_genetica-17"><summary><span class="num">17</span><span class="q">¿Cuáles son los rasgos clínicos de Ehlers-Danlos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Piel hiperextensible y frágil con equimosis · articulaciones hipermóviles · tendencia a luxaciones · cicatrices frágiles</p><p class="meta"><span class="cite">p. 47</span></p></div></details>
+<details class="item" id="c1_04_genetica-18"><summary><span class="num">18</span><span class="q">¿Qué variante de Ehlers-Danlos cursa con rotura de grandes vasos e intestino?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La variante vascular (defecto de COL3A1)</p><p class="meta"><span class="cite">p. 47</span><span class="tag tag-libro">Robbins</span></p></div></details>
+</section>
+<section data-items id="s03-hipercolesterolemia_familiar">
+<div class="section-kicker"><span class="n">03</span> Hipercolesterolemia familiar</div>
+<h2>Hipercolesterolemia familiar</h2>
+<details class="item" id="c1_04_genetica-19"><summary><span class="num">19</span><span class="q">¿Qué tipo de trastorno es la hipercolesterolemia familiar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Autosómico dominante mendeliano frecuente que altera la homeostasis y eliminación hepática del colesterol</p><p class="meta"><span class="cite">p. 48</span></p></div></details>
+<details class="item" id="c1_04_genetica-20"><summary><span class="num">20</span><span class="q">¿Qué genes se mutan en la hipercolesterolemia familiar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Receptor para LDL (80-85% de los casos) · proteína apo B (5-10%) · PCSK9 activadora (1-2%)</p><p class="meta"><span class="cite">p. 48</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-21"><summary><span class="num">21</span><span class="q">¿Cuáles son las seis clases de mutación del receptor de LDL?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Clase I: síntesis · clase II: transporte al complejo de Golgi · clase III: unión al ligando · clase IV: interiorización en fositas revestidas · clase V: reciclado · clase VI: ensamblaje</p><p class="meta"><span class="cite">p. 48</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-22"><summary><span class="num">22</span><span class="q">¿Qué función altera la mutación de apo B-100?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La unión de las moléculas de LDL a sus receptores, aumentando el colesterol sérico</p><p class="meta"><span class="cite">p. 48</span></p></div></details>
+<details class="item" id="c1_04_genetica-23"><summary><span class="num">23</span><span class="q">¿Qué hace la PCSK9 mutada?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Reduce el número de receptores de LDL en la superficie celular regulando a la baja su reciclado y degradándolos en lisosomas</p><p class="meta"><span class="cite">p. 48</span></p></div></details>
+<details class="item" id="c1_04_genetica-24"><summary><span class="num">24</span><span class="q">¿Qué poseen los heterocigotos de hipercolesterolemia familiar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">1 de cada 200 individuos; solo 50% del número normal de receptores de alta afinidad; colesterol al doble o triple desde el nacimiento</p><p class="meta"><span class="cite">p. 48</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-25"><summary><span class="num">25</span><span class="q">¿Qué poseen los homocigotos de hipercolesterolemia familiar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dosis doble del gen mutante, casi sin receptores normales; colesterol aumentado 5 a 6 veces; infartos de miocardio antes de los 20 años</p><p class="meta"><span class="cite">p. 48</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-26"><summary><span class="num">26</span><span class="q">¿Dónde se deposita el colesterol en los homocigotos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">A lo largo de las vainas tendinosas, originando xantomas tendinosos</p><p class="meta"><span class="cite">p. 48</span></p></div></details>
+</section>
+<section data-items id="s04-enfermedades_de_deposito_lisosomal_tay_sachs">
+<div class="section-kicker"><span class="n">04</span> Enfermedades de depósito lisosomal: Tay-Sachs</div>
+<h2>Enfermedades de depósito lisosomal: Tay-Sachs</h2>
+<details class="item" id="c1_04_genetica-27"><summary><span class="num">27</span><span class="q">¿Qué es un lisosoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Organela que actúa como el sistema digestivo y de reciclaje de la célula, con enzimas hidrolíticas</p><p class="meta"><span class="cite">p. 49</span></p></div></details>
+<details class="item" id="c1_04_genetica-28"><summary><span class="num">28</span><span class="q">¿Qué son los gangliósidos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esfingolípidos complejos (glucolípidos con ácido siálico) muy abundantes en las membranas del tejido nervioso</p><p class="meta"><span class="cite">p. 49</span></p></div></details>
+<details class="item" id="c1_04_genetica-29"><summary><span class="num">29</span><span class="q">¿Qué enzima degrada los gangliósidos GM2?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">β-hexosaminidasa, en su forma Hex A (subunidades α y β, codificadas en los cromosomas 15 y 5)</p><p class="meta"><span class="cite">p. 49</span></p></div></details>
+<details class="item" id="c1_04_genetica-30"><summary><span class="num">30</span><span class="q">¿Qué gen muta en Tay-Sachs y en qué cromosoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Gen HEXA, que codifica la subunidad α (15q23)</p><p class="meta"><span class="cite">p. 48-49</span></p></div></details>
+<details class="item" id="c1_04_genetica-31"><summary><span class="num">31</span><span class="q">¿Qué se acumula en Tay-Sachs?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Gangliósido GM2 dentro de los lisosomas neuronales</p><p class="meta"><span class="cite">p. 49</span></p></div></details>
+<details class="item" id="c1_04_genetica-32"><summary><span class="num">32</span><span class="q">¿Cómo se afecta el SNC en Tay-Sachs?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neuronas con balonización y vacuolas citoplásmicas (lisosomas distendidos), destrucción neuronal progresiva y proliferación de la microglía</p><p class="meta"><span class="cite">p. 49</span></p></div></details>
+<details class="item" id="c1_04_genetica-33"><summary><span class="num">33</span><span class="q">¿Cuál es la evolución temporal de Tay-Sachs?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Deterioro motor y mental imparable desde los 6 meses → estado vegetativo a los 1-2 años → fallecimiento a los 2-3 años</p><p class="meta"><span class="cite">p. 49</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-34"><summary><span class="num">34</span><span class="q">¿Cuál es el hallazgo retiniano de Tay-Sachs?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mancha de color rojo cereza en la mácula, por células ganglionares tumefactas que acentúan el color de la coroides contrastante</p><p class="meta"><span class="cite">p. 49</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-35"><summary><span class="num">35</span><span class="q">¿En qué población es prevalente Tay-Sachs?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Judíos asquenazíes</p><p class="meta"><span class="cite">p. 48</span></p></div></details>
+<details class="item" id="c1_04_genetica-36"><summary><span class="num">36</span><span class="q">¿Tay-Sachs presenta hepatosplenomegalia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">No</p><p class="meta"><span class="cite">p. 49</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+</section>
+<section data-items id="s05-niemann_pick">
+<div class="section-kicker"><span class="n">05</span> Niemann-Pick</div>
+<h2>Niemann-Pick</h2>
+<details class="item" id="c1_04_genetica-37"><summary><span class="num">37</span><span class="q">¿Qué enzima falta en Niemann-Pick A y B y en qué cromosoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esfingomielinasa ácida (11p15)</p><p class="meta"><span class="cite">p. 50</span></p></div></details>
+<details class="item" id="c1_04_genetica-38"><summary><span class="num">38</span><span class="q">¿Qué se acumula en Niemann-Pick A y B?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esfingomielina y colesterol en los lisosomas secundarios</p><p class="meta"><span class="cite">p. 50</span></p></div></details>
+<details class="item" id="c1_04_genetica-39"><summary><span class="num">39</span><span class="q">¿Cómo son las células afectadas en Niemann-Pick A/B?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aumentan de tamaño hasta 90 µm, con citoplasma espumoso; cuerpos membranosos concéntricos ("cuerpos de cebra") al microscopio electrónico</p><p class="meta"><span class="cite">p. 50</span></p></div></details>
+<details class="item" id="c1_04_genetica-40"><summary><span class="num">40</span><span class="q">¿En qué órganos se acumulan las células espumosas de Niemann-Pick?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bazo · hígado · ganglios linfáticos · médula ósea · pulmones · amígdalas · aparato digestivo; esplenomegalia hasta 10 veces su peso normal</p><p class="meta"><span class="cite">p. 50</span></p></div></details>
+<details class="item" id="c1_04_genetica-41"><summary><span class="num">41</span><span class="q">¿Cuál es la clínica del tipo A de Niemann-Pick?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Forma grave en lactantes con extensa afectación neurológica; mancha rojo cereza en un tercio a la mitad de los pacientes; hepatosplenomegalia evidente a los 6 meses; fallecen a los 1-2 años</p><p class="meta"><span class="cite">p. 50</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-42"><summary><span class="num">42</span><span class="q">¿Cuál es la clínica del tipo B de Niemann-Pick?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Visceral sin daño del SNC en adultos; vida larga con tratamiento de sustitución enzimática</p><p class="meta"><span class="cite">p. 50-51</span></p></div></details>
+<details class="item" id="c1_04_genetica-43"><summary><span class="num">43</span><span class="q">¿Cuál es el tipo C de Niemann-Pick?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Defecto del transporte de colesterol (NPC1/NPC2), no es una hidrolasa; afectación neurológica (parálisis supranuclear de la mirada) y visceral</p><p class="meta"><span class="cite">p. 51</span><span class="tag tag-libro">Robbins</span></p></div></details>
+</section>
+<section data-items id="s06-gaucher">
+<div class="section-kicker"><span class="n">06</span> Gaucher</div>
+<h2>Gaucher</h2>
+<details class="item" id="c1_04_genetica-44"><summary><span class="num">44</span><span class="q">¿Qué enzima falta en Gaucher?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glucocerebrosidasa (GBA)</p><p class="meta"><span class="cite">p. 51</span></p></div></details>
+<details class="item" id="c1_04_genetica-45"><summary><span class="num">45</span><span class="q">¿Qué se acumula en Gaucher?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glucocerebrósido en macrófagos</p><p class="meta"><span class="cite">p. 51</span></p></div></details>
+<details class="item" id="c1_04_genetica-46"><summary><span class="num">46</span><span class="q">¿Cómo son las células de Gaucher?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Macrófagos rechonchos que alcanzan los 100 µm, con citoplasma fibrilar que parece "papel arrugado"</p><p class="meta"><span class="cite">p. 51</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-47"><summary><span class="num">47</span><span class="q">¿Cuál es el tipo I de Gaucher y su frecuencia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Representa el 99% de los casos; hepatoesplenomegalia masiva (hígado hasta 10 kg) y afectación ósea en 70-100% de los enfermos</p><p class="meta"><span class="cite">p. 50-51</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-48"><summary><span class="num">48</span><span class="q">¿Cómo se afecta el hueso en Gaucher?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Crisis óseas: osteopenia, dolor y fracturas por erosión y destrucción del tejido medular, mediadas por secreción de citocinas</p><p class="meta"><span class="cite">p. 51</span></p></div></details>
+<details class="item" id="c1_04_genetica-49"><summary><span class="num">49</span><span class="q">¿Cuáles son los tipos II y III de Gaucher?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tipo II: forma aguda neuronopática del lactante con muerte temprana · tipo III: intermedio, sistémica más daño progresivo del SNC, comienza en adolescencia</p><p class="meta"><span class="cite">p. 51</span></p></div></details>
+<details class="item" id="c1_04_genetica-50"><summary><span class="num">50</span><span class="q">¿Cuál es la enfermedad de depósito lisosomal más frecuente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Enfermedad de Gaucher</p><p class="meta"><span class="cite">p. 51</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+</section>
+<section data-items id="s07-glucogenosis">
+<div class="section-kicker"><span class="n">07</span> Glucogenosis</div>
+<h2>Glucogenosis</h2>
+<details class="item" id="c1_04_genetica-51"><summary><span class="num">51</span><span class="q">¿Qué define a las enfermedades por depósito lisosomal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mutaciones hereditarias de enzimas lisosómicas que producen acumulación de sustratos en lisosomas y defectos de autofagia</p><p class="meta"><span class="cite">p. 51</span></p></div></details>
+<details class="item" id="c1_04_genetica-52"><summary><span class="num">52</span><span class="q">¿Qué enzima falta en la enfermedad de von Gierke (glucogenosis tipo I) y qué causa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glucosa-6-fosfatasa; acumulación hepática y renal de glucógeno con hipoglucemia secundaria</p><p class="meta"><span class="cite">p. 52</span></p></div></details>
+<details class="item" id="c1_04_genetica-53"><summary><span class="num">53</span><span class="q">¿Qué enzima falta en el síndrome de McArdle (glucogenosis tipo V) y qué causa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Fosforilasa muscular; calambres dolorosos al ejercicio, mioglobinuria y acumulación subsarcolémica de glucógeno, sin aumento del lactato en sangre</p><p class="meta"><span class="cite">p. 52</span></p></div></details>
+<details class="item" id="c1_04_genetica-54"><summary><span class="num">54</span><span class="q">¿Qué enzima falta en la enfermedad de Pompe (glucogenosis tipo II)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">α-glucosidasa ácida lisosómica (maltasa ácida)</p><p class="meta"><span class="cite">p. 52</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-55"><summary><span class="num">55</span><span class="q">¿Qué se acumula en Pompe y dónde?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glucógeno en los lisosomas de prácticamente todos los órganos</p><p class="meta"><span class="cite">p. 52</span></p></div></details>
+<details class="item" id="c1_04_genetica-56"><summary><span class="num">56</span><span class="q">¿Cuál es el hallazgo principal de Pompe?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cardiomegalia masiva por acumulación de glucógeno y balonización de lisosomas en el sarcoplasma; histológicamente fibras llenas de espacios claros</p><p class="meta"><span class="cite">p. 52</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-57"><summary><span class="num">57</span><span class="q">¿Cuál es el desenlace de Pompe clásico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Falla cardiorrespiratoria y muerte precoz alrededor de los 2 años de vida</p><p class="meta"><span class="cite">p. 52</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+</section>
+<section data-items id="s08-trastornos_multifactoriales">
+<div class="section-kicker"><span class="n">08</span> Trastornos multifactoriales</div>
+<h2>Trastornos multifactoriales</h2>
+<details class="item" id="c1_04_genetica-58"><summary><span class="num">58</span><span class="q">¿Qué rasgos dependen de herencia multifactorial?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Talla · inteligencia · color de piel, ojos y cabello, con curva poblacional en campana</p><p class="meta"><span class="cite">p. 53</span></p></div></details>
+<details class="item" id="c1_04_genetica-59"><summary><span class="num">59</span><span class="q">¿Qué exigen los requisitos de asignación de un trastorno multifactorial?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Confirmar la agregación familiar y descartar previamente alteraciones mendelianas o cromosómicas</p><p class="meta"><span class="cite">p. 53</span></p></div></details>
+</section>
+<section data-items id="s09-cromosomopatias_autosomas">
+<div class="section-kicker"><span class="n">09</span> Cromosomopatías autósomas</div>
+<h2>Cromosomopatías autósomas</h2>
+<details class="item" id="c1_04_genetica-60"><summary><span class="num">60</span><span class="q">¿Qué es el síndrome de Edwards (trisomía 18)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Copia extra del cromosoma 18 por falta de separación meiótica; malformaciones más graves que la trisomía 21; incidencia 1/8.000; fallecen en semanas o meses</p><p class="meta"><span class="cite">p. 53</span></p></div></details>
+<details class="item" id="c1_04_genetica-61"><summary><span class="num">61</span><span class="q">¿Cuáles son los rasgos de Edwards?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Occipucio prominente · micrognatia · orejas de implantación baja · cuello corto · dedos flexionados · malformaciones cardiacas congénitas · pies en mecedora</p><p class="meta"><span class="cite">p. 53</span></p></div></details>
+<details class="item" id="c1_04_genetica-62"><summary><span class="num">62</span><span class="q">¿Qué es el síndrome de Patau (trisomía 13)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Copia extra del cromosoma 13 por falta de separación meiótica; asociado a edad materna avanzada</p><p class="meta"><span class="cite">p. 53</span></p></div></details>
+<details class="item" id="c1_04_genetica-63"><summary><span class="num">63</span><span class="q">¿Qué es el síndrome de Down?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Copia adicional de genes del cromosoma 21: trisomía 21 libre (95%), translocación (4%) o mosaicismo (1%)</p><p class="meta"><span class="cite">p. 54</span></p></div></details>
+<details class="item" id="c1_04_genetica-64"><summary><span class="num">64</span><span class="q">¿Cómo varía el riesgo de Down con la edad materna?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Desde 1 de cada 1.550 nacidos en menores de 20 años hasta 1 de cada 25 en mayores de 45 años</p><p class="meta"><span class="cite">p. 54</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-65"><summary><span class="num">65</span><span class="q">¿Cuáles son los rasgos de Down?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Discapacidad intelectual · perfil aplanado de la cara · pliegues epicánticos · fisuras palpebrales oblicuas · pliegue cutáneo en el cuello · hipotonía · hendidura entre el primer y segundo dedo del pie · hernia umbilical</p><p class="meta"><span class="cite">p. 54</span></p></div></details>
+<details class="item" id="c1_04_genetica-66"><summary><span class="num">66</span><span class="q">¿Qué malformación cardiaca es la más frecuente en Down?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Comunicaciones auriculoventriculares (40% de los pacientes)</p><p class="meta"><span class="cite">p. 54</span></p></div></details>
+<details class="item" id="c1_04_genetica-67"><summary><span class="num">67</span><span class="q">¿Qué riesgos aumentados tiene Down?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Infecciones graves · leucemias agudas (linfoblásticas y mieloides) · enfermedad de Alzheimer prematura en mayores de 40 años</p><p class="meta"><span class="cite">p. 54</span></p></div></details>
+<details class="item" id="c1_04_genetica-68"><summary><span class="num">68</span><span class="q">¿Qué es la deleción 22q11.2?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Malformaciones de cara, corazón, timo y paratiroides: síndrome de DiGeorge (hipoplasia tímica e hipoplasia paratiroidea con hipocalcemia) y síndrome velocardiofacial</p><p class="meta"><span class="cite">p. 54</span></p></div></details>
+</section>
+<section data-items id="s10-klinefelter_y_turner">
+<div class="section-kicker"><span class="n">10</span> Klinefelter y Turner</div>
+<h2>Klinefelter y Turner</h2>
+<details class="item" id="c1_04_genetica-69"><summary><span class="num">69</span><span class="q">¿Qué es el síndrome de Klinefelter?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dos o más cromosomas X con un cromosoma Y (47,XXY) por falta de separación; es la causa más común de esterilidad masculina</p><p class="meta"><span class="cite">p. 55</span></p></div></details>
+<details class="item" id="c1_04_genetica-70"><summary><span class="num">70</span><span class="q">¿Qué porcentaje de Klinefelter se debe a no disyunción?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">90% de los casos</p><p class="meta"><span class="cite">p. 54</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-71"><summary><span class="num">71</span><span class="q">¿Cuáles son los rasgos de Klinefelter?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Constitución eunucoide · piernas largas (sobreexpresión de SHOX) · reducción del vello corporal · ginecomastia · testículos pequeños atrofiados con túbulos hialinizados · sin características sexuales secundarias</p><p class="meta"><span class="cite">p. 55</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-72"><summary><span class="num">72</span><span class="q">¿Qué riesgo aumenta 20-30 veces en Klinefelter?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumores de células germinativas extragonadales (teratomas mediastínicos)</p><p class="meta"><span class="cite">p. 55</span></p></div></details>
+<details class="item" id="c1_04_genetica-73"><summary><span class="num">73</span><span class="q">¿Qué regla fenotípica expresa el apunte sobre los cromosomas X extra?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En general, cuantos más cromosomas X haya, más grave es el fenotipo</p><p class="meta"><span class="cite">p. 54</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-74"><summary><span class="num">74</span><span class="q">¿Qué es el síndrome de Turner?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Monosomía completa o parcial del cromosoma X (45,X) en mujeres; afecta 1 de cada 2.000-3.000 recién nacidas vivas</p><p class="meta"><span class="cite">p. 55</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-75"><summary><span class="num">75</span><span class="q">¿Cuáles son los rasgos de Turner?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Amenorrea primaria · infertilidad · cintillas ováricas (ovarios fibróticos) · cuello alado · talla baja · cúbito valgo</p><p class="meta"><span class="cite">p. 55</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-76"><summary><span class="num">76</span><span class="q">¿Por qué la "menopausia se produce antes de la menarquia" en Turner?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pérdida acelerada de los ovocitos, completa a los 2 años de edad</p><p class="meta"><span class="cite">p. 55</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-77"><summary><span class="num">77</span><span class="q">¿Qué explica la talla baja en Turner?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Haploinsuficiencia del gen SHOX</p><p class="meta"><span class="cite">p. 55</span></p></div></details>
+<details class="item" id="c1_04_genetica-78"><summary><span class="num">78</span><span class="q">¿Qué es el síndrome XYY?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Varón con un cromosoma Y extra (47,XYY): talla alta, fertilidad normal y sin fenotipo marcado</p><p class="meta"><span class="cite">Robbins cap. 5</span><span class="tag tag-libro">Robbins</span></p></div></details>
+</section>
+<section data-items id="s11-x_fragil_y_tripletes">
+<div class="section-kicker"><span class="n">11</span> X frágil y tripletes</div>
+<h2>X frágil y tripletes</h2>
+<details class="item" id="c1_04_genetica-79"><summary><span class="num">79</span><span class="q">¿Qué triplete y gen se expanden en X frágil y en qué locus?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">CGG en el gen FMR1 (locus Xq27.3)</p><p class="meta"><span class="cite">p. 56</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-80"><summary><span class="num">80</span><span class="q">¿Cuál es el rango normal de repeticiones CGG?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">29 a 55 repeticiones en la población normal</p><p class="meta"><span class="cite">p. 57</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-81"><summary><span class="num">81</span><span class="q">¿Cuál es el rango de premutación y qué produce?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">55 a 200 repeticiones; expanden a mutación completa durante la ovogenia (anticipación); en abuelos causa temblor/ataxia asociado a X frágil</p><p class="meta"><span class="cite">p. 56-57</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-82"><summary><span class="num">82</span><span class="q">¿Cuándo es mutación completa del X frágil?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Más de 200-230 repeticiones, con hipermetilación del promotor y silenciamiento de la proteína FMRP</p><p class="meta"><span class="cite">p. 56</span></p></div></details>
+<details class="item" id="c1_04_genetica-83"><summary><span class="num">83</span><span class="q">¿Cuáles son los rasgos del X frágil completo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Discapacidad intelectual importante en hombres · cara larga · mandíbula grande · orejas grandes · macroorquidismo</p><p class="meta"><span class="cite">p. 56</span></p></div></details>
+<details class="item" id="c1_04_genetica-84"><summary><span class="num">84</span><span class="q">¿Qué es la anticipación?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Las premutaciones tienden a expandirse a mutaciones completas en generaciones sucesivas</p><p class="meta"><span class="cite">p. 56</span></p></div></details>
+<details class="item" id="c1_04_genetica-85"><summary><span class="num">85</span><span class="q">¿Qué causan las mutaciones en repeticiones de trinucleótidos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Enfermedades principalmente neurodegenerativas por pérdida de función, ganancia de función tóxica o toxicidad mediada por ARN</p><p class="meta"><span class="cite">p. 56</span></p></div></details>
+</section>
+<section data-items id="s12-imprinta_genomica_y_herencia_atipica">
+<div class="section-kicker"><span class="n">12</span> Imprinta genómica y herencia atípica</div>
+<h2>Imprinta genómica y herencia atípica</h2>
+<details class="item" id="c1_04_genetica-86"><summary><span class="num">86</span><span class="q">¿Qué es la impronta genómica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Silenciamiento transcripcional de copias paternas o maternas de ciertos genes durante la gametogenia; la enfermedad surge al perderse el alelo funcional (no improntado)</p><p class="meta"><span class="cite">p. 58</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-87"><summary><span class="num">87</span><span class="q">¿Qué causa el síndrome de Prader-Willi?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Deleción en la banda q12 del cromosoma 15 de origen paterno (o disomia uniparental materna)</p><p class="meta"><span class="cite">p. 57-58</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-88"><summary><span class="num">88</span><span class="q">¿Cuáles son los rasgos de Prader-Willi?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Discapacidad intelectual · talla baja · hipotonía · profunda hiperfagia · obesidad · manos y pies pequeños · hipogonadismo</p><p class="meta"><span class="cite">p. 57</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-89"><summary><span class="num">89</span><span class="q">¿Qué causa el síndrome de Angelman?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Deleción de la misma región 15q12 pero de origen materno (o disomia uniparental paterna), perdiéndose la transcripción de UBE3A</p><p class="meta"><span class="cite">p. 57-58</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-90"><summary><span class="num">90</span><span class="q">¿Cuáles son los rasgos de Angelman?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Discapacidad intelectual · microcefalia · ataxia · convulsiones · risa inapropiada (fenotipo antes llamado "payasos felices")</p><p class="meta"><span class="cite">p. 57</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-91"><summary><span class="num">91</span><span class="q">¿Qué genes sólo se expresan del progenitor paterno o materno en 15q11-q13?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Genes de Prader-Willi: sólo el alelo paterno · UBE3A (Angelman): sólo el alelo materno</p><p class="meta"><span class="cite">p. 58</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-92"><summary><span class="num">92</span><span class="q">¿Qué es el mosaicismo gonadal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mutación poscigótica temprana que afecta exclusivamente a las células precursoras de las gónadas, con células somáticas normales</p><p class="meta"><span class="cite">p. 57</span></p></div></details>
+<details class="item" id="c1_04_genetica-93"><summary><span class="num">93</span><span class="q">¿Cómo viola la herencia mendeliana un mosaicismo gonadal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Un padre o madre fenotípicamente normal puede generar gametos mutantes y transmitir un trastorno dominante (como osteogenia imperfecta)</p><p class="meta"><span class="cite">p. 57</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="c1_04_genetica-94"><summary><span class="num">94</span><span class="q">¿Cómo se hereda la enfermedad mitocondrial y cuál es su prototipo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Transmisión materna (el cigoto recibe las mitocondrias del óvulo); prototipo: neuropatía óptica de Leber, pérdida bilateral y progresiva de la visión central entre los 15 y 35 años</p><p class="meta"><span class="cite">p. 56</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+</section>
+</section>
+<section class="card vacios" id="vacios">
+<div class="section-kicker"><span class="n">+</span> Límites</div>
+<h2>Vacíos de la clase</h2><ul>
+<li>Cáncer hereditario (retinoblastoma, Li-Fraumeni, Lynch, BRCA): no entró; es el vacío mayor del capítulo y el más fácil de preguntar `(libro)`.</li>
+<li>Los síndromes de Edwards y Patau no están en la ficha original pero sí en el OCR (p53); quedaron cubiertos igualmente.</li>
+<li>El nombre correcto de la enzima de Tay-Sachs es β-hexosaminidasa A (Hex A, subunidad α); el apunte a veces omite la "A".</li>
+<li>La ficha menciona hipercolesterolemia con xantomas también en heterocigotos; el OCR sólo los detalla en homocigotos (p48).</li>
+<li>No se cubrieron trastornos multifactoriales con ejemplos de enfermedad (diabetes, hipertensión, Alzheimer): solo el concepto (p53).</li>
+</ul></section>
+<nav class="pager" aria-label="Temas"><a href="c1_03_hemodinamia.html"><span>Anterior</span>03 · Hemodinamia</a><a href="c1_05_inmunidad_normal.html"><span>Siguiente</span>05 · Inmunidad Normal</a></nav>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Banco construido desde las presentaciones del profesor. Las citas remiten a la diapositiva o a la página de los apuntes.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+
+(function(){
+  const items = Array.from(document.querySelectorAll('details.item'));
+  if (!items.length) return;
+  const total = items.length;
+  const count = document.getElementById('count');
+  const fill = document.getElementById('barFill');
+  const search = document.getElementById('search');
+  const sections = Array.from(document.querySelectorAll('main section[data-items]'));
+
+  function abiertos(){ return items.filter(d => d.open).length; }
+  function pintar(){
+    const n = abiertos();
+    if (count) count.textContent = n + ' de ' + total + ' respuestas';
+    if (fill) fill.style.width = (100 * n / total) + '%';
+  }
+  items.forEach(d => d.addEventListener('toggle', pintar));
+  pintar();
+
+  document.querySelectorAll('[data-abrir]').forEach(b => b.addEventListener('click', () => {
+    items.forEach(d => { if (d.hidden !== true) d.open = b.dataset.abrir === '1'; });
+    pintar();
+  }));
+
+  if (search) search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    let visibles = 0;
+    items.forEach(d => {
+      const txt = d.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const ok = !q || txt.includes(q);
+      d.hidden = !ok;
+      if (ok) visibles++;
+    });
+    sections.forEach(s => {
+      const hay = Array.from(s.querySelectorAll('details.item')).some(d => !d.hidden);
+      s.hidden = !hay && !!q;
+    });
+    if (count) count.textContent = visibles + ' de ' + total + ' a la vista';
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1085 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morfología al microscopio · Examen final</title>
+<meta name="description" content="Definiciones y "cómo se ve" de cada lesión.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Morfología al microscopio · Examen final">
+<meta property="og:description" content="Definiciones y "cómo se ve" de cada lesión.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.wrap-links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.2rem;
+  padding:.8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.toolbar input[type=search]{flex:1;min-width:12rem;font:inherit;padding:.5rem .7rem;
+  border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.toolbar .count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{height:6px;flex-basis:100%;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar > span{display:block;height:100%;width:0;background:var(--brand-2);transition:width .2s}
+.item{border:1px solid var(--line);border-top:0;background:var(--surface)}
+.item:first-of-type{border-top:1px solid var(--line);border-radius:10px 10px 0 0}
+.item:last-of-type{border-radius:0 0 10px 10px}
+.item summary{display:flex;gap:.7rem;align-items:baseline;padding:.7rem .9rem;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary:hover{background:var(--surface-2)}
+.item[open] summary{border-bottom:1px solid var(--line)}
+.num{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted);
+  min-width:2em;font-variant-numeric:tabular-nums}
+.q{flex:1;font-weight:600}
+.item[open] .q{color:var(--brand)}
+.chev{width:.5rem;height:.5rem;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);transition:transform .15s;margin-left:auto;flex:none}
+.item[open] .chev{transform:rotate(-135deg)}
+.a{padding:.5rem .9rem .9rem 3.6rem}
+.a .ans{margin:0 0 .5rem}
+.a .meta{display:flex;flex-wrap:wrap;gap:.35rem;margin:0}
+.cite{font-family:var(--font-mono,monospace);font-size:.72rem;padding:.1rem .4rem;
+  border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--surface-2)}
+.tag{font-size:.7rem;padding:.1rem .45rem;border-radius:99px;letter-spacing:.02em}
+.tag-libro{background:var(--accent-2);color:var(--accent);border:1px solid currentColor}
+.tag-profe{background:var(--brand-3);color:var(--brand);border:1px solid currentColor}
+.vacios ul{margin:.4rem 0 0}
+.pager{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;margin:2rem 0 0}
+.pager a{flex:1;min-width:14rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.pager a:hover{border-color:var(--brand)}
+.pager span{display:block;font-size:.75rem;color:var(--muted)}
+.final-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
+.final-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.final-grid a:hover{border-color:var(--brand);transform:translateY(-1px)}
+.final-grid .n{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted)}
+.final-grid h3{margin:.2rem 0 .35rem;font-size:1rem}
+.final-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+.final-grid .chip{display:inline-block;margin-top:.5rem;font-size:.72rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:99px;padding:.05rem .45rem}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--surface-2)}
+@media print{.toolbar{display:none}.item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Examen final · repaso rápido</p>
+    <h1>Morfología al microscopio</h1>
+    <p class="lede">Definiciones y "cómo se ve" de cada lesión.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>246</strong></div><div><span>Bloques</span><strong>27</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Contenido de la página">
+    <h2>Contenido</h2>
+    <nav><ul class="toc"><li><a href="#s01-c1_01_lesion_celular_muerte_celular_y_adaptaciones">C1 01 · Lesión celular, muerte celular y adaptaciones</a></li>
+<li><a href="#s02-c1_02_inflamacion_y_reparacion">C1 02 · Inflamación y reparación</a></li>
+<li><a href="#s03-c1_03_trastornos_hemodinamicos_trombosis_y_shock">C1 03 · Trastornos hemodinámicos, trombosis y shock</a></li>
+<li><a href="#s04-c1_05_inmunidad_normal">C1 05 · Inmunidad normal</a></li>
+<li><a href="#s05-c1_06_hipersensibilidad">C1 06 · Hipersensibilidad</a></li>
+<li><a href="#s06-c1_07_autoinmunidad_y_trasplantes">C1 07 · Autoinmunidad y trasplantes</a></li>
+<li><a href="#s07-c1_08_inmunodeficiencias_sida_y_amiloidosis">C1 08 · Inmunodeficiencias, sida y amiloidosis</a></li>
+<li><a href="#s08-c1_09_enfermedades_infecciosas">C1 09 · Enfermedades infecciosas</a></li>
+<li><a href="#s09-c1_10_enfermedades_ambientales_y_nutricionales">C1 10 · Enfermedades ambientales y nutricionales</a></li>
+<li><a href="#s10-c1_11_enfermedades_de_la_lactancia_y_la_infancia">C1 11 · Enfermedades de la lactancia y la infancia</a></li>
+<li><a href="#s11-c2_11_vasos_sanguineos">C2 11 · Vasos sanguíneos</a></li>
+<li><a href="#s12-c2_12_corazon">C2 12 · Corazón</a></li>
+<li><a href="#s13-c2_12b_corazon_insuficiencia_congenitas_e_isquemia_diapositi">C2 12b · Corazón: insuficiencia, congénitas e isquemia (diapositivas 1-50)</a></li>
+<li><a href="#s14-c2_13_leucocitos_ganglios_bazo_y_timo">C2 13 · Leucocitos, ganglios, bazo y timo</a></li>
+<li><a href="#s15-c2_14_eritrocitos_y_trastornos_hemorragicos">C2 14 · Eritrocitos y trastornos hemorrágicos</a></li>
+<li><a href="#s16-c2_15_pulmon">C2 15 · Pulmón</a></li>
+<li><a href="#s17-c2_16_cabeza_y_cuello">C2 16 · Cabeza y cuello</a></li>
+<li><a href="#s18-c2_17_tubo_digestivo">C2 17 · Tubo digestivo</a></li>
+<li><a href="#s19-c2_18_higado_y_via_biliar">C2 18 · Hígado y vía biliar</a></li>
+<li><a href="#s20-c2_19_pancreas">C2 19 · Páncreas</a></li>
+<li><a href="#s21-c2_20_rinon">C2 20 · Riñón</a></li>
+<li><a href="#s22-c2_21_vias_urinarias_y_genital_masculino">C2 21 · Vías urinarias y genital masculino</a></li>
+<li><a href="#s23-c2_22_genital_femenino">C2 22 · Genital femenino</a></li>
+<li><a href="#s24-c2_23_mama">C2 23 · Mama</a></li>
+<li><a href="#s25-c2_24_sistema_endocrino">C2 24 · Sistema endocrino</a></li>
+<li><a href="#s26-c2_25_piel">C2 25 · Piel</a></li>
+<li><a href="#s27-c2_26_huesos_articulaciones_y_tejidos_blandos">C2 26 · Huesos, articulaciones y tejidos blandos</a></li></ul></nav>
+  </aside>
+  <main id="contenido">
+<section class="card">
+<div class="toolbar">
+<input id="search" type="search" placeholder="Buscar…" aria-label="Buscar">
+<button class="btn" type="button" data-abrir="1">Mostrar todas</button>
+<button class="btn" type="button" data-abrir="0">Ocultar todas</button>
+<span class="count" id="count"></span>
+<div class="bar"><span id="barFill"></span></div>
+</div>
+<section data-items id="s01-c1_01_lesion_celular_muerte_celular_y_adaptaciones">
+<h2>C1 01 · Lesión celular, muerte celular y adaptaciones</h2>
+<details class="item" id="a1"><summary><span class="num">01</span><span class="q">¿Cuáles son los tres patrones de cambios nucleares de la necrosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Picnosis · cariorrexis · cariolisis</p><p class="meta"><span class="cite">p. 2</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a2"><summary><span class="num">02</span><span class="q">¿Cuáles son los patrones de necrosis tisular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Coagulativa · licuefactiva · gangrenosa · caseosa · grasa · fibrinoide</p><p class="meta"><span class="cite">p. 4</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a3"><summary><span class="num">03</span><span class="q">¿Cómo se ve la necrosis coagulativa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Arquitectura tisular conservada con células muertas eosinófilas; típica de isquemia en órganos sólidos</p><p class="meta"><span class="cite">p. 3</span></p></div></details>
+<details class="item" id="a4"><summary><span class="num">04</span><span class="q">¿Qué es la necrosis licuefactiva y cómo se ve?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Digestión de las células muertas que transforma el tejido en un líquido viscoso; material amarillo cremoso (pus) en infecciones bacterianas focales</p><p class="meta"><span class="cite">p. 3</span></p></div></details>
+<details class="item" id="a5"><summary><span class="num">05</span><span class="q">¿Cómo se ve la necrosis caseosa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Área friable blanquecina similar al queso; colección no estructurada de células fragmentadas y restos granulares amorfos delimitada por un margen inflamatorio (granuloma)</p><p class="meta"><span class="cite">p. 3</span></p></div></details>
+<details class="item" id="a6"><summary><span class="num">06</span><span class="q">¿Cómo se ve la necrosis grasa (esteatonecrosis)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Áreas blancuzcas de saponificación con aspecto "parecido al jabón"; jabones cálcicos en la necrosis de la grasa</p><p class="meta"><span class="cite">p. 3</span></p></div></details>
+<details class="item" id="a7"><summary><span class="num">07</span><span class="q">¿Cómo se ve la necrosis fibrinoide en H-E?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Imagen rosa brillante y amorfa "similar a fibrina" en la pared de la arteria, con inflamación</p><p class="meta"><span class="cite">p. 4</span></p></div></details>
+<details class="item" id="a8"><summary><span class="num">08</span><span class="q">¿Cómo se ven las células espumosas en la ateroesclerosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células de músculo liso y macrófagos de la íntima llenos de vacuolas de colesterol y ésteres de colesterol</p><p class="meta"><span class="cite">p. 12</span></p></div></details>
+<details class="item" id="a9"><summary><span class="num">09</span><span class="q">¿Cómo se ven las gotículas de reabsorción de proteínas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Goticulas hialinas de color rosa en el citoplasma del túbulo renal proximal en la proteinuria; reversibles</p><p class="meta"><span class="cite">p. 13</span></p></div></details>
+</section>
+<section data-items id="s02-c1_02_inflamacion_y_reparacion">
+<h2>C1 02 · Inflamación y reparación</h2>
+<details class="item" id="a10"><summary><span class="num">10</span><span class="q">¿Cuáles son los patrones morfológicos de la inflamación aguda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Serosa · fibrinosa · supurativa (purulenta) · ulcerosa</p><p class="meta"><span class="cite">p. 20</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a11"><summary><span class="num">11</span><span class="q">¿Qué es la inflamación serosa y cómo se ve?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Traspaso de líquido (trasudado) al medio, con poca población celular; se produce en cavidades como la pleural y el líquido es excretado por las células mesoteliales</p><p class="meta"><span class="cite">p. 20</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a12"><summary><span class="num">12</span><span class="q">¿Cuáles son las características morfológicas de la inflamación crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Inflamación por células mononucleares (macrófagos, linfocitos y células plasmáticas) · destrucción de los tejidos · intentos de curación con angiogenia y fibrosis</p><p class="meta"><span class="cite">p. 22</span></p></div></details>
+<details class="item" id="a13"><summary><span class="num">13</span><span class="q">¿Cómo se llaman los macrófagos activados de los granulomas y cómo se ven?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células epitelioides: citoplasma granular rosado con bordes celulares no diferenciados</p><p class="meta"><span class="cite">p. 24</span></p></div></details>
+<details class="item" id="a14"><summary><span class="num">14</span><span class="q">¿Qué tipo de respuesta se ve en los granulomas de la esquistosomiasis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Respuestas intensas de Th2 y eosinófilos</p><p class="meta"><span class="cite">p. 24</span></p></div></details>
+</section>
+<section data-items id="s03-c1_03_trastornos_hemodinamicos_trombosis_y_shock">
+<h2>C1 03 · Trastornos hemodinámicos, trombosis y shock</h2>
+<details class="item" id="a15"><summary><span class="num">15</span><span class="q">¿Cuáles son las formas de morfología del edema?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Edema subcutáneo (ortostático, con fóvea) · edema secundario a disfunción renal (periorbitario) · edema pulmonar · edema cerebral</p><p class="meta"><span class="cite">p. 31</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a16"><summary><span class="num">16</span><span class="q">¿Cómo se ve el pulmón edematoso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">2-3 veces su peso normal; al corte, líquido espumoso y sanguinolento (aire, edema y eritrocitos extravasados)</p><p class="meta"><span class="cite">p. 31</span></p></div></details>
+<details class="item" id="a17"><summary><span class="num">17</span><span class="q">¿Cómo se ve la congestión hepática pasiva crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hígado en nuez moscada: regiones centrolobulillares marrón rojizas hundidas (muerte celular) contrastando con hígado marrón no congestionado</p><p class="meta"><span class="cite">p. 32</span></p></div></details>
+<details class="item" id="a18"><summary><span class="num">18</span><span class="q">¿Qué tipo de necrosis se ve en el infarto encefálico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Necrosis licuefactiva</p><p class="meta"><span class="cite">p. 42</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+</section>
+<section data-items id="s04-c1_05_inmunidad_normal">
+<h2>C1 05 · Inmunidad normal</h2>
+<details class="item" id="a19"><summary><span class="num">19</span><span class="q">¿Qué detectan los receptores de reconocimiento del patrón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">PAMP (estructuras esenciales de los microbios) y DAMP (moléculas liberadas por células necrosadas o lesionadas)</p><p class="meta"><span class="cite">p. 61</span></p></div></details>
+<details class="item" id="a20"><summary><span class="num">20</span><span class="q">¿Cómo se ve el esquema de inmunidad celular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">DC presenta antígeno en el órgano linfoide → proliferación y diferenciación de CD4+ y CD8+ con IL-2 → efectores migran a la infección → muerte de células infectadas y activación del macrófago</p><p class="meta"><span class="cite">p. 72</span></p></div></details>
+<details class="item" id="a21"><summary><span class="num">21</span><span class="q">¿Cómo se ve el esquema de inmunidad humoral?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Linfocito B IgM+/IgD+ virgen reconoce el microbio → ayuda del linfocito T → cambio de isotipo y maduración de afinidad → células plasmáticas secretoras y células de memoria</p><p class="meta"><span class="cite">p. 73</span></p></div></details>
+</section>
+<section data-items id="s05-c1_06_hipersensibilidad">
+<h2>C1 06 · Hipersensibilidad</h2>
+<details class="item" id="a22"><summary><span class="num">22</span><span class="q">¿Cómo se ve al microscopio la reacción de hipersensibilidad retardada en la piel?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Acumulación perivascular ("manguito") de células mononucleares con edema dérmico y depósito de fibrina; el infiltrado tiñe con anti-CD4</p><p class="meta"><span class="cite">p. 81</span></p></div></details>
+<details class="item" id="a23"><summary><span class="num">23</span><span class="q">¿Cómo se ve la inflamación granulomatosa del tipo IV?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Agregados de células epitelioides rodeados por una corona de linfocitos, con células gigantes multinucleadas</p><p class="meta"><span class="cite">p. 81</span></p></div></details>
+</section>
+<section data-items id="s06-c1_07_autoinmunidad_y_trasplantes">
+<h2>C1 07 · Autoinmunidad y trasplantes</h2>
+<details class="item" id="a24"><summary><span class="num">24</span><span class="q">¿Cuáles son los patrones de ANA por inmunofluorescencia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Homogéneo (anti-histonas) · periférico o marginal (anti-ADNbc) · moteado (anti-Sm, RNP, Ro, La) · nucleolar (anti-ARN) · centrómero</p><p class="meta"><span class="cite">p. 87</span></p></div></details>
+<details class="item" id="a25"><summary><span class="num">25</span><span class="q">¿Cómo se ve el riñón en el LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Alterado en hasta el 50% de los pacientes: glomerulonefritis e inflamación tubulointersticial por inmunocomplejos</p><p class="meta"><span class="cite">p. 89</span></p></div></details>
+<details class="item" id="a26"><summary><span class="num">26</span><span class="q">¿Cómo se ve la piel en el LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Exantema eritematoso en "mariposa"; degeneración vacuolar de la capa basal y depósitos granulares de anticuerpos y complemento en la unión dermoepidérmica</p><p class="meta"><span class="cite">p. 89</span></p></div></details>
+<details class="item" id="a27"><summary><span class="num">27</span><span class="q">¿Cómo se ve la glándula salival en el Sjögren?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Intensa infiltración linfocítica y de células plasmáticas periductal y perivascular, con hiperplasia epitelial ductal, atrofia acinar e hialinización</p><p class="meta"><span class="cite">p. 92</span></p></div></details>
+<details class="item" id="a28"><summary><span class="num">28</span><span class="q">¿Qué es el rechazo hiperagudo y cómo se ve el riñón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Anticuerpos preformados contra aloantígenos → activación masiva del complemento → trombosis e infarto cortical en minutos-horas; riñón cianótico, moteado y anúrico</p><p class="meta"><span class="cite">p. 97</span></p></div></details>
+<details class="item" id="a29"><summary><span class="num">29</span><span class="q">¿Cómo se ve el riñón en el rechazo crónico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glomerulopatía por trasplante (glomerulitis y duplicación de la membrana basal), fibrosis intersticial y atrofia tubular por isquemia crónica</p><p class="meta"><span class="cite">p. 99</span></p></div></details>
+</section>
+<section data-items id="s07-c1_08_inmunodeficiencias_sida_y_amiloidosis">
+<h2>C1 08 · Inmunodeficiencias, sida y amiloidosis</h2>
+<details class="item" id="a30"><summary><span class="num">30</span><span class="q">¿Cómo se ve el ganglio linfático en la infección por VIH?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hiperplasia folicular inicial con centros germinales hipertrofiados y manto atenuado → involución linfocítica ("quemado") con recuentos críticos (&lt;50 CD4/µl)</p><p class="meta"><span class="cite">p. 109</span></p></div></details>
+<details class="item" id="a31"><summary><span class="num">31</span><span class="q">¿Cómo se ve el amiloide con hematoxilina-eosina?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sustancia extracelular amorfa, eosinófila e hialina que comprime y destruye las células parenquimatosas</p><p class="meta"><span class="cite">p. 110</span></p></div></details>
+<details class="item" id="a32"><summary><span class="num">32</span><span class="q">¿Cómo se ve el bazo amiloideo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esplenomegalia (hasta 800 g); patrón "bazo sagu" (gránulos en los folículos) o "bazo en porcelana" (depósito difuso en sinusoides)</p><p class="meta"><span class="cite">p. 113</span></p></div></details>
+<details class="item" id="a33"><summary><span class="num">33</span><span class="q">¿Cómo se ve el hígado amiloideo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hepatomegalia con aspecto de "cera" por amiloide en el espacio de Disse</p><p class="meta"><span class="cite">p. 113</span></p></div></details>
+<details class="item" id="a34"><summary><span class="num">34</span><span class="q">¿Cómo se ve la lengua amiloidea?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Macroglosia nodular e indurada que simula un tumor; dificulta el habla y la deglución</p><p class="meta"><span class="cite">p. 115</span></p></div></details>
+<details class="item" id="a35"><summary><span class="num">35</span><span class="q">¿Cómo se ve el corazón amiloideo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Insuficiencia cardiaca congestiva que simula miocardiopatía restrictiva; arritmias y trastornos de conducción, complicaciones de mayor mortalidad</p><p class="meta"><span class="cite">p. 114</span></p></div></details>
+</section>
+<section data-items id="s08-c1_09_enfermedades_infecciosas">
+<h2>C1 09 · Enfermedades infecciosas</h2>
+<details class="item" id="a36"><summary><span class="num">36</span><span class="q">¿Qué patrón morfológico tiene la sífilis secundaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Infiltrado linfoplasmocítico perivascular en la dermis con proliferación de células endoteliales</p><p class="meta"><span class="cite">p. 138</span></p></div></details>
+<details class="item" id="a37"><summary><span class="num">37</span><span class="q">¿Qué células gigantes se ven en el sarampión pulmonar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células gigantes de Warthin-Finkeldey, multinucleadas, con inclusiones eosinófilas cristalinas intranucleares</p><p class="meta"><span class="cite">p. 140</span></p></div></details>
+<details class="item" id="a38"><summary><span class="num">38</span><span class="q">¿Qué se ve en el ganglio de raíz dorsal con zóster?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Necrosis de células ganglionares con infiltrado mononuclear e inclusiones intranucleares; explica la neuralgia posherpética</p><p class="meta"><span class="cite">p. 143</span></p></div></details>
+<details class="item" id="a39"><summary><span class="num">39</span><span class="q">¿Cómo se reconoce el CMV al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Citomegalia con inclusiones basófilas intranucleares grandes separadas por un halo transparente ("ojo de búho") e inclusiones citoplasmáticas menores</p><p class="meta"><span class="cite">p. 144</span></p></div></details>
+<details class="item" id="a40"><summary><span class="num">40</span><span class="q">¿Cómo se ven los ganglios linfáticos en la mononucleosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Expansión paracortical por activación de linfocitos T e inmunoblastos, con linfocitos B similares a células de Reed-Sternberg</p><p class="meta"><span class="cite">p. 146</span></p></div></details>
+</section>
+<section data-items id="s09-c1_10_enfermedades_ambientales_y_nutricionales">
+<h2>C1 10 · Enfermedades ambientales y nutricionales</h2>
+<details class="item" id="a41"><summary><span class="num">41</span><span class="q">¿Qué se ve en huesos y encías por plomo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Líneas de plomo en encías y alteración de la remodelación epifisaria en niños; gota saturnina (profe)</p><p class="meta"><span class="cite">p. 156</span></p></div></details>
+</section>
+<section data-items id="s10-c1_11_enfermedades_de_la_lactancia_y_la_infancia">
+<h2>C1 11 · Enfermedades de la lactancia y la infancia</h2>
+<details class="item" id="a42"><summary><span class="num">42</span><span class="q">¿Cómo se ven los pulmones en el SDR macroscópicamente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">De tamaño normal, firmes, sólidos, sin aire, de color púrpura oscuro y se hunden en agua</p><p class="meta"><span class="cite">p. 182</span></p></div></details>
+<details class="item" id="a43"><summary><span class="num">43</span><span class="q">¿Cómo se ve la membrana hialina al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Gruesas membranas hialinas eosinófilas tapizando conductos alveolares y alvéolos, con alveolos colapsados y restos necróticos</p><p class="meta"><span class="cite">p. 182</span></p></div></details>
+<details class="item" id="a44"><summary><span class="num">44</span><span class="q">¿Cómo se ve la glándula sudorípara en la FQ?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sudor excesivamente salado sin alteraciones morfológicas al microscopio</p><p class="meta"><span class="cite">p. 185</span></p></div></details>
+<details class="item" id="a45"><summary><span class="num">45</span><span class="q">¿Cómo se ve el neuroblastoma al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células pequeñas de núcleos oscuros y escaso citoplasma en láminas sólidas, sobre neuropilo eosinófilo fibrilar, con seudorrosetas de Homer-Wright</p><p class="meta"><span class="cite">p. 188</span></p></div></details>
+<details class="item" id="a46"><summary><span class="num">46</span><span class="q">¿Qué es el patrón trifásico del tumor de Wilms?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Combinación de blastema (células azules pequeñas) · epitelio (túbulos o glomérulos abortivos) · estroma (fibroblástico, mixoide, músculo esquelético)</p><p class="meta"><span class="cite">p. 190</span></p></div></details>
+</section>
+<section data-items id="s11-c2_11_vasos_sanguineos">
+<h2>C2 11 · Vasos sanguíneos</h2>
+<details class="item" id="a47"><summary><span class="num">47</span><span class="q">¿Cómo se ve la arterioloesclerosis hiperplásica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pared en "piel de cebolla" que oblitera la luz</p><p class="meta"><span class="cite">diapo 18</span></p></div></details>
+<details class="item" id="a48"><summary><span class="num">48</span><span class="q">¿Cuáles son los tipos morfológicos de aneurisma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Saculares · fusiformes · seudoaneurisma (hematoma pulsátil)</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a49"><summary><span class="num">49</span><span class="q">¿Cómo se ve macroscópicamente la disección aórtica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Desgarro intimal pequeño y oblicuo en zona libre de placa, con hematoma intramural retrógrado en la media; histología con tinción de Movat: capas elásticas negras y sangre roja</p><p class="meta"><span class="cite">diapo 50</span></p></div></details>
+<details class="item" id="a50"><summary><span class="num">50</span><span class="q">¿Cómo se ve la panarteritis nudosa al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Inflamación necrosante transmural segmentaria de arterias de tamaño pequeño a intermedio, con necrosis fibrinoide, aneurismas y/o trombosis superpuestas</p><p class="meta"><span class="cite">diapo 59</span></p></div></details>
+<details class="item" id="a51"><summary><span class="num">51</span><span class="q">¿Cómo es el sarcoma de Kaposi en fase nodular al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Láminas de células fusiformes rechonchas en proliferación; macroscópicamente máculas y placas cutáneas rojo-moradas confluentes</p><p class="meta"><span class="cite">diapo 63</span></p></div></details>
+<details class="item" id="a52"><summary><span class="num">52</span><span class="q">¿Cómo se ve el angiosarcoma al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Densos cúmulos de células atípicas que revisten luces vasculares patentes, de aspecto moderadamente diferenciado; macroscópicamente puede afectar al ventrículo derecho</p><p class="meta"><span class="cite">diapo 66</span></p></div></details>
+</section>
+<section data-items id="s12-c2_12_corazon">
+<h2>C2 12 · Corazón</h2>
+<details class="item" id="a53"><summary><span class="num">53</span><span class="q">¿Cómo se ve al microscopio la estenosis aórtica calcificada?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masas calcificadas amontonadas en las superficies expuestas al flujo de las cúspides; comisuras no fusionadas; inflamación variable y posible hueso metaplásico</p><p class="meta"><span class="cite">diapo 70</span></p></div></details>
+<details class="item" id="a54"><summary><span class="num">54</span><span class="q">¿Qué aspecto produce la estenosis mitral reumática?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">"En boca de pez", por calcificación y puentes fibrosos a través de las comisuras</p><p class="meta"><span class="cite">diapo 77</span></p></div></details>
+<details class="item" id="a55"><summary><span class="num">55</span><span class="q">¿Qué muestran al microscopio las vegetaciones de la endocarditis subaguda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tejido de granulación en sus bases; con el tiempo fibrosis, calcificaciones e infiltrado inflamatorio crónico</p><p class="meta"><span class="cite">diapo 83</span></p></div></details>
+<details class="item" id="a56"><summary><span class="num">56</span><span class="q">¿Cómo se ven las vegetaciones de la endocarditis trombótica no bacteriana?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pequeñas, blandas, fijadas por lo general a la línea de cierre, sin inflamación</p><p class="meta"><span class="cite">diapo 86</span></p></div></details>
+<details class="item" id="a57"><summary><span class="num">57</span><span class="q">¿Cómo se ven las lesiones de la cardiopatía carcinoide?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Engrosamientos similares a placas de la íntima, de color blanco brillante, en endocardio y valvas derechas</p><p class="meta"><span class="cite">diapo 88</span></p></div></details>
+<details class="item" id="a58"><summary><span class="num">58</span><span class="q">¿Cuáles son los tres patrones funcionales de miocardiopatía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dilatada · hipertrófica · restrictiva</p><p class="meta"><span class="cite">diapo 96</span></p></div></details>
+<details class="item" id="a59"><summary><span class="num">59</span><span class="q">¿Qué causa la miocardiopatía hipertrófica y la restrictiva según el patrón funcional?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hipertrófica: genética, ataxia de Friedreich, enfermedades por depósito; restrictiva: amiloidosis, fibrosis por radiación, idiopática</p><p class="meta"><span class="cite">diapo 96</span></p></div></details>
+<details class="item" id="a60"><summary><span class="num">60</span><span class="q">¿Qué patrones de disfunción corresponden a cada miocardiopatía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dilatada: disfunción sistólica (contractil) · hipertrófica y restrictiva: disfunción diastólica (llenado); cambian el espesor de la pared y el tamaño auricular</p><p class="meta"><span class="cite">diapo 97</span></p></div></details>
+<details class="item" id="a61"><summary><span class="num">61</span><span class="q">¿Cómo se ve histológicamente la miocardiopatía arritmógena?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sustitución casi transmural de la pared libre del ventrículo derecho por grasa y fibrosis</p><p class="meta"><span class="cite">diapo 103</span></p></div></details>
+<details class="item" id="a62"><summary><span class="num">62</span><span class="q">¿Cómo se ve histológicamente la miocardiopatía hipertrófica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hipertrofia masiva de miocardiocitos (&gt;40 μm) · desorganización de las miofibrillas · estrechamiento fibrótico de pequeñas arterias intramurales · fibrosis intersticial y sustitutiva</p><p class="meta"><span class="cite">diapo 107</span></p></div></details>
+<details class="item" id="a63"><summary><span class="num">63</span><span class="q">¿Cómo se ve el rechazo celular del trasplante cardíaco?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Infiltrado linfocítico asociado a daño de los miocardiocitos</p><p class="meta"><span class="cite">diapo 120</span></p></div></details>
+</section>
+<section data-items id="s13-c2_12b_corazon_insuficiencia_congenitas_e_isquemia_diapositi">
+<h2>C2 12b · Corazón: insuficiencia, congénitas e isquemia (diapositivas 1-50)</h2>
+<details class="item" id="a64"><summary><span class="num">64</span><span class="q">¿Cómo se ve al microscopio el miocardio hipertrofiado?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aumento del tamaño celular y nuclear de los miocardiocitos; las células intersticiales siguen pequeñas</p><p class="meta"><span class="cite">diapo 7</span></p></div></details>
+<details class="item" id="a65"><summary><span class="num">65</span><span class="q">¿Cuáles son los efectos clínicos y morfológicos de la insuficiencia cardíaca izquierda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Congestión pasiva en circulación pulmonar · estasis de sangre en cavidades izquierdas · perfusión inadecuada de los tejidos anterógrados</p><p class="meta"><span class="cite">diapo 9</span></p></div></details>
+<details class="item" id="a66"><summary><span class="num">66</span><span class="q">¿Qué morfología cardíaca produce la insuficiencia cardíaca izquierda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Ventrículo izquierdo hipertrofiado y con frecuencia dilatado; dilatación secundaria de la aurícula izquierda con riesgo de fibrilación auricular y trombos en la orejuela</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="a67"><summary><span class="num">67</span><span class="q">¿Cuáles son los efectos clínicos y morfológicos de la insuficiencia cardíaca derecha?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Congestión del sistema venoso sistémico · congestión del sistema venoso porta</p><p class="meta"><span class="cite">diapo 11</span></p></div></details>
+<details class="item" id="a68"><summary><span class="num">68</span><span class="q">¿Qué aspecto macroscópico da la congestión hepática por insuficiencia cardíaca derecha?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hígado en nuez moscada: zonas pericentrales pardo-rojizas congestionadas con regiones periportales de color relativamente normal</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="a69"><summary><span class="num">69</span><span class="q">¿Qué factores determinan localización, tamaño y morfología de un infarto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Localización, gravedad y velocidad de la obstrucción coronaria · tamaño del lecho vascular del vaso obstruido · duración de la oclusión · necesidades metabólicas y de oxígeno del miocardio en riesgo · magnitud de los vasos colaterales</p><p class="meta"><span class="cite">diapo 37</span></p></div></details>
+<details class="item" id="a70"><summary><span class="num">70</span><span class="q">¿Qué otros factores determinan la morfología de un infarto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Presencia, lugar y gravedad del espasmo arterial coronario · frecuencia y ritmo cardíaco · oxigenación de la sangre</p><p class="meta"><span class="cite">diapo 37</span></p></div></details>
+<details class="item" id="a71"><summary><span class="num">71</span><span class="q">¿Qué muestra el miocardio reperfundido al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Necrosis con hemorragia y bandas de contracción (infarto hemorrágico después de fibrinólisis)</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+<details class="item" id="a72"><summary><span class="num">72</span><span class="q">¿Cuál es la morfología macroscópica de la cardiopatía isquémica crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cardiomegalia con hipertrofia y dilatación del ventrículo izquierdo · ateroesclerosis estenótica coronaria invariable · cicatrices de infartos reparados · engrosamientos fibrosos parcheados del endocardio mural, a veces trombos murales</p><p class="meta"><span class="cite">diapo 48</span></p></div></details>
+<details class="item" id="a73"><summary><span class="num">73</span><span class="q">¿Cuál es la morfología microscópica de la cardiopatía isquémica crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hipertrofia del miocardio · vacuolización difusa de los miocardiocitos subendocárdicos · fibrosis intersticial</p><p class="meta"><span class="cite">diapo 48</span></p></div></details>
+</section>
+<section data-items id="s14-c2_13_leucocitos_ganglios_bazo_y_timo">
+<h2>C2 13 · Leucocitos, ganglios, bazo y timo</h2>
+<details class="item" id="a74"><summary><span class="num">74</span><span class="q">¿Qué produce el aspecto de "cielo estrellado"?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Macrófagos dispersos que fagocitan células tumorales apoptósicas</p><p class="meta"><span class="cite">diapo 23</span></p></div></details>
+<details class="item" id="a75"><summary><span class="num">75</span><span class="q">¿Cómo se ve el ganglio en la LLC/LLP?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Borramiento difuso de la arquitectura por linfocitos pequeños redondeados con cromatina condensada y citoplasma escaso, con centros de proliferación que contienen prolinfocitos (célula mayor con nucléolo central)</p><p class="meta"><span class="cite">diapo 29</span></p></div></details>
+<details class="item" id="a76"><summary><span class="num">76</span><span class="q">¿Cómo se ve la afectación medular del linfoma folicular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Agregados linfoideos paratrabeculares, en el 85% de los casos</p><p class="meta"><span class="cite">diapo 32</span></p></div></details>
+<details class="item" id="a77"><summary><span class="num">77</span><span class="q">¿Cómo es la morfología del linfoma B difuso de células grandes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células grandes (4-5 veces un linfocito pequeño) con núcleo vesicular por cromatina marginada hacia la membrana, 2-3 nucléolos adyacentes a la membrana o uno central, y citoplasma moderadamente abundante; crecimiento difuso</p><p class="meta"><span class="cite">diapo 38</span></p></div></details>
+<details class="item" id="a78"><summary><span class="num">78</span><span class="q">¿Cómo se ve el linfoma de Burkitt al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células de tamaño intermedio monótonas, índice mitótico elevado, células apoptósicas y patrón "cielo estrellado" por macrófagos tingibles</p><p class="meta"><span class="cite">diapo 41</span></p></div></details>
+<details class="item" id="a79"><summary><span class="num">79</span><span class="q">¿Cómo se ve el linfoma de las células del manto al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células linfoides homogéneas pequeñas que rodean un centro germinal atrófico (patrón de zona del manto), con perfiles nucleares irregulares, cromatina condensada y citoplasma escaso; sin prolinfocitos ni centroblastos</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a80"><summary><span class="num">80</span><span class="q">¿Cómo se ven los tricoleucocitos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Núcleos redondos, alargados o reniformes y citoplasma azul claro con proyecciones finas a modo de pelos</p><p class="meta"><span class="cite">diapo 48</span></p></div></details>
+<details class="item" id="a81"><summary><span class="num">81</span><span class="q">¿Cómo se ven las lesiones óseas del mieloma en radiografía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Defectos en sacabocados, normalmente de 1-4 cm de diámetro</p><p class="meta"><span class="cite">diapo 60</span></p></div></details>
+<details class="item" id="a82"><summary><span class="num">82</span><span class="q">¿Qué inclusiones se ven con PAS en el linfoma linfoplasmocítico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cuerpos de Russell (citoplásmicos) · cuerpos de Dutcher (nucleares)</p><p class="meta"><span class="cite">diapo 65</span></p></div></details>
+<details class="item" id="a83"><summary><span class="num">83</span><span class="q">¿Cómo se ven los promielocitos de la leucemia promielocítica aguda (M3)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Gránulos azurófilos anormalmente groseros y numerosos, varios núcleos bilobulados y células con múltiples cuerpos de Auer aciculares</p><p class="meta"><span class="cite">diapo 82</span></p></div></details>
+<details class="item" id="a84"><summary><span class="num">84</span><span class="q">¿Cómo se ve la sangre periférica en la leucemia mieloide crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Numerosos neutrófilos maduros con algunos metamielocitos y mielocitos; el bazo alcanza 2.630 g (normal 150-200 g) con pulpa roja expandida por hematopoyesis neoplásica</p><p class="meta"><span class="cite">diapo 89-90</span></p></div></details>
+<details class="item" id="a85"><summary><span class="num">85</span><span class="q">¿Cómo se ven las células de Langerhans tumorales al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Núcleos plegados o con surcos, citoplasma moderadamente abundante y pálido, mezcladas con algunos eosinófilos; al MET, gránulos de Birbeck</p><p class="meta"><span class="cite">diapo 95</span></p></div></details>
+</section>
+<section data-items id="s15-c2_14_eritrocitos_y_trastornos_hemorragicos">
+<h2>C2 14 · Eritrocitos y trastornos hemorrágicos</h2>
+<details class="item" id="a86"><summary><span class="num">86</span><span class="q">¿Cómo se ve la médula ósea en una anemia hemolítica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aspirado medular con número aumentado de progenitores eritroides en fase de maduración (normoblastos): hiperplasia eritroide</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+<details class="item" id="a87"><summary><span class="num">87</span><span class="q">¿Cuál es el signo morfológico más específico de la esferocitosis hereditaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esferocitos: eritrocitos anormalmente pequeños, hipercrómicos, sin zona central pálida</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="a88"><summary><span class="num">88</span><span class="q">¿Qué hallazgos se ven en el frotis de la drepanocitosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células con cambio falciforme irreversible · reticulocitosis · dianocitos · cuerpos de Howell-Jolly por la asplenia</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a89"><summary><span class="num">89</span><span class="q">¿Cómo se ve el cráneo en la drepanocitosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cambios en "corte de pelo militar" por expansión medular con reabsorción y formación de hueso nuevo</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a90"><summary><span class="num">90</span><span class="q">¿Cómo se ve el bazo al microscopio en la drepanocitosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cordones de la pulpa roja y sinusoides intensamente congestionados, sinusoides dilatados llenos de eritrocitos falciformes y zonas pálidas de fibrosis por daño isquémico</p><p class="meta"><span class="cite">diapo 17</span></p></div></details>
+<details class="item" id="a91"><summary><span class="num">91</span><span class="q">¿Qué se ve en el frotis de la talasemia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Anisocitosis · poiquilocitosis · microcitosis e hipocromía · células diana · punteado basófilo · eritrocitos fragmentados</p><p class="meta"><span class="cite">diapo 22</span></p></div></details>
+<details class="item" id="a92"><summary><span class="num">92</span><span class="q">¿Cómo se ve el cráneo en la β-talasemia mayor?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Radiografía: formación de hueso nuevo en la tabla externa con radiaciones perpendiculares que se parecen a un corte de pelo rapado</p><p class="meta"><span class="cite">diapo 23</span></p></div></details>
+<details class="item" id="a93"><summary><span class="num">93</span><span class="q">¿Qué se ve en la médula en la anemia megaloblástica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Médula intensamente hipercelular con cambios megaloblásticos en todos los estadios eritroides, metamielocitos y cayados gigantes, y megacariocitos grandes multilobulados</p><p class="meta"><span class="cite">diapo 28</span></p></div></details>
+<details class="item" id="a94"><summary><span class="num">94</span><span class="q">¿Qué se ve en el estómago de la anemia perniciosa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Gastritis atrofíca: pérdida de células parietales, infiltrado de linfocitos y células plasmáticas, cambios megaloblásticos e intestinalización (metaplasia intestinal)</p><p class="meta"><span class="cite">diapo 31-32</span></p></div></details>
+<details class="item" id="a95"><summary><span class="num">95</span><span class="q">¿Cómo se ve el frotis de la anemia ferropénica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Eritrocitos microcíticos e hipocrómicos, con palidez central ampliada y poiquilocitosis en células lápiz</p><p class="meta"><span class="cite">diapo 36</span></p></div></details>
+<details class="item" id="a96"><summary><span class="num">96</span><span class="q">¿Qué se ve en la púrpura trombocitopénica inmunitaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bazo de tamaño normal con congestión sinuoidal y megatrombocitos en sangre; la médula muestra trombopoyesis acelerada</p><p class="meta"><span class="cite">diapo 52</span></p></div></details>
+</section>
+<section data-items id="s16-c2_15_pulmon">
+<h2>C2 15 · Pulmón</h2>
+<details class="item" id="a97"><summary><span class="num">97</span><span class="q">¿Cómo se ve al microscopio el edema pulmonar hemodinámico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Capilares alveolares ingurgitados · trasudado intraalveolar rosado pálido finamente granulado · puede haber hemorragias intraalveolares y macrófagos cargados de hemosiderina</p><p class="meta"><span class="cite">diapo 6</span></p></div></details>
+<details class="item" id="a98"><summary><span class="num">98</span><span class="q">¿Qué patrón de enfisema tiene la EPOC tabáquica y qué zonas afecta?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Centroacinar; se afectan más los dos tercios superiores de los pulmones</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="a99"><summary><span class="num">99</span><span class="q">¿Qué patrón de enfisema da la deficiencia de α-antitripsina?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Panacinar</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="a100"><summary><span class="num">100</span><span class="q">¿Cuál es el aspecto macroscópico del enfisema avanzado?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pulmones voluminosos que solapan el corazón, alvéolos grandes visibles en la superficie de corte y bullas en la enfermedad avanzada</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a101"><summary><span class="num">101</span><span class="q">¿Cuál es el patrón histopatológico de la fibrosis pulmonar idiopática?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neumonía intersticial habitual; no es patognomónico</p><p class="meta"><span class="cite">diapo 37</span></p></div></details>
+<details class="item" id="a102"><summary><span class="num">102</span><span class="q">¿Cómo se ve macroscópicamente la fibrosis pulmonar idiopática?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Superficie pleural en empedrado; fibrosis gomosa, firme y blanca, preferentemente en lóbulos inferiores, regiones subpleurales y tabiques interlobulillares</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="a103"><summary><span class="num">103</span><span class="q">¿Cómo se ve al microscopio la neumonía intersticial inespecífica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Patrón celular (inflamación intersticial de linfocitos y células plasmáticas) o fibrosante, con lesiones de la misma antigüedad; sin focos fibroblásticos, panal, membranas hialinas ni granulomas</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+<details class="item" id="a104"><summary><span class="num">104</span><span class="q">¿Dónde se ve la calcificación "en cáscara de huevo"?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En los ganglios linfáticos hiliares de la silicosis</p><p class="meta"><span class="cite">diapo 57</span></p></div></details>
+<details class="item" id="a105"><summary><span class="num">105</span><span class="q">¿Cómo se ve macroscópicamente la silicosis avanzada?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La cicatrización contrae el lóbulo superior hasta formar una masa pequeña y oscura, con denso engrosamiento pleural</p><p class="meta"><span class="cite">diapo 58</span></p></div></details>
+<details class="item" id="a106"><summary><span class="num">106</span><span class="q">¿Cómo es la histología subaguda de la neumonitis por hipersensibilidad?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neumonitis intersticial con linfocitos, células plasmáticas y macrófagos (los eosinófilos son poco frecuentes), con granulomas no necrosantes</p><p class="meta"><span class="cite">diapo 74</span></p></div></details>
+<details class="item" id="a107"><summary><span class="num">107</span><span class="q">¿Cómo es la histología de la enfermedad pulmonar intersticial asociada a bronquiolitis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cambios parcheados bronquiolocéntricos: macrófagos del fumador en bronquíolos y conductos alveolares · infiltrado submucoso y peribronquiolar de linfocitos e histiocitos · fibrosis peribronquiolar · enfisema centrolobulillar frecuente</p><p class="meta"><span class="cite">diapo 79</span></p></div></details>
+<details class="item" id="a108"><summary><span class="num">108</span><span class="q">¿Cómo se ve el pulmón en la proteinosis alveolar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Consolidación focal o confluente por precipitados intraalveolares rosados, homogéneos y positivos con ácido peryódico de Schiff, con hendiduras de colesterol y proteínas del surfactante; pulmones aumentados de tamaño y peso con reacción inflamatoria mínima</p><p class="meta"><span class="cite">diapo 81</span></p></div></details>
+<details class="item" id="a109"><summary><span class="num">109</span><span class="q">¿Cómo es la morfología del síndrome de hemorragia pulmonar difusa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pulmones pesados, consolidación pardo-rojiza · necrosis focal de paredes alveolares con hemorragias y macrófagos con hemosiderina · tardíamente fibrosis, hiperplasia de neumocitos de tipo II y depósitos lineales de Ig en membranas basales</p><p class="meta"><span class="cite">diapo 92</span></p></div></details>
+<details class="item" id="a110"><summary><span class="num">110</span><span class="q">¿Cuáles son los dos patrones anatómicos de la neumonía bacteriana?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bronconeumonía lobulillar (consolidación parcheada) · neumonía lobular (consolidación de un gran parte o todo un lóbulo)</p><p class="meta"><span class="cite">diapo 97</span></p></div></details>
+<details class="item" id="a111"><summary><span class="num">111</span><span class="q">¿Cuál es el patrón histológico dominante de la neumonía vírica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Reacción inflamatoria intersticial que afecta las paredes de los alvéolos, con infiltrado mononuclear de linfocitos y macrófagos</p><p class="meta"><span class="cite">diapo 106</span></p></div></details>
+<details class="item" id="a112"><summary><span class="num">112</span><span class="q">¿Cómo se ve Blastomyces dermatitidis en los tejidos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Levadura redonda de 5 a 15 μm que se divide por gemación de base amplia, con pared celular gruesa de doble contorno y núcleos visibles</p><p class="meta"><span class="cite">diapo 114</span></p></div></details>
+<details class="item" id="a113"><summary><span class="num">113</span><span class="q">¿Cómo se ve Histoplasma capsulatum en los tejidos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Levaduras pequeñas que llenan los fagocitos, en gemación con base fina en forma de pera, demostrables con tinción de plata dentro de granulomas pulmonares laminados</p><p class="meta"><span class="cite">diapo 113</span></p></div></details>
+<details class="item" id="a114"><summary><span class="num">114</span><span class="q">¿Cómo se ve Coccidioides immitis en los tejidos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esférulas de doble pared de 20 a 60 μm, a menudo llenas de endosporas pequeñas, que no se reproducen por gemación</p><p class="meta"><span class="cite">diapo 116</span></p></div></details>
+<details class="item" id="a115"><summary><span class="num">115</span><span class="q">¿Cómo se ve el rechazo agudo de aloinjerto pulmonar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Infiltrados inflamatorios (linfocitos, células plasmáticas y escasos neutrófilos y eosinófilos) alrededor de vasos pequeños y/o en la submucosa de vías respiratorias</p><p class="meta"><span class="cite">diapo 120</span></p></div></details>
+<details class="item" id="a116"><summary><span class="num">116</span><span class="q">¿Cuál es la principal correlación morfológica del rechazo crónico pulmonar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bronquiolitis obliterante: oclusión parcial o completa de las vías respiratorias pequeñas por fibrosis</p><p class="meta"><span class="cite">diapo 120</span></p></div></details>
+<details class="item" id="a117"><summary><span class="num">117</span><span class="q">¿Cuáles son los subtipos del adenocarcinoma pulmonar según el patrón predominante?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lepidico · acinar · micropapilar · papilar · sólido</p><p class="meta"><span class="cite">diapo 123</span></p></div></details>
+<details class="item" id="a118"><summary><span class="num">118</span><span class="q">¿Cómo se ve el carcinoma de células pequeñas al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Islotes de células pequeñas intensamente basófilas, con zonas de necrosis</p><p class="meta"><span class="cite">diapo 124</span></p></div></details>
+<details class="item" id="a119"><summary><span class="num">119</span><span class="q">¿Cuál es el patrón de la diseminación metastásica en los pulmones?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nódulos delimitados (lesiones en bola de cañón) dispersos por todos los lóbulos, principalmente en la periferia pulmonar</p><p class="meta"><span class="cite">diapo 131</span></p></div></details>
+</section>
+<section data-items id="s17-c2_16_cabeza_y_cuello">
+<h2>C2 16 · Cabeza y cuello</h2>
+<details class="item" id="a120"><summary><span class="num">120</span><span class="q">¿Cómo se ve la leucoplasia con displasia grave al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pleomorfismo nuclear y celular · numerosas figuras mitóticas · pérdida de la maduración normal del epitelio</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a121"><summary><span class="num">121</span><span class="q">¿Cómo se ve histológicamente el CE queratinizante?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nidos e islotes de queratinocitos malignos con remolinos escamosos que infiltran el estroma del tejido conectivo y el músculo esquelético subyacentes</p><p class="meta"><span class="cite">diapo 17</span></p></div></details>
+<details class="item" id="a122"><summary><span class="num">122</span><span class="q">¿Cómo se ve histológicamente el CE no queratinizante?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nidos y cordones de células de apariencia basaloide</p><p class="meta"><span class="cite">diapo 19</span></p></div></details>
+<details class="item" id="a123"><summary><span class="num">123</span><span class="q">¿Cómo se ve el pólipo nasal al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Estroma edematoso revestido por epitelio, con infiltrado inflamatorio rico en eosinófilos</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="a124"><summary><span class="num">124</span><span class="q">¿Cómo es la histología del angiofibroma nasofaríngeo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Vasos musculares de paredes delgadas separados por un denso estroma de colágeno que contiene fibroblastos pequeños y blandos</p><p class="meta"><span class="cite">diapo 28</span></p></div></details>
+<details class="item" id="a125"><summary><span class="num">125</span><span class="q">¿Cómo es el neuroblastoma olfativo al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pequeñas células monótonas con núcleos redondos en un estroma fibrilar eosinófilo, que forman remolinos alrededor de canales vasculares llenos de sangre</p><p class="meta"><span class="cite">diapo 32</span></p></div></details>
+<details class="item" id="a126"><summary><span class="num">126</span><span class="q">¿Cómo se ven histológicamente los nódulos y pólipos de cuerdas vocales?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Epitelio escamoso que puede volverse queratósico, hiperplásico o levemente displásico, que cubre un núcleo de tejido conjuntivo mixoide laxo</p><p class="meta"><span class="cite">diapo 38</span></p></div></details>
+<details class="item" id="a127"><summary><span class="num">127</span><span class="q">¿Cómo se ve macroscópicamente el adenoma pleomorfo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumor circunscrito de color blanco amarillento en la parótida, de crecimiento lento y muchos años de evolución, con parénquima salival normal adyacente</p><p class="meta"><span class="cite">diapo 57</span></p></div></details>
+<details class="item" id="a128"><summary><span class="num">128</span><span class="q">¿Cuál es el patrón de crecimiento característico del carcinoma adenoideo quístico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cribiforme, que se asemeja al queso suizo, con espacios llenos de material hialino (exceso de membrana basal)</p><p class="meta"><span class="cite">diapo 66</span></p></div></details>
+<details class="item" id="a129"><summary><span class="num">129</span><span class="q">¿Cuáles son los patrones de crecimiento del carcinoma adenoideo quístico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cribiforme · tubular · sólido</p><p class="meta"><span class="cite">diapo 67</span></p></div></details>
+<details class="item" id="a130"><summary><span class="num">130</span><span class="q">¿Cómo se ve el mucocele al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cavidad quística llena de material mucinoso y revestida por tejido de granulación organizado; lesión fluctuante del labio inferior tras un traumatismo</p><p class="meta"><span class="cite">diapo 53</span></p></div></details>
+</section>
+<section data-items id="s18-c2_17_tubo_digestivo">
+<h2>C2 17 · Tubo digestivo</h2>
+<details class="item" id="a131"><summary><span class="num">131</span><span class="q">¿Cuál es el aspecto radiológico del Hirschsprung?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En enema opaco: recto constreñido con dilatación del colon sigmoide proximal</p><p class="meta"><span class="cite">diapo 4</span></p></div></details>
+<details class="item" id="a132"><summary><span class="num">132</span><span class="q">¿Cómo se ven las úlceras herpéticas y el CMV en el esófago?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Herpes: úlceras múltiples superpuestas en el esófago distal con células escamosas multinucleadas con inclusiones nucleares; CMV: inclusiones nucleares y citoplásmicas en células endoteliales</p><p class="meta"><span class="cite">diapo 6</span></p></div></details>
+<details class="item" id="a133"><summary><span class="num">133</span><span class="q">¿Cómo es la histología de la esofagitis por reflujo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Eosinófilos intraepiteliales dispersos y ligera expansión de la zona basal</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+<details class="item" id="a134"><summary><span class="num">134</span><span class="q">¿Cómo se ve el esófago de Barrett endoscópicamente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mucosa de color marrón (metaplásica) con islotes de mucosa escamosa pálida residual</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="a135"><summary><span class="num">135</span><span class="q">¿Qué aspecto endoscópico es típico de la esofagitis eosinofílica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esófago «felino» o anillado (circularmente estriado)</p><p class="meta"><span class="cite">diapo 7</span></p></div></details>
+<details class="item" id="a136"><summary><span class="num">136</span><span class="q">¿Qué distingue al cáncer de la úlcera péptica en la morfología?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Los márgenes sobreelevados son más característicos de los cánceres; la úlcera péptica es de base lisa y limpia</p><p class="meta"><span class="cite">diapo 22</span></p></div></details>
+<details class="item" id="a137"><summary><span class="num">137</span><span class="q">¿Cómo se reconocen las células en anillo de sello al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Grandes vacuolas de mucina citoplásmica que desplazan el núcleo falciforme a la periferia, sin formación de glándulas</p><p class="meta"><span class="cite">diapo 37</span></p></div></details>
+<details class="item" id="a138"><summary><span class="num">138</span><span class="q">¿Qué muestra la microscopia electrónica del tumor neuroendocrino?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Gránulos citoplásmicos neurosecretores de núcleo denso</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+<details class="item" id="a139"><summary><span class="num">139</span><span class="q">¿Qué morfología produce E. coli enterohemorrágica O157:H7?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Una colitis parecida a la isquemia, con atrofia y erosión de la superficie</p><p class="meta"><span class="cite">diapo 57</span></p></div></details>
+<details class="item" id="a140"><summary><span class="num">140</span><span class="q">¿Qué da el aspecto empedrado a la mucosa en Crohn?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La formación de úlceras con conservación de mucosa entremezclada, por la distribución parcheada</p><p class="meta"><span class="cite">diapo 69</span></p></div></details>
+<details class="item" id="a141"><summary><span class="num">141</span><span class="q">¿Qué se ve en la histología de la colitis ulcerosa activa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Abscesos crípticos y metaplasia seudopilórica; la inflamación está limitada a la mucosa</p><p class="meta"><span class="cite">diapo 76</span></p></div></details>
+</section>
+<section data-items id="s19-c2_18_higado_y_via_biliar">
+<h2>C2 18 · Hígado y vía biliar</h2>
+<details class="item" id="a142"><summary><span class="num">142</span><span class="q">¿Cómo se ve el hígado en la insuficiencia hepática aguda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pequeño y retraído, con necrosis hepática masiva: amplias regiones de pérdida del parénquima que rodean islotes de hepatocitos conservados o en regeneración</p><p class="meta"><span class="cite">diapo 3</span></p></div></details>
+<details class="item" id="a143"><summary><span class="num">143</span><span class="q">¿Cómo se ve macroscópicamente el hígado en la necrosis masiva?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pequeño (~700 g), teñido de bilis, blando y congestivo</p><p class="meta"><span class="cite">diapo 4</span></p></div></details>
+<details class="item" id="a144"><summary><span class="num">144</span><span class="q">¿Cómo se ve la cirrosis macro y con qué tinción se ve la fibrosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Superficie irregular con áreas deprimidas de cicatriz densa y nódulos regenerativos abultados; la fibrosis se demuestra con tinción de tricrómico de Masson</p><p class="meta"><span class="cite">diapo 7</span></p></div></details>
+<details class="item" id="a145"><summary><span class="num">145</span><span class="q">¿Qué da el aspecto en "vidrio deslustrado"?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hepatitis B crónica: el retículo endoplásmico inflamado de los hepatocitos se llena de HBsAg</p><p class="meta"><span class="cite">diapo 17</span></p></div></details>
+<details class="item" id="a146"><summary><span class="num">146</span><span class="q">¿Cuál es el patrón más frecuente de lesión hepática por fármacos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lesión hepatocelular: representa casi la mitad de los casos; el resto se divide entre patrones colestásicos y mixtos</p><p class="meta"><span class="cite">diapo 28</span></p></div></details>
+<details class="item" id="a147"><summary><span class="num">147</span><span class="q">¿Qué fármacos producen patrón de esteatohepatitis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Amiodarona · tamoxifeno · irinotecán · metotrexato</p><p class="meta"><span class="cite">diapo 28</span></p></div></details>
+<details class="item" id="a148"><summary><span class="num">148</span><span class="q">¿Qué fármacos producen granulomas con anillo de fibrina y qué otros un patrón colestásico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Granulomas con anillo de fibrina: alopurinol · colestásico: anticonceptivos orales y esteroides anabolizantes</p><p class="meta"><span class="cite">diapo 27</span></p></div></details>
+<details class="item" id="a149"><summary><span class="num">149</span><span class="q">¿Qué patrón de fibrosis caracteriza a la esteatohepatitis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Fibrosis pericelular o perisinusoidal con apariencia de "alambre de gallinero" en la zona acinar 3</p><p class="meta"><span class="cite">diapo 33</span></p></div></details>
+<details class="item" id="a150"><summary><span class="num">150</span><span class="q">¿Cómo se ve el hierro en el hígado de la hemocromatosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Gránulos de hemosiderina amarillo dorado en los hepatocitos periportales, que se tiñen con azul de Prusia; el hierro es una hepatotoxina directa y no hay inflamación</p><p class="meta"><span class="cite">diapo 44</span></p></div></details>
+<details class="item" id="a151"><summary><span class="num">151</span><span class="q">¿Cómo se ve el hígado en la deficiencia de α1-antitripsina?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Inclusiones globulares citoplásmicas en los hepatocitos, intensamente PAS+ y resistentes a la diastasa; en la variante PiZZ aparecen hacia los hepatocitos centrales</p><p class="meta"><span class="cite">diapo 49</span></p></div></details>
+<details class="item" id="a152"><summary><span class="num">152</span><span class="q">¿Cómo se ve la biopsia en la obstrucción de grandes conductos biliares?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Expansión portal por edema, reacción ductulillar prominente e infiltración por neutrófilos de los conductillos ("pericolangitis")</p><p class="meta"><span class="cite">diapo 55</span></p></div></details>
+<details class="item" id="a153"><summary><span class="num">153</span><span class="q">¿Cómo se ve la colangitis ascendente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neutrófilos dentro del revestimiento epitelial del conducto biliar y en su luz</p><p class="meta"><span class="cite">diapo 55</span></p></div></details>
+<details class="item" id="a154"><summary><span class="num">154</span><span class="q">¿Qué patrón de fibrosis caracteriza a la colangitis esclerosante primaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Fibrosis circunferencial en "capas de cebolla" (fibrosis periductal), que conduce a la obliteración por una cicatriz en "lápida"</p><p class="meta"><span class="cite">diapo 74</span></p></div></details>
+<details class="item" id="a155"><summary><span class="num">155</span><span class="q">¿Cómo se ve el complejo de Von Meyenburg?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hamartoma de las vías biliares: conductos biliares irregulares dilatados con contornos curvilíneos</p><p class="meta"><span class="cite">diapo 77</span></p></div></details>
+<details class="item" id="a156"><summary><span class="num">156</span><span class="q">¿Cómo se ve la fibrosis hepática congénita?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Amplias bandas de fibrosis con restos dilatados de la placa ductal y parénquima intermedio normal (tricrómico de Masson)</p><p class="meta"><span class="cite">diapo 79</span></p></div></details>
+<details class="item" id="a157"><summary><span class="num">157</span><span class="q">¿Qué es el síndrome de Budd-Chiari y cómo se ve el hígado?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Trombosis de la vena hepática; el hígado está inflamado, rojo violáceo, de cápsula tensa, con congestión y necrosis centrolobulillar intensa</p><p class="meta"><span class="cite">diapo 84</span></p></div></details>
+<details class="item" id="a158"><summary><span class="num">158</span><span class="q">¿Cómo se ve el hígado de nuez moscada?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aspecto moteado rojo jaspeado por congestión y hemorragia centrolobulillar; lo causan hipoperfusión (insuficiencia cardíaca izquierda o shock) más congestión retrógrada</p><p class="meta"><span class="cite">diapo 86</span></p></div></details>
+<details class="item" id="a159"><summary><span class="num">159</span><span class="q">¿Cómo es la histología del adenoma hepatocelular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Finos cordones de hepatocitos con irrigación arterial y sin espacios porta ni biliares; masa color canela bien definida</p><p class="meta"><span class="cite">diapo 96</span></p></div></details>
+<details class="item" id="a160"><summary><span class="num">160</span><span class="q">¿Qué es el "aspecto de nódulo dentro de nódulo"?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Áreas de carcinoma hepatocelular dentro de nódulos displásicos de alto grado</p><p class="meta"><span class="cite">diapo 101</span></p></div></details>
+</section>
+<section data-items id="s20-c2_19_pancreas">
+<h2>C2 19 · Páncreas</h2>
+<details class="item" id="a161"><summary><span class="num">161</span><span class="q">¿Cómo se ve al microscopio la saponificación de la grasa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Jabones cálcicos insolubles, azulados y granulares, en las células grasas</p><p class="meta"><span class="cite">diapo 6</span></p></div></details>
+<details class="item" id="a162"><summary><span class="num">162</span><span class="q">¿Cuál es el aspecto macroscópico de la pancreatitis hemorrágica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Rojizo-negro por hemorragia, con focos blanquecino-amarillentos de necrosis grasa "como tiza"</p><p class="meta"><span class="cite">diapo 6</span></p></div></details>
+<details class="item" id="a163"><summary><span class="num">163</span><span class="q">¿Cuál es el aspecto macroscópico del carcinoma pancreático?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa dura, estrellada, gris-blanquecina y poco definida</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+</section>
+<section data-items id="s21-c2_20_rinon">
+<h2>C2 20 · Riñón</h2>
+<details class="item" id="a164"><summary><span class="num">164</span><span class="q">¿Cuáles son los cuatro componentes morfológicos en que se dividen las nefropatías?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glomérulos · túbulos · intersticio · vasos sanguíneos</p><p class="meta"><span class="cite">diapo 2</span></p></div></details>
+<details class="item" id="a165"><summary><span class="num">165</span><span class="q">¿Cómo se ven los depósitos de la GN postinfecciosa en inmunofluorescencia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Granulares de IgG y C3 (a veces IgM) en el mesangio y a lo largo de la MBG</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+<details class="item" id="a166"><summary><span class="num">166</span><span class="q">¿Qué signos de regeneración epitelial se ven en la LTA isquémica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células epiteliales aplanadas con núcleos hipercromáticos y figuras mitóticas</p><p class="meta"><span class="cite">diapo 11</span></p></div></details>
+<details class="item" id="a167"><summary><span class="num">167</span><span class="q">¿Cómo son las cicatrices de la pielonefritis en el microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Atrofia tubular, fibrosis intersticial e infiltrado linfocítico en patrón en sierra dentada parcheado, con inflamación y deformación del cáliz subyacente</p><p class="meta"><span class="cite">diapo 19</span></p></div></details>
+<details class="item" id="a168"><summary><span class="num">168</span><span class="q">¿Cuál es el aspecto macroscópico de la nefroesclerosis benigna?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Superficie cortical granular fina homogénea "como cuero áspero", riñones de 110 a 130 g</p><p class="meta"><span class="cite">diapo 33</span></p></div></details>
+<details class="item" id="a169"><summary><span class="num">169</span><span class="q">¿Cómo se ve el riñón al corte en la nefropatía poliquística recesiva?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aspecto de esponja: canales dilatados en ángulo recto con la superficie cortical; dilatación cilíndrica de todos los conductos colectores</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+<details class="item" id="a170"><summary><span class="num">170</span><span class="q">¿Qué aspecto alcanza el riñón en la hidronefrosis avanzada?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Estructura quística de paredes finas de 15-20 cm, con obliteración total de las pirámides y corteza adelgazada</p><p class="meta"><span class="cite">diapo 47</span></p></div></details>
+<details class="item" id="a171"><summary><span class="num">171</span><span class="q">¿Cómo se ve el carcinoma renal papilar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Multifocal y bilateral, hemorrágico y quístico; células cúbicas o cilíndricas en papilas, con macrófagos espumosos intersticiales y cuerpos de psamoma</p><p class="meta"><span class="cite">diapo 55</span></p></div></details>
+<details class="item" id="a172"><summary><span class="num">172</span><span class="q">¿Cómo se ve el carcinoma cromófobo renal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células eosinófilas pálidas con halo perinuclear, en láminas sólidas con las células mayores concentradas alrededor de los vasos</p><p class="meta"><span class="cite">diapo 55</span></p></div></details>
+<details class="item" id="a173"><summary><span class="num">173</span><span class="q">¿Cómo se ve el carcinoma del conducto colector?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Canales irregulares recubiertos por epitelio intensamente atípico con patrón "en tachuela"</p><p class="meta"><span class="cite">diapo 55</span></p></div></details>
+<details class="item" id="a174"><summary><span class="num">174</span><span class="q">¿Cómo se ve macroscópicamente el carcinoma urotelial de la pelvis renal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neoplasia nodular irregular, inmediatamente proximal al uréter, visible al abrir la pelvis</p><p class="meta"><span class="cite">diapo 58</span></p></div></details>
+</section>
+<section data-items id="s22-c2_21_vias_urinarias_y_genital_masculino">
+<h2>C2 21 · Vías urinarias y genital masculino</h2>
+<details class="item" id="a175"><summary><span class="num">175</span><span class="q">¿Cuál es el aspecto cistoscópico de la malacoplaquia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Placas mucosas ligeramente sobreelevadas de color amarillo suave, de 3 a 4 cm de diámetro</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+<details class="item" id="a176"><summary><span class="num">176</span><span class="q">¿Cómo se ve la malacoplaquia al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Agregados de grandes macrófagos espumosos con fagolisosomas defectuosos, células gigantes multinucleadas y cuerpos de Michaelis-Gutmann (concreciones mineralizadas laminadas de calcio)</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+<details class="item" id="a177"><summary><span class="num">177</span><span class="q">¿Cuáles son los cuatro patrones morfológicos de los tumores vesicales?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Papiloma · carcinoma papilar infiltrante · carcinoma plano no infiltrante (CIS) · carcinoma plano infiltrante</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="a178"><summary><span class="num">178</span><span class="q">¿Cómo se ve histológicamente el carcinoma urotelial in situ?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Urotelio desorganizado, sin capa de células paraguas, con numerosas células de núcleos pleomorfos y muy agrandados</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+<details class="item" id="a179"><summary><span class="num">179</span><span class="q">¿Cómo se ve macroscópicamente el carcinoma urotelial infiltrante de alto grado avanzado?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neoplasia multinodular agresiva que crece hacia la luz y se extiende por un área amplia, con zonas amarillas de ulceración y necrosis</p><p class="meta"><span class="cite">diapo 17</span></p></div></details>
+<details class="item" id="a180"><summary><span class="num">180</span><span class="q">¿Dónde aparecen los condilomas acuminados del pene y cómo se ven?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En el surco coronal y la superficie interna del prepucio: excrecencias papilares rojas sésiles o pediculadas, únicas o múltiples</p><p class="meta"><span class="cite">diapo 19</span></p></div></details>
+<details class="item" id="a181"><summary><span class="num">181</span><span class="q">¿Cómo se ve la enfermedad de Bowen del pene al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células epiteliales displásicas, disqueratósicas e hipercromáticas, con mitosis dispersas muy por encima de la capa basal (carcinoma in situ)</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a182"><summary><span class="num">182</span><span class="q">¿Cómo se ve la epididimitis aguda gonocócica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El epidídimo reemplazado por un absceso, con el testículo normal a su lado</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+<details class="item" id="a183"><summary><span class="num">183</span><span class="q">¿Cómo se ve el testículo en la criptorquidia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Atrofia con túbulos de células de Sertoli sin espermatogenia, membranas basales engrosadas y aparente aumento de las células de Leydig</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="a184"><summary><span class="num">184</span><span class="q">¿Cuál es el aspecto macroscópico del seminoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa voluminosa de superficie de corte lobulada, homogénea, blanco grisácea, sin hemorragia ni necrosis</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="a185"><summary><span class="num">185</span><span class="q">¿Qué se ve en el estroma del seminoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Finos tabiques fibrosos con infiltrado linfocítico y, en algunos tumores, granulomas mal definidos</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="a186"><summary><span class="num">186</span><span class="q">¿Cómo se ve el carcinoma embrionario?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa heterogénea con hemorragia y necrosis; células anaplásicas grandes en patrones alveolares o tubulares con espacios en hendidura; OCT3/4+, citoqueratina+, KIT−</p><p class="meta"><span class="cite">diapo 34</span></p></div></details>
+<details class="item" id="a187"><summary><span class="num">187</span><span class="q">¿Qué tejidos se ven en el teratoma testicular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tejido neural · músculo · cartílago · epitelio escamoso con anejos · tiroides · epitelio bronquial · pared intestinal · sustancia encefálica</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="a188"><summary><span class="num">188</span><span class="q">¿Cómo son las glándulas de la HBP al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dos capas de células: interna secretora cilíndrica y externa de epitelio basal cúbico o aplanado, con plegamientos papilares</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+<details class="item" id="a189"><summary><span class="num">189</span><span class="q">¿Cómo se ve macroscópicamente el adenocarcinoma de próstata?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Foco sólido de color blanco grisáceo en la cara posterior, en contraste con el aspecto esponjoso de la zona periférica benigna</p><p class="meta"><span class="cite">diapo 49</span></p></div></details>
+<details class="item" id="a190"><summary><span class="num">190</span><span class="q">¿Cuáles son los patrones del sistema de Gleason?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Patrones 1-3: glándulas discretas bien formadas · patrón 4: glándulas cribriformes, mal formadas o fusionadas · patrón 5: láminas, cordones, células aisladas, nidos sólidos o necrosis</p><p class="meta"><span class="cite">diapo 52</span></p></div></details>
+</section>
+<section data-items id="s23-c2_22_genital_femenino">
+<h2>C2 22 · Genital femenino</h2>
+<details class="item" id="a191"><summary><span class="num">191</span><span class="q">¿Cómo se ve la célula infectada por VHS en el frotis cervical?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Multinucleada, con inclusiones víricas intranucleares de imagen "en vidrio esmerilado"</p><p class="meta"><span class="cite">diapo 3</span></p></div></details>
+<details class="item" id="a192"><summary><span class="num">192</span><span class="q">¿Cómo se ve la pápula del molusco contagioso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En forma de cúpula con el centro hundido, con inclusiones víricas intracitoplásmicas</p><p class="meta"><span class="cite">diapo 4</span></p></div></details>
+<details class="item" id="a193"><summary><span class="num">193</span><span class="q">¿Cómo se ve la neoplasia intraepitelial vulvar clásica (VPH+)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células basaloides inmaduras pequeñas en todo el espesor del epitelio, sin infiltración; su versión infiltrante es el carcinoma basaloide</p><p class="meta"><span class="cite">diapo 9</span></p></div></details>
+<details class="item" id="a194"><summary><span class="num">194</span><span class="q">¿Cómo se ve la neoplasia intraepitelial vulvar diferenciada (VPH−)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Maduración de las capas superficiales con hiperqueratosis y atipia de las células basales, sin invasión; precursora del carcinoma epidermoide queratinizante con perlas escamosas centrales</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="a195"><summary><span class="num">195</span><span class="q">¿Cómo se ve el hidroadenoma papilar de la vulva?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumor bien delimitado de proyecciones papilares benignas, revestido por epitelio cilíndrico secretor con células mioepiteliales subyacentes</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="a196"><summary><span class="num">196</span><span class="q">¿Cómo se ven las células de Paget vulvares?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Grandes, de citoplasma claro con mucopolisacáridos, aisladas o en cúmulos dentro de la epidermis</p><p class="meta"><span class="cite">diapo 13</span></p></div></details>
+<details class="item" id="a197"><summary><span class="num">197</span><span class="q">¿Cómo se ve el sarcoma botrioideo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa polipoidea redondeada como racimos de uvas, en lactantes y niñas menores de 5 años; rabdomioblastos con núcleos ovales y citoplasma en raqueta de tenis</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+<details class="item" id="a198"><summary><span class="num">198</span><span class="q">¿Cómo se ve la invasión precoz del carcinoma epidermoide cervical?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nido infiltrante que atraviesa la membrana basal de una lesión escamosa intraepitelial de alto grado</p><p class="meta"><span class="cite">diapo 23</span></p></div></details>
+<details class="item" id="a199"><summary><span class="num">199</span><span class="q">¿Cómo se ve el adenocarcinoma in situ de cérvix?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glándulas oscuras con núcleos atípicos y agrandados, adyacentes a una glándula endocervical clara normal</p><p class="meta"><span class="cite">diapo 24</span></p></div></details>
+<details class="item" id="a200"><summary><span class="num">200</span><span class="q">¿Para qué se usa la histología endometrial?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Evaluar el estado hormonal, documentar la ovulación y determinar las causas de hemorragia endometrial e infertilidad</p><p class="meta"><span class="cite">diapo 27</span></p></div></details>
+<details class="item" id="a201"><summary><span class="num">201</span><span class="q">¿Cómo se ve macroscópicamente el carcinoma endometrial de tipo I?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa fungosa en el fondo uterino; al microscopio, endometrioide bien diferenciado (grado 1) con arquitectura glandular sin estroma interpuesto, grado 2 con áreas sólidas y grado 3 con patrón sólido predominante</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="a202"><summary><span class="num">202</span><span class="q">¿Cómo se ve el carcinoma endometrial de tipo II (seroso)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Patrón papilar con atipia citológica marcada: relación núcleo/citoplasma elevada, mitosis atípicas e hipercromasia; expresión intensa y difusa de p53; su precursor es el carcinoma intraepitelial endometrial, sin invasión estromal</p><p class="meta"><span class="cite">diapo 40</span></p></div></details>
+<details class="item" id="a203"><summary><span class="num">203</span><span class="q">¿Cómo se ven los leiomiomas y dónde se ubican?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumores blancos y firmes al corte, submucosos (protruyen a la cavidad), intramurales o subserosos; microscopía de músculo liso fusiforme, regular y bien diferenciada, con hialinización</p><p class="meta"><span class="cite">diapo 44</span></p></div></details>
+<details class="item" id="a204"><summary><span class="num">204</span><span class="q">¿Cómo se ve el leiomiosarcoma uterino?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Gran masa hemorrágica que distiende el cuerpo uterino; células de tamaños irregulares, núcleos hipercromáticos y numerosas mitosis</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a205"><summary><span class="num">205</span><span class="q">¿Cómo se ve el tumor de Brenner al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nidos epiteliales urotelio-like característicos inmersos en el estroma ovárico; puede asociarse a un teratoma quístico benigno</p><p class="meta"><span class="cite">diapo 61</span></p></div></details>
+<details class="item" id="a206"><summary><span class="num">206</span><span class="q">¿Cómo se ve el teratoma quístico maduro (quiste dermoide)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Quiste unilocular con pelo y material sebáceo; pared con epidermis, glándulas sebáceas, estructuras dentarias y calcificaciones</p><p class="meta"><span class="cite">diapo 64</span></p></div></details>
+<details class="item" id="a207"><summary><span class="num">207</span><span class="q">¿Cómo se ve el disgerminoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células grandes vesiculosas con citoplasma transparente y núcleos centrales regulares, en láminas separadas por estroma infiltrado por linfocitos; unilateral en 80-90%</p><p class="meta"><span class="cite">diapo 70</span></p></div></details>
+<details class="item" id="a208"><summary><span class="num">208</span><span class="q">¿Cómo se ve el fibroma ovárico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa blanquecina y firme al corte, unida a la trompa; el fibrotecoma está compuesto por células estromales con aspecto tecal</p><p class="meta"><span class="cite">diapo 76</span></p></div></details>
+<details class="item" id="a209"><summary><span class="num">209</span><span class="q">¿Cómo se ve el tumor de células de Sertoli?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Color amarillo dorado característico; túbulos de células de Sertoli bien diferenciadas</p><p class="meta"><span class="cite">diapo 79</span></p></div></details>
+<details class="item" id="a210"><summary><span class="num">210</span><span class="q">¿Cómo se ve la mola hidatidiforme completa al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aumento notable del tamaño de las vellosidades, edema y proliferación circunferencial del trofoblasto</p><p class="meta"><span class="cite">diapo 90</span></p></div></details>
+<details class="item" id="a211"><summary><span class="num">211</span><span class="q">¿Cómo se ve la mola hidatidiforme completa al macroscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Útero muy distendido por vellosidades coriónicas vesiculosas agrandadas</p><p class="meta"><span class="cite">diapo 89</span></p></div></details>
+<details class="item" id="a212"><summary><span class="num">212</span><span class="q">¿Cómo se ve el coriocarcinoma gestacional?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumor blando carnoso blanco amarillento con necrosis y hemorragia; sincitiotrofoblasto y citotrofoblasto proliferantes, sin vellosidades coriónicas; invade el miometrio y los vasos</p><p class="meta"><span class="cite">diapo 92</span></p></div></details>
+</section>
+<section data-items id="s24-c2_23_mama">
+<h2>C2 23 · Mama</h2>
+<details class="item" id="a213"><summary><span class="num">213</span><span class="q">¿Cuáles son los tres cambios morfológicos no proliferativos principales?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cambio quístico (con metaplasia apocrina) · fibrosis · adenosis</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="a214"><summary><span class="num">214</span><span class="q">¿Cómo se ven los quistes apocrinos al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Revestidos por células apocrinas de núcleo redondo y citoplasma granular abundante, con calcificaciones luminales que se forman sobre los restos secretores</p><p class="meta"><span class="cite">diapo 11</span></p></div></details>
+<details class="item" id="a215"><summary><span class="num">215</span><span class="q">¿Cómo se ve la adenosis esclerosante al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lobulillo aumentado de tamaño con ácinos comprimidos y distorsionados por estroma denso, dispuestos en remolino y con margen externo bien delimitado (a diferencia del carcinoma); puede haber calcificaciones</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+<details class="item" id="a216"><summary><span class="num">216</span><span class="q">¿Cómo se ve la lesión esclerosante radial al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nido central de pequeños túbulos atrapados en estroma densamente fibrótico, con proyecciones que contienen epitelio en formación quística e hiperplasia; a simple vista fibrótica de bordes irregulares, pero no tan dura como un carcinoma</p><p class="meta"><span class="cite">diapo 17</span></p></div></details>
+<details class="item" id="a217"><summary><span class="num">217</span><span class="q">¿Cómo se ve el papiloma intraductal al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Eje fibrovascular central desde la pared del conducto, con papilas arboladas revestidas por células mioepiteliales y luminales</p><p class="meta"><span class="cite">diapo 18</span></p></div></details>
+<details class="item" id="a218"><summary><span class="num">218</span><span class="q">¿Cómo se ve la hiperplasia ductal atípica al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Población mixta de células cilíndricas en la periferia y redondas al centro; algunos espacios redondos y regulares, pero los periféricos son irregulares en hendidura; atípica sin llegar a CDIS</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a219"><summary><span class="num">219</span><span class="q">¿Cuáles son los patrones arquitecturales del CDIS?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Comedoniano · cribiforme · micropapilar · papilar</p><p class="meta"><span class="cite">diapo 29</span></p></div></details>
+<details class="item" id="a220"><summary><span class="num">220</span><span class="q">¿Cómo se ve el CDIS cribiforme y micropapilar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cribiforme: espacios redondos y regulares "en molde" con material secretor calcificante · micropapilar: proyecciones papilares sin centros fibrovasculares</p><p class="meta"><span class="cite">diapo 30</span></p></div></details>
+<details class="item" id="a221"><summary><span class="num">221</span><span class="q">¿Cuáles son los rasgos del carcinoma con patrón medular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Láminas sólidas de células grandes · mitosis frecuentes · infiltrado linfoplasmocítico · borde compresivo (no infiltrante)</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a222"><summary><span class="num">222</span><span class="q">¿Qué produce el aspecto macroscópico del carcinoma inflamatorio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Taponamiento extenso de los espacios linfovasculares de la dermis por células de carcinoma</p><p class="meta"><span class="cite">diapo 46</span></p></div></details>
+<details class="item" id="a223"><summary><span class="num">223</span><span class="q">¿Cómo se ve el fibroadenoma en la mamografía y al corte?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa elástica, blanca y bien delimitada, claramente demarcada del tejido adiposo amarillo; la ausencia de grasa explica su radiodensidad</p><p class="meta"><span class="cite">diapo 53</span></p></div></details>
+</section>
+<section data-items id="s25-c2_24_sistema_endocrino">
+<h2>C2 24 · Sistema endocrino</h2>
+<details class="item" id="a224"><summary><span class="num">224</span><span class="q">¿Cuáles son los dos rasgos morfológicos distintivos del adenoma hipofisario?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Monomorfismo celular · ausencia de red de reticulina</p><p class="meta"><span class="cite">diapo 5</span></p></div></details>
+<details class="item" id="a225"><summary><span class="num">225</span><span class="q">¿Cómo se ve el coloide en la enfermedad de Graves?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pálido, con bordes festoneados, en folículos tapizados por epitelio cilíndrico alto con papilas sin eje fibrovascular</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a226"><summary><span class="num">226</span><span class="q">¿Cómo se ve macroscópicamente la tiroides en la enfermedad de Graves?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aumento difuso simétrico, con parénquima enrojecido</p><p class="meta"><span class="cite">diapo 23</span></p></div></details>
+<details class="item" id="a227"><summary><span class="num">227</span><span class="q">¿Cómo altera el tratamiento preoperatorio la morfología de la Graves?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Yodo: involución del epitelio y acumulación de coloide · propiltiouracilo: aumenta la hipertrofia e hiperplasia epitelial</p><p class="meta"><span class="cite">diapo 22</span></p></div></details>
+<details class="item" id="a228"><summary><span class="num">228</span><span class="q">¿Qué distingue el bocio multinodular de las neoplasias foliculares al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En el bocio hay cápsula prominente entre los nódulos hiperplásicos y no hay parénquima tiroideo residual comprimido</p><p class="meta"><span class="cite">diapo 28</span></p></div></details>
+<details class="item" id="a229"><summary><span class="num">229</span><span class="q">¿Qué se ve fuera de la cápsula de un adenoma folicular y en la de un carcinoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adenoma: cápsula delgada intacta con parénquima tiroideo normal comprimido por fuera, sin invasión · carcinoma: invasión capsular (mínima o generalizada)</p><p class="meta"><span class="cite">diapo 42</span></p></div></details>
+<details class="item" id="a230"><summary><span class="num">230</span><span class="q">¿Cuáles son los patrones microscópicos del carcinoma anaplásico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células gigantes pleomorfas (con células similares a osteoclastos) · células fusiformes sarcomatosas · mixtas</p><p class="meta"><span class="cite">diapo 44</span></p></div></details>
+<details class="item" id="a231"><summary><span class="num">231</span><span class="q">¿Cómo se ve el adenoma paratiroideo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Solitario, de células principales, delimitado de la glándula residual; ligera variación del tamaño nuclear sin anaplasia, con tendencia a la formación de folículos</p><p class="meta"><span class="cite">diapo 50</span></p></div></details>
+<details class="item" id="a232"><summary><span class="num">232</span><span class="q">¿Cómo se ve la glándula en la hiperplasia suprarrenal difusa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Corteza amarilla y gruesa al corte, con ligera nodularidad, en el Cushing dependiente de ACTH</p><p class="meta"><span class="cite">diapo 66</span></p></div></details>
+<details class="item" id="a233"><summary><span class="num">233</span><span class="q">¿Cómo se ven las suprarrenales en la autopsia del Waterhouse-Friderichsen?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hemorrágicas y muy contraídas, con escasa arquitectura cortical residual</p><p class="meta"><span class="cite">diapo 74</span></p></div></details>
+<details class="item" id="a234"><summary><span class="num">234</span><span class="q">¿Cómo se distingue un adenoma cortical suprarrenal y qué aspecto tiene?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Solitario y circunscrito (a diferencia de la hiperplasia nodular); su estado funcional no puede determinarse por el aspecto macro o microscópico</p><p class="meta"><span class="cite">diapo 77</span></p></div></details>
+<details class="item" id="a235"><summary><span class="num">235</span><span class="q">¿Cómo se ve el adenoma cortical suprarrenal al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células neoplásicas vacuoladas por lípidos intracitoplásmicos, ligero pleomorfismo nuclear, sin actividad mitótica ni necrosis</p><p class="meta"><span class="cite">diapo 78</span></p></div></details>
+<details class="item" id="a236"><summary><span class="num">236</span><span class="q">¿Qué patrón histológico es característico del feocromocitoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nidos de células (zellballen o bolas celulares) con abundante citoplasma</p><p class="meta"><span class="cite">diapo 85</span></p></div></details>
+</section>
+<section data-items id="s26-c2_25_piel">
+<h2>C2 25 · Piel</h2>
+<details class="item" id="a237"><summary><span class="num">237</span><span class="q">¿Cuáles son los dos patrones de crecimiento del carcinoma basocelular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tipo superficial multifocal (se extiende por la superficie) · nodular (cordones e islotes en profundidad)</p><p class="meta"><span class="cite">diapo 19</span></p></div></details>
+<details class="item" id="a238"><summary><span class="num">238</span><span class="q">¿Cómo se ve al microscopio la urticaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Edema dérmico (espacios entre los haces de colágeno), infiltrado perivenular superficial escaso y linfáticos dilatados; epidermis normal</p><p class="meta"><span class="cite">diapo 35</span></p></div></details>
+<details class="item" id="a239"><summary><span class="num">239</span><span class="q">¿Qué patrón muestra la lesión "en diana" del eritema multiforme?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dermatitis de interfase: linfocitos a lo largo de la unión dermoepidérmica con queratinocitos degenerados y necrosados</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+</section>
+<section data-items id="s27-c2_26_huesos_articulaciones_y_tejidos_blandos">
+<h2>C2 26 · Huesos, articulaciones y tejidos blandos</h2>
+<details class="item" id="a240"><summary><span class="num">240</span><span class="q">¿Cómo se ven al microscopio el osteoma osteoide y el osteoblastoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Trabéculas interconectadas al azar de tejido óseo revestidas por una sola capa de osteoblastos prominentes, en tejido conjuntivo laxo vascularizado</p><p class="meta"><span class="cite">diapo 3</span></p></div></details>
+<details class="item" id="a241"><summary><span class="num">241</span><span class="q">¿Cómo se ve el osteosarcoma en el corte del hueso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumor blanco tostado que llena la cavidad medular metafisaria y diafisaria proximal, infiltra la corteza, levanta el periostio y forma masas de tejidos blandos a ambos lados del hueso</p><p class="meta"><span class="cite">diapo 7</span></p></div></details>
+<details class="item" id="a242"><summary><span class="num">242</span><span class="q">¿Cómo se ve el encondroma en la radiografía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nódulo radiotransparente de cartílago con calcificación central, que adelgaza la corteza pero no la penetra</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="a243"><summary><span class="num">243</span><span class="q">¿Cómo es el casquete cartilaginoso del osteocondroma al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cartílago desorganizado con apariencia de placa de crecimiento</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="a244"><summary><span class="num">244</span><span class="q">¿Cómo se ve el condrosarcoma convencional en el corte?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nódulos de cartílago hialino y mixoide que penetran la cavidad medular, crecen a través de la corteza y forman una masa de tejido blando relativamente bien circunscrita, con trabéculas óseas normales atrapadas</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a245"><summary><span class="num">245</span><span class="q">¿Cómo se ve el quiste óseo aneurismático al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Espacios quísticos llenos de sangre rodeados por pared fibrosa con fibroblastos en proliferación, hueso reactivo y células gigantes tipo osteoclasto</p><p class="meta"><span class="cite">diapo 22</span></p></div></details>
+<details class="item" id="a246"><summary><span class="num">246</span><span class="q">¿Cómo se ven al microscopio los liposarcomas bien diferenciado y mixoide?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bien diferenciado: adipocitos maduros con células fusiformes dispersas de núcleos hipercromáticos · mixoide: abundante sustancia fundamental basófila con rica red capilar, adipocitos inmaduros y células redondas a estrelladas primitivas</p><p class="meta"><span class="cite">diapo 33</span></p></div></details>
+</section>
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Banco construido desde las presentaciones del profesor. Las citas remiten a la diapositiva o a la página de los apuntes.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+
+(function(){
+  const items = Array.from(document.querySelectorAll('details.item'));
+  if (!items.length) return;
+  const total = items.length;
+  const count = document.getElementById('count');
+  const fill = document.getElementById('barFill');
+  const search = document.getElementById('search');
+  const sections = Array.from(document.querySelectorAll('main section[data-items]'));
+
+  function abiertos(){ return items.filter(d => d.open).length; }
+  function pintar(){
+    const n = abiertos();
+    if (count) count.textContent = n + ' de ' + total + ' respuestas';
+    if (fill) fill.style.width = (100 * n / total) + '%';
+  }
+  items.forEach(d => d.addEventListener('toggle', pintar));
+  pintar();
+
+  document.querySelectorAll('[data-abrir]').forEach(b => b.addEventListener('click', () => {
+    items.forEach(d => { if (d.hidden !== true) d.open = b.dataset.abrir === '1'; });
+    pintar();
+  }));
+
+  if (search) search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    let visibles = 0;
+    items.forEach(d => {
+      const txt = d.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const ok = !q || txt.includes(q);
+      d.hidden = !ok;
+      if (ok) visibles++;
+    });
+    sections.forEach(s => {
+      const hay = Array.from(s.querySelectorAll('details.item')).some(d => !d.hidden);
+      s.hidden = !hay && !!q;
+    });
+    if (count) count.textContent = visibles + ' de ' + total + ' a la vista';
+  });
+})();
+</script>
+</body>
+</html>

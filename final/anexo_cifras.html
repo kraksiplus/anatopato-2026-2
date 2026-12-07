@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cifras · Examen final</title>
+<meta name="description" content="Porcentajes, dosis, edades y tiempos que aparecen en las respuestas.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Cifras · Examen final">
+<meta property="og:description" content="Porcentajes, dosis, edades y tiempos que aparecen en las respuestas.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.wrap-links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.2rem;
+  padding:.8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.toolbar input[type=search]{flex:1;min-width:12rem;font:inherit;padding:.5rem .7rem;
+  border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.toolbar .count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{height:6px;flex-basis:100%;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar > span{display:block;height:100%;width:0;background:var(--brand-2);transition:width .2s}
+.item{border:1px solid var(--line);border-top:0;background:var(--surface)}
+.item:first-of-type{border-top:1px solid var(--line);border-radius:10px 10px 0 0}
+.item:last-of-type{border-radius:0 0 10px 10px}
+.item summary{display:flex;gap:.7rem;align-items:baseline;padding:.7rem .9rem;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary:hover{background:var(--surface-2)}
+.item[open] summary{border-bottom:1px solid var(--line)}
+.num{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted);
+  min-width:2em;font-variant-numeric:tabular-nums}
+.q{flex:1;font-weight:600}
+.item[open] .q{color:var(--brand)}
+.chev{width:.5rem;height:.5rem;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);transition:transform .15s;margin-left:auto;flex:none}
+.item[open] .chev{transform:rotate(-135deg)}
+.a{padding:.5rem .9rem .9rem 3.6rem}
+.a .ans{margin:0 0 .5rem}
+.a .meta{display:flex;flex-wrap:wrap;gap:.35rem;margin:0}
+.cite{font-family:var(--font-mono,monospace);font-size:.72rem;padding:.1rem .4rem;
+  border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--surface-2)}
+.tag{font-size:.7rem;padding:.1rem .45rem;border-radius:99px;letter-spacing:.02em}
+.tag-libro{background:var(--accent-2);color:var(--accent);border:1px solid currentColor}
+.tag-profe{background:var(--brand-3);color:var(--brand);border:1px solid currentColor}
+.vacios ul{margin:.4rem 0 0}
+.pager{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;margin:2rem 0 0}
+.pager a{flex:1;min-width:14rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.pager a:hover{border-color:var(--brand)}
+.pager span{display:block;font-size:.75rem;color:var(--muted)}
+.final-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
+.final-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.final-grid a:hover{border-color:var(--brand);transform:translateY(-1px)}
+.final-grid .n{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted)}
+.final-grid h3{margin:.2rem 0 .35rem;font-size:1rem}
+.final-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+.final-grid .chip{display:inline-block;margin-top:.5rem;font-size:.72rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:99px;padding:.05rem .45rem}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--surface-2)}
+@media print{.toolbar{display:none}.item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Examen final · repaso rápido</p>
+    <h1>Cifras</h1>
+    <p class="lede">Porcentajes, dosis, edades y tiempos que aparecen en las respuestas.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>243</strong></div><div><span>Bloques</span><strong>29</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Contenido de la página">
+    <h2>Contenido</h2>
+    <nav><ul class="toc"><li><a href="#s01-c1_01_lesion_celular_muerte_celular_y_adaptaciones">C1 01 · Lesión celular, muerte celular y adaptaciones</a></li>
+<li><a href="#s02-c1_02_inflamacion_y_reparacion">C1 02 · Inflamación y reparación</a></li>
+<li><a href="#s03-c1_03_trastornos_hemodinamicos_trombosis_y_shock">C1 03 · Trastornos hemodinámicos, trombosis y shock</a></li>
+<li><a href="#s04-c1_04_trastornos_geneticos">C1 04 · Trastornos genéticos</a></li>
+<li><a href="#s05-c1_05_inmunidad_normal">C1 05 · Inmunidad normal</a></li>
+<li><a href="#s06-c1_06_hipersensibilidad">C1 06 · Hipersensibilidad</a></li>
+<li><a href="#s07-c1_07_autoinmunidad_y_trasplantes">C1 07 · Autoinmunidad y trasplantes</a></li>
+<li><a href="#s08-c1_08_inmunodeficiencias_sida_y_amiloidosis">C1 08 · Inmunodeficiencias, sida y amiloidosis</a></li>
+<li><a href="#s09-c1_08b_neoplasias">C1 08b · Neoplasias</a></li>
+<li><a href="#s10-c1_09_enfermedades_infecciosas">C1 09 · Enfermedades infecciosas</a></li>
+<li><a href="#s11-c1_10_enfermedades_ambientales_y_nutricionales">C1 10 · Enfermedades ambientales y nutricionales</a></li>
+<li><a href="#s12-c1_11_enfermedades_de_la_lactancia_y_la_infancia">C1 11 · Enfermedades de la lactancia y la infancia</a></li>
+<li><a href="#s13-c2_11_vasos_sanguineos">C2 11 · Vasos sanguíneos</a></li>
+<li><a href="#s14-c2_12_corazon">C2 12 · Corazón</a></li>
+<li><a href="#s15-c2_12b_corazon_insuficiencia_congenitas_e_isquemia_diapositi">C2 12b · Corazón: insuficiencia, congénitas e isquemia (diapositivas 1-50)</a></li>
+<li><a href="#s16-c2_13_leucocitos_ganglios_bazo_y_timo">C2 13 · Leucocitos, ganglios, bazo y timo</a></li>
+<li><a href="#s17-c2_14_eritrocitos_y_trastornos_hemorragicos">C2 14 · Eritrocitos y trastornos hemorrágicos</a></li>
+<li><a href="#s18-c2_15_pulmon">C2 15 · Pulmón</a></li>
+<li><a href="#s19-c2_16_cabeza_y_cuello">C2 16 · Cabeza y cuello</a></li>
+<li><a href="#s20-c2_17_tubo_digestivo">C2 17 · Tubo digestivo</a></li>
+<li><a href="#s21-c2_18_higado_y_via_biliar">C2 18 · Hígado y vía biliar</a></li>
+<li><a href="#s22-c2_19_pancreas">C2 19 · Páncreas</a></li>
+<li><a href="#s23-c2_20_rinon">C2 20 · Riñón</a></li>
+<li><a href="#s24-c2_21_vias_urinarias_y_genital_masculino">C2 21 · Vías urinarias y genital masculino</a></li>
+<li><a href="#s25-c2_22_genital_femenino">C2 22 · Genital femenino</a></li>
+<li><a href="#s26-c2_23_mama">C2 23 · Mama</a></li>
+<li><a href="#s27-c2_24_sistema_endocrino">C2 24 · Sistema endocrino</a></li>
+<li><a href="#s28-c2_25_piel">C2 25 · Piel</a></li>
+<li><a href="#s29-c2_26_huesos_articulaciones_y_tejidos_blandos">C2 26 · Huesos, articulaciones y tejidos blandos</a></li></ul></nav>
+  </aside>
+  <main id="contenido">
+<section class="card">
+<div class="toolbar">
+<input id="search" type="search" placeholder="Buscar…" aria-label="Buscar">
+<button class="btn" type="button" data-abrir="1">Mostrar todas</button>
+<button class="btn" type="button" data-abrir="0">Ocultar todas</button>
+<span class="count" id="count"></span>
+<div class="bar"><span id="barFill"></span></div>
+</div>
+<section data-items id="s01-c1_01_lesion_celular_muerte_celular_y_adaptaciones">
+<h2>C1 01 · Lesión celular, muerte celular y adaptaciones</h2>
+<details class="item" id="a1"><summary><span class="num">01</span><span class="q">¿Qué es la cariolisis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Reducción de la basofilia de la cromatina por pérdida de ADN degradada enzimáticamente por endonucleasas; el núcleo desaparece en 1-2 días</p><p class="meta"><span class="cite">p. 2</span></p></div></details>
+<details class="item" id="a2"><summary><span class="num">02</span><span class="q">¿Cuáles son ejemplos de hiperplasia fisiológica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Proliferación del epitelio glandular de la mama en pubertad y gestación · regeneración hepática tras resección · hiperplasia de la médula ósea (hasta 8 veces la producción de eritrocitos por eritropoyetina)</p><p class="meta"><span class="cite">p. 9</span></p></div></details>
+</section>
+<section data-items id="s02-c1_02_inflamacion_y_reparacion">
+<h2>C1 02 · Inflamación y reparación</h2>
+<details class="item" id="a3"><summary><span class="num">03</span><span class="q">¿De qué está compuesta la matriz provisional de la segunda intención y quién la reemplaza?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Fibrina, plasma, fibronectina y colágeno tipo III; hacia las 2 semanas la reemplaza una matriz de colágeno tipo I</p><p class="meta"><span class="cite">p. 28</span></p></div></details>
+<details class="item" id="a4"><summary><span class="num">04</span><span class="q">¿Qué son los miofibroblastos y su papel?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Fibroblastos modificados con propiedades contractiles que contraen la herida; en 6 semanas los defectos grandes se reducen hasta un 5-10% de su tamaño original</p><p class="meta"><span class="cite">p. 28</span></p></div></details>
+</section>
+<section data-items id="s03-c1_03_trastornos_hemodinamicos_trombosis_y_shock">
+<h2>C1 03 · Trastornos hemodinámicos, trombosis y shock</h2>
+<details class="item" id="a5"><summary><span class="num">05</span><span class="q">¿Cómo se ve el pulmón edematoso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">2-3 veces su peso normal; al corte, líquido espumoso y sanguinolento (aire, edema y eritrocitos extravasados)</p><p class="meta"><span class="cite">p. 31</span></p></div></details>
+<details class="item" id="a6"><summary><span class="num">06</span><span class="q">¿Qué porcentaje de oclusión pulmonar puede matar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Si ocluyen el 60% o más pueden causar la muerte</p><p class="meta"><span class="cite">p. 38</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a7"><summary><span class="num">07</span><span class="q">¿De dónde provienen la mayoría de los émbolos sistémicos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">80% de trombos murales intracardiacos (dos tercios por infarto del ventrículo izquierdo, un cuarto por dilatación de aurícula izquierda y fibrilación auricular)</p><p class="meta"><span class="cite">p. 39</span></p></div></details>
+<details class="item" id="a8"><summary><span class="num">08</span><span class="q">¿Dónde se aloja la mayoría de los émbolos sistémicos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Extremidades inferiores (75%) y encéfalo (10%)</p><p class="meta"><span class="cite">p. 39</span></p></div></details>
+<details class="item" id="a9"><summary><span class="num">09</span><span class="q">¿Qué es la embolia grasa y cuándo ocurre?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Habitualmente 1 a 3 días después de la lesión (fractura de huesos largos), con microémbolos grasos en vasos pulmonares y cerebrales y trombocitopenia</p><p class="meta"><span class="cite">p. 39</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a10"><summary><span class="num">10</span><span class="q">¿Qué es la embolia gaseosa y cuándo es mortal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Burbujas de gas dentro de la circulación que bloquean la perfusión; 300-500 ml de aire a 100 ml/s puede ser mortal</p><p class="meta"><span class="cite">p. 40</span></p></div></details>
+<details class="item" id="a11"><summary><span class="num">11</span><span class="q">¿Cuándo aparece la inflamación aguda en el infarto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">A los 1-2 días, en los bordes bien definidos</p><p class="meta"><span class="cite">p. 41</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+</section>
+<section data-items id="s04-c1_04_trastornos_geneticos">
+<h2>C1 04 · Trastornos genéticos</h2>
+<details class="item" id="a12"><summary><span class="num">12</span><span class="q">¿Qué es el síndrome de Marfan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Trastorno de los tejidos conjuntivos con cambios en esqueleto, ojos y aparato cardiovascular; herencia autosómica dominante (70-85% familiar, resto esporádico)</p><p class="meta"><span class="cite">p. 46</span></p></div></details>
+<details class="item" id="a13"><summary><span class="num">13</span><span class="q">¿Qué genes se mutan en la hipercolesterolemia familiar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Receptor para LDL (80-85% de los casos) · proteína apo B (5-10%) · PCSK9 activadora (1-2%)</p><p class="meta"><span class="cite">p. 48</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a14"><summary><span class="num">14</span><span class="q">¿Qué poseen los heterocigotos de hipercolesterolemia familiar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">1 de cada 200 individuos; solo 50% del número normal de receptores de alta afinidad; colesterol al doble o triple desde el nacimiento</p><p class="meta"><span class="cite">p. 48</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a15"><summary><span class="num">15</span><span class="q">¿Qué poseen los homocigotos de hipercolesterolemia familiar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dosis doble del gen mutante, casi sin receptores normales; colesterol aumentado 5 a 6 veces; infartos de miocardio antes de los 20 años</p><p class="meta"><span class="cite">p. 48</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a16"><summary><span class="num">16</span><span class="q">¿Cuál es la evolución temporal de Tay-Sachs?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Deterioro motor y mental imparable desde los 6 meses → estado vegetativo a los 1-2 años → fallecimiento a los 2-3 años</p><p class="meta"><span class="cite">p. 49</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a17"><summary><span class="num">17</span><span class="q">¿En qué órganos se acumulan las células espumosas de Niemann-Pick?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bazo · hígado · ganglios linfáticos · médula ósea · pulmones · amígdalas · aparato digestivo; esplenomegalia hasta 10 veces su peso normal</p><p class="meta"><span class="cite">p. 50</span></p></div></details>
+<details class="item" id="a18"><summary><span class="num">18</span><span class="q">¿Cuál es la clínica del tipo A de Niemann-Pick?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Forma grave en lactantes con extensa afectación neurológica; mancha rojo cereza en un tercio a la mitad de los pacientes; hepatosplenomegalia evidente a los 6 meses; fallecen a los 1-2 años</p><p class="meta"><span class="cite">p. 50</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a19"><summary><span class="num">19</span><span class="q">¿Cuál es el tipo I de Gaucher y su frecuencia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Representa el 99% de los casos; hepatoesplenomegalia masiva (hígado hasta 10 kg) y afectación ósea en 70-100% de los enfermos</p><p class="meta"><span class="cite">p. 50-51</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a20"><summary><span class="num">20</span><span class="q">¿Cuál es el desenlace de Pompe clásico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Falla cardiorrespiratoria y muerte precoz alrededor de los 2 años de vida</p><p class="meta"><span class="cite">p. 52</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a21"><summary><span class="num">21</span><span class="q">¿Qué es el síndrome de Down?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Copia adicional de genes del cromosoma 21: trisomía 21 libre (95%), translocación (4%) o mosaicismo (1%)</p><p class="meta"><span class="cite">p. 54</span></p></div></details>
+<details class="item" id="a22"><summary><span class="num">22</span><span class="q">¿Cómo varía el riesgo de Down con la edad materna?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Desde 1 de cada 1.550 nacidos en menores de 20 años hasta 1 de cada 25 en mayores de 45 años</p><p class="meta"><span class="cite">p. 54</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a23"><summary><span class="num">23</span><span class="q">¿Qué malformación cardiaca es la más frecuente en Down?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Comunicaciones auriculoventriculares (40% de los pacientes)</p><p class="meta"><span class="cite">p. 54</span></p></div></details>
+<details class="item" id="a24"><summary><span class="num">24</span><span class="q">¿Qué riesgos aumentados tiene Down?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Infecciones graves · leucemias agudas (linfoblásticas y mieloides) · enfermedad de Alzheimer prematura en mayores de 40 años</p><p class="meta"><span class="cite">p. 54</span></p></div></details>
+<details class="item" id="a25"><summary><span class="num">25</span><span class="q">¿Qué porcentaje de Klinefelter se debe a no disyunción?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">90% de los casos</p><p class="meta"><span class="cite">p. 54</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a26"><summary><span class="num">26</span><span class="q">¿Por qué la "menopausia se produce antes de la menarquia" en Turner?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pérdida acelerada de los ovocitos, completa a los 2 años de edad</p><p class="meta"><span class="cite">p. 55</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+<details class="item" id="a27"><summary><span class="num">27</span><span class="q">¿Cómo se hereda la enfermedad mitocondrial y cuál es su prototipo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Transmisión materna (el cigoto recibe las mitocondrias del óvulo); prototipo: neuropatía óptica de Leber, pérdida bilateral y progresiva de la visión central entre los 15 y 35 años</p><p class="meta"><span class="cite">p. 56</span><span class="tag tag-profe">énfasis del profe</span></p></div></details>
+</section>
+<section data-items id="s05-c1_05_inmunidad_normal">
+<h2>C1 05 · Inmunidad normal</h2>
+<details class="item" id="a28"><summary><span class="num">28</span><span class="q">¿Qué es la inmunidad innata?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Defensa siempre presente y preparada; actúa en las primeras 0 a 12 horas contra microbios y células dañadas</p><p class="meta"><span class="cite">p. 59</span></p></div></details>
+<details class="item" id="a29"><summary><span class="num">29</span><span class="q">¿Cuánto representan los linfocitos NK en sangre periférica y qué expresan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">5-10% de los linfocitos; expresan CD16 (receptor de colas Fc de IgG) para citotoxicidad celular dependiente de anticuerpos</p><p class="meta"><span class="cite">p. 62</span></p></div></details>
+<details class="item" id="a30"><summary><span class="num">30</span><span class="q">¿Qué porcentaje de los linfocitos T maduros circulantes son CD4+?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">60 a 70% (linfocitos T colaboradores)</p><p class="meta"><span class="cite">p. 64</span></p></div></details>
+<details class="item" id="a31"><summary><span class="num">31</span><span class="q">¿Cuánto representan los linfocitos B en sangre y qué producen?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">10-20% de los linfocitos; son las únicas células capaces de producir anticuerpos</p><p class="meta"><span class="cite">p. 66</span></p></div></details>
+</section>
+<section data-items id="s06-c1_06_hipersensibilidad">
+<h2>C1 06 · Hipersensibilidad</h2>
+<details class="item" id="a32"><summary><span class="num">32</span><span class="q">¿Cuándo comienza y cuánto dura la fase tardía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre 2 y 24 horas después, sin exposición adicional al antígeno; puede durar días con inflamación y destrucción tisular</p><p class="meta"><span class="cite">p. 76</span></p></div></details>
+</section>
+<section data-items id="s07-c1_07_autoinmunidad_y_trasplantes">
+<h2>C1 07 · Autoinmunidad y trasplantes</h2>
+<details class="item" id="a33"><summary><span class="num">33</span><span class="q">¿Qué porcentaje de la población afectan las enfermedades autoinmunitarias?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre el 5% y el 10%</p><p class="meta"><span class="cite">p. 82</span></p></div></details>
+<details class="item" id="a34"><summary><span class="num">34</span><span class="q">¿Qué riesgo otorga el alelo HLA-B27?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Riesgo de 100 a 200 veces mayor de espondilitis anquilosante</p><p class="meta"><span class="cite">p. 83</span></p></div></details>
+<details class="item" id="a35"><summary><span class="num">35</span><span class="q">¿Qué nivel de ANA hay en el LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Detectables en casi el 100% de los pacientes; altamente sensibles, aunque no específicos</p><p class="meta"><span class="cite">p. 85</span></p></div></details>
+<details class="item" id="a36"><summary><span class="num">36</span><span class="q">¿Cuáles son los criterios clínicos del LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Exantema malar · fotosensibilidad · alopecia no cicatrizante · úlceras orales o nasales · artritis no erosiva · serositis · proteinuria &gt;0,5 g/24 h · convulsiones o psicosis · anemia hemolítica · leucopenia · trombocitopenia</p><p class="meta"><span class="cite">p. 86</span></p></div></details>
+<details class="item" id="a37"><summary><span class="num">37</span><span class="q">¿Qué dato serológico falsifica el síndrome antifosfolípido?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Prueba serológica falsa positiva de sífilis durante al menos 6 meses</p><p class="meta"><span class="cite">p. 86</span></p></div></details>
+<details class="item" id="a38"><summary><span class="num">38</span><span class="q">¿Cómo se ve el riñón en el LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Alterado en hasta el 50% de los pacientes: glomerulonefritis e inflamación tubulointersticial por inmunocomplejos</p><p class="meta"><span class="cite">p. 89</span></p></div></details>
+<details class="item" id="a39"><summary><span class="num">39</span><span class="q">¿Cuáles son las seis clases de nefritis lúpica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">I: mesangial mínima · II: proliferativa mesangial · III: proliferativa focal · IV: proliferativa difusa · V: membranosa · VI: esclerosante avanzada (&gt;90% de glomérulos esclerosados)</p><p class="meta"><span class="cite">p. 90</span></p></div></details>
+<details class="item" id="a40"><summary><span class="num">40</span><span class="q">¿Cuál es la manifestación más prevalente del LES según su tabla clínica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hematológicas (100%); siguen artritis, artralgias o mialgias (80-90%) y piel (85%)</p><p class="meta"><span class="cite">p. 91</span></p></div></details>
+<details class="item" id="a41"><summary><span class="num">41</span><span class="q">¿Qué porcentaje del Sjögren es secundario y a qué enfermedad?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Alrededor del 60%; la artritis reumatoide es la más frecuente</p><p class="meta"><span class="cite">p. 92</span></p></div></details>
+<details class="item" id="a42"><summary><span class="num">42</span><span class="q">¿Cuánto aumenta el riesgo de linfoma en el Sjögren?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">40 veces mayor: linfoma B (de la zona marginal)</p><p class="meta"><span class="cite">p. 92</span></p></div></details>
+<details class="item" id="a43"><summary><span class="num">43</span><span class="q">¿Cuáles son los anticuerpos del Sjögren y en qué porcentaje?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Anti-Ro/SS-A · anti-La/SS-B, detectables en el 50-80% de los pacientes</p><p class="meta"><span class="cite">p. 92</span></p></div></details>
+<details class="item" id="a44"><summary><span class="num">44</span><span class="q">¿Qué es la crisis renal esclerodérmica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hipertensión maligna con necrosis fibrinoide e insuficiencia renal aguda; aparece en el 20% de los hipertensos y es letal si no se trata a tiempo</p><p class="meta"><span class="cite">p. 96</span></p></div></details>
+</section>
+<section data-items id="s08-c1_08_inmunodeficiencias_sida_y_amiloidosis">
+<h2>C1 08 · Inmunodeficiencias, sida y amiloidosis</h2>
+<details class="item" id="a45"><summary><span class="num">45</span><span class="q">¿Cuándo se detectan las inmunodeficiencias primarias y con qué signo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En la lactancia, entre los 6 meses y los 2 años; los signos delatores son las infecciones de repetición</p><p class="meta"><span class="cite">p. 101</span></p></div></details>
+<details class="item" id="a46"><summary><span class="num">46</span><span class="q">¿Cuál es la forma más frecuente de inmunodeficiencia combinada grave?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La ligada al X (50-60% de los casos): mutación de la cadena γ común de los receptores para citocinas (IL-7 e IL-15)</p><p class="meta"><span class="cite">p. 102</span></p></div></details>
+<details class="item" id="a47"><summary><span class="num">47</span><span class="q">¿Qué defecto tiene la agammaglobulinemia de Bruton?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mutaciones en la tirosina cinasa de Bruton (BTK): no se desarrollan los precursores del linfocito B; infecciones piógenas y víricas desde los 6 meses</p><p class="meta"><span class="cite">p. 102</span></p></div></details>
+<details class="item" id="a48"><summary><span class="num">48</span><span class="q">¿Qué es el síndrome de hiper-IgM?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Los linfocitos B no realizan el cambio de clase ni la maduración de afinidad: IgM alta con IgG, IgA e IgE bajas; el 70% es ligado al X por mutación del CD40L</p><p class="meta"><span class="cite">p. 102</span></p></div></details>
+<details class="item" id="a49"><summary><span class="num">49</span><span class="q">¿Qué es la enfermedad linfoproliferativa ligada al cromosoma X?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Incapacidad para eliminar el VEB → mononucleosis infecciosa fulminante; el 80% por mutación de la proteína asociada al SLAM (SAP)</p><p class="meta"><span class="cite">p. 103</span></p></div></details>
+<details class="item" id="a50"><summary><span class="num">50</span><span class="q">¿Qué es el síndrome retrovírico agudo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre 3 y 6 semanas tras la exposición: manifestaciones seudogripales, erupciones cutáneas y adenopatías en hasta el 90% de los sujetos</p><p class="meta"><span class="cite">p. 106</span></p></div></details>
+<details class="item" id="a51"><summary><span class="num">51</span><span class="q">¿Cuánto dura la latencia clínica del VIH?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">7 a 10 años con un "punto de ajuste vírico", mientras se destruyen hasta 2.000 millones de linfocitos T diarios</p><p class="meta"><span class="cite">p. 106</span></p></div></details>
+<details class="item" id="a52"><summary><span class="num">52</span><span class="q">¿Cuál es la infección oportunista pulmonar más frecuente del sida?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La neumonía por Pneumocystis jiroveci, hasta en 30% de los no tratados</p><p class="meta"><span class="cite">p. 107</span></p></div></details>
+<details class="item" id="a53"><summary><span class="num">53</span><span class="q">¿Qué prevalencia de malignidad hay en los pacientes con sida?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre 25 y 40%</p><p class="meta"><span class="cite">p. 107</span></p></div></details>
+<details class="item" id="a54"><summary><span class="num">54</span><span class="q">¿Qué porcentaje de los mielomas cursa con amiloidosis AL?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre el 5% y el 15%; es la forma más frecuente en los países desarrollados</p><p class="meta"><span class="cite">p. 112</span></p></div></details>
+<details class="item" id="a55"><summary><span class="num">55</span><span class="q">¿Cómo se ve el bazo amiloideo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esplenomegalia (hasta 800 g); patrón "bazo sagu" (gránulos en los folículos) o "bazo en porcelana" (depósito difuso en sinusoides)</p><p class="meta"><span class="cite">p. 113</span></p></div></details>
+</section>
+<section data-items id="s09-c1_08b_neoplasias">
+<h2>C1 08b · Neoplasias</h2>
+<details class="item" id="a56"><summary><span class="num">56</span><span class="q">¿Cuál es el cáncer más frecuente en hombres y en mujeres?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Próstata en hombres (21%) · mama en mujeres</p><p class="meta"><span class="cite">p. 122</span></p></div></details>
+<details class="item" id="a57"><summary><span class="num">57</span><span class="q">¿Cuál es la primera causa de muerte por cáncer en ambos sexos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El cáncer de pulmón (23% de las muertes en hombres y 22% en mujeres) (profe)</p><p class="meta"><span class="cite">p. 122</span></p></div></details>
+</section>
+<section data-items id="s10-c1_09_enfermedades_infecciosas">
+<h2>C1 09 · Enfermedades infecciosas</h2>
+<details class="item" id="a58"><summary><span class="num">58</span><span class="q">¿Qué porcentaje de parotiditis es bilateral?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">70%</p><p class="meta"><span class="cite">p. 140</span></p></div></details>
+<details class="item" id="a59"><summary><span class="num">59</span><span class="q">¿Cuál es la cifra de linfocitos en la mononucleosis infecciosa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Linfocitosis absoluta con más del 60% de leucocitos linfocitos; entre 15% y 80% son atípicos</p><p class="meta"><span class="cite">p. 146</span></p></div></details>
+</section>
+<section data-items id="s11-c1_10_enfermedades_ambientales_y_nutricionales">
+<h2>C1 10 · Enfermedades ambientales y nutricionales</h2>
+<details class="item" id="a60"><summary><span class="num">60</span><span class="q">¿Qué proporción de las muertes infantiles causa la desnutrición?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cerca del 50% a nivel mundial</p><p class="meta"><span class="cite">p. 148</span></p></div></details>
+<details class="item" id="a61"><summary><span class="num">61</span><span class="q">¿Cuál era el CO₂ atmosférico en 2019?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">410 ppm, el mayor en 650.000 años</p><p class="meta"><span class="cite">p. 149</span></p></div></details>
+<details class="item" id="a62"><summary><span class="num">62</span><span class="q">¿Cuánto se prevé que suba el nivel del mar hacia 2100?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">De 60 a 180 cm, poniendo en riesgo de inundación al 10% de la población mundial</p><p class="meta"><span class="cite">p. 149</span></p></div></details>
+<details class="item" id="a63"><summary><span class="num">63</span><span class="q">¿Cuánto caerá la productividad agrícola hacia 2080?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre 10% y 25% en algunos países de ingresos bajos</p><p class="meta"><span class="cite">p. 149</span></p></div></details>
+<details class="item" id="a64"><summary><span class="num">64</span><span class="q">¿Cuánto aumenta la mortalidad diaria por partículas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">0,5% por cada aumento de 10 mg/m³ de partículas de 10 µm</p><p class="meta"><span class="cite">p. 152</span></p></div></details>
+<details class="item" id="a65"><summary><span class="num">65</span><span class="q">¿Qué afinidad tiene la hemoglobina por el CO?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">200 veces mayor que por el O₂, formando carboxihemoglobina que no transporta oxígeno</p><p class="meta"><span class="cite">p. 152</span></p></div></details>
+<details class="item" id="a66"><summary><span class="num">66</span><span class="q">¿Qué cutis de plombemia definen daño por rangos en niños?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">&lt;5 µg/dl: umbral de acción CDC · 10-15: ↓CI y audición · 15-20: neuropatía · 70-100: cólico, anemia franca, nefropatía y encefalopatía · 150: muerte (profe)</p><p class="meta"><span class="cite">p. 155</span></p></div></details>
+<details class="item" id="a67"><summary><span class="num">67</span><span class="q">¿Qué marcador confirma el diagnóstico de plombemia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Protoporfirina libre eritrocítica &gt;50 µg/dl (o protoporfirina de cinc) con niveles elevados de plomo en sangre</p><p class="meta"><span class="cite">p. 155</span></p></div></details>
+<details class="item" id="a68"><summary><span class="num">68</span><span class="q">¿Cómo llega el metilmercurio al ser humano?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Las bacterias metilan el mercurio inorgánico, se bioacumula en peces carnívoros hasta niveles 1 millón de veces superiores al agua y cerca del 90% del ingerido se absorbe</p><p class="meta"><span class="cite">p. 156</span></p></div></details>
+<details class="item" id="a69"><summary><span class="num">69</span><span class="q">¿Cuál es la causa de muerte prevenible más frecuente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El tabaquismo; primera causa exógena de cánceres, responsable del 90% de los cánceres de pulmón</p><p class="meta"><span class="cite">p. 158</span></p></div></details>
+<details class="item" id="a70"><summary><span class="num">70</span><span class="q">¿Qué tan sobreviven a los 70 años fumadores y no fumadores?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">75% de no fumadores frente a 50% de fumadores (profe)</p><p class="meta"><span class="cite">p. 159</span></p></div></details>
+<details class="item" id="a71"><summary><span class="num">71</span><span class="q">¿Qué produce el tabaquismo pasivo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aumenta 1,3 veces el riesgo de cáncer pulmonar y causa 30.000-60.000 muertes cardiacas anuales; se mide con cotinina sanguínea</p><p class="meta"><span class="cite">p. 160</span></p></div></details>
+<details class="item" id="a72"><summary><span class="num">72</span><span class="q">¿Cuántas muertes anuales causa el alcohol?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">3,3 millones al año en el mundo (5,9% del total) (profe)</p><p class="meta"><span class="cite">p. 160</span></p></div></details>
+<details class="item" id="a73"><summary><span class="num">73</span><span class="q">¿Qué alcoholemias definen legalidad, somnolencia y coma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Legal al conducir: 80 mg/dl · somnolencia: ~300 mg/dl · coma: &gt;400 mg/dl (profe)</p><p class="meta"><span class="cite">p. 161</span></p></div></details>
+<details class="item" id="a74"><summary><span class="num">74</span><span class="q">¿Cuáles son las tres vías de metabolismo del etanol?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Alcohol deshidrogenasa (ADH) · sistema oxidativo microsómico CYP2E1 · catalasa (~5%)</p><p class="meta"><span class="cite">p. 161</span></p></div></details>
+<details class="item" id="a75"><summary><span class="num">75</span><span class="q">¿Qué polimorfismo acumula acetaldehído?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">ALDH2*2 (lisina por glutamina en el residuo 487), presente en ~50% de los asiáticos: rubor, náuseas, taquicardia y mayor riesgo de cáncer esofágico</p><p class="meta"><span class="cite">p. 161</span></p></div></details>
+<details class="item" id="a76"><summary><span class="num">76</span><span class="q">¿Cómo se metaboliza el paracetamol?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">95% por detoxificación de fase II (glucuronato y sulfato); 5% por CYP2E1 → NAPQI, que se conjuga con glutatión</p><p class="meta"><span class="cite">p. 164</span></p></div></details>
+<details class="item" id="a77"><summary><span class="num">77</span><span class="q">¿Cuál es el antídoto del paracetamol?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">N-acetilcisteína, precoz (&lt;12 horas) (profe)</p><p class="meta"><span class="cite">p. 164</span></p></div></details>
+<details class="item" id="a78"><summary><span class="num">78</span><span class="q">¿Qué dosis letales tiene la aspirina?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">2 a 4 g en niños y 10 a 30 g en adultos</p><p class="meta"><span class="cite">p. 164</span></p></div></details>
+<details class="item" id="a79"><summary><span class="num">79</span><span class="q">¿Qué es el salicilismo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Toxicidad crónica por ~3 g diarios: acúfenos, hipoacusia, confusión, náuseas, vómitos</p><p class="meta"><span class="cite">p. 164</span></p></div></details>
+<details class="item" id="a80"><summary><span class="num">80</span><span class="q">¿A partir de qué superficie quemada hay shock por desplazamiento de líquidos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Más del 20% de la superficie corporal; la tasa metabólica se duplica si se quema &gt;40%</p><p class="meta"><span class="cite">p. 167</span></p></div></details>
+<details class="item" id="a81"><summary><span class="num">81</span><span class="q">¿Qué receptor explica el golpe de calor y la hipertermia maligna?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Receptor de rianodina 1 (RYR1) del retículo sarcoplásmico: paso masivo de calcio, contracción sostenida y rabdomiólisis; la hipertermia maligna tiene 80% de mortalidad sin tratamiento</p><p class="meta"><span class="cite">p. 168</span></p></div></details>
+<details class="item" id="a82"><summary><span class="num">82</span><span class="q">¿Qué cutis de radiación corporal total define cada síndrome agudo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">0-1 Sv: sin síntomas · 1-2 Sv: linfopenia · 2-10 Sv: hematopoyético (letalidad 0-80%) · 10-20 Sv: intestinal (letalidad 100% en 5-14 días) · &gt;50 Sv: SNC (letalidad 100% en 1-4 horas)</p><p class="meta"><span class="cite">p. 170</span></p></div></details>
+<details class="item" id="a83"><summary><span class="num">83</span><span class="q">¿Qué define al marasmo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Carencia calórica global: peso al 60% del normal, emaciación, pérdida de músculo y grasa, con compartimento visceral preservado y albúmina normal</p><p class="meta"><span class="cite">p. 172</span></p></div></details>
+<details class="item" id="a84"><summary><span class="num">84</span><span class="q">¿Cuál es la secuencia de activación de la vitamina D?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">7-deshidrocolesterol en piel por UVB (90%) → hidroxilación hepática a 25(OH)D → hidroxilación renal por 1-α-hidroxilasa a 1,25(OH)₂D</p><p class="meta"><span class="cite">p. 175</span></p></div></details>
+</section>
+<section data-items id="s12-c1_11_enfermedades_de_la_lactancia_y_la_infancia">
+<h2>C1 11 · Enfermedades de la lactancia y la infancia</h2>
+<details class="item" id="a85"><summary><span class="num">85</span><span class="q">¿Qué porcentajes causan las malformaciones congénitas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Genéticas: 10-15% · infecciones maternas: 2-3% · enfermedades maternas: 6-8% · fármacos y químicos: ~1% · multifactoriales: 20-25% · desconocidas: 40-60%</p><p class="meta"><span class="cite">p. 180</span></p></div></details>
+<details class="item" id="a86"><summary><span class="num">86</span><span class="q">¿Cómo se define la prematuridad?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nacimiento con edad gestacional inferior a 37 semanas; causa principal de morbimortalidad neonatal</p><p class="meta"><span class="cite">p. 181</span></p></div></details>
+<details class="item" id="a87"><summary><span class="num">87</span><span class="q">¿Qué porcentaje de pacientes con FQ tiene páncreas afectado y cómo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">85-90%: moco denso tapona los conductos → dilatación quística, atrofia glandular y fibrosis (insuficiencia pancreática)</p><p class="meta"><span class="cite">p. 185</span></p></div></details>
+<details class="item" id="a88"><summary><span class="num">88</span><span class="q">¿Qué lesión hepática produce la FQ?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Canalículos biliares taponados por moco: cirrosis biliar focal en 30% y afectación de todo el hígado en 10%</p><p class="meta"><span class="cite">p. 185</span></p></div></details>
+<details class="item" id="a89"><summary><span class="num">89</span><span class="q">¿Qué produce la FQ en el varón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Azoospermia en el 95% por agenesia de los conductos deferentes</p><p class="meta"><span class="cite">p. 185</span></p></div></details>
+<details class="item" id="a90"><summary><span class="num">90</span><span class="q">¿Cómo se define el SMSL?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Muerte súbita de un lactante menor de 1 año que no se explica tras autopsia completa, valoración de la escena y revisión de la historia clínica: diagnóstico de exclusión</p><p class="meta"><span class="cite">p. 186</span></p></div></details>
+<details class="item" id="a91"><summary><span class="num">91</span><span class="q">¿Qué evolución tienen los hemangiomas congénitos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Regresión o involución espontánea hacia los 2 años de edad</p><p class="meta"><span class="cite">p. 187</span></p></div></details>
+<details class="item" id="a92"><summary><span class="num">92</span><span class="q">¿Qué factores pronósticos favorables tiene el neuroblastoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Edad &lt;18 meses · estadios 1, 2A, 2B y 4S · ploidía hiperploide · IMC &lt;200 por 5.000 células · MYCN no amplificado · estroma schwanniano · TRKA presente</p><p class="meta"><span class="cite">p. 189</span></p></div></details>
+<details class="item" id="a93"><summary><span class="num">93</span><span class="q">¿Qué necesita un tumor para clasificarse como ganglioneuroblastoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Al menos 50% o más de estroma schwanniano</p><p class="meta"><span class="cite">p. 189</span></p></div></details>
+<details class="item" id="a94"><summary><span class="num">94</span><span class="q">¿Qué porcentaje de los tumores de Wilms son no sindrómicos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">90%</p><p class="meta"><span class="cite">p. 190</span></p></div></details>
+<details class="item" id="a95"><summary><span class="num">95</span><span class="q">¿Cómo es el tumor de Wilms macroscópicamente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa bien delimitada, grande y solitaria, pardo grisácea, blanda y homogénea; 10% son bilaterales o multicéntricos</p><p class="meta"><span class="cite">p. 190</span></p></div></details>
+<details class="item" id="a96"><summary><span class="num">96</span><span class="q">¿Qué porcentaje de tumores de Wilms tiene anaplasia y qué implica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">5%; núcleos hipercromáticos y pleomorfos con mitosis anormales, correlaciona con mutaciones de TP53 y resistencia a la quimioterapia</p><p class="meta"><span class="cite">p. 191</span></p></div></details>
+</section>
+<section data-items id="s13-c2_11_vasos_sanguineos">
+<h2>C2 11 · Vasos sanguíneos</h2>
+<details class="item" id="a97"><summary><span class="num">97</span><span class="q">¿Cuál es la distribución de la hipertensión esencial y secundaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esencial 90% · secundaria 10%</p><p class="meta"><span class="cite">diapo 11</span></p></div></details>
+<details class="item" id="a98"><summary><span class="num">98</span><span class="q">¿Qué valor aporta la proteína C reactiva en riesgo cardiovascular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">&lt;1 mg/l: riesgo relativo 1 · 1, 3 mg/l: 2, 4 · &gt;3 mg/l: 5, 9; estratifica pronóstico dentro de cada categoría de Framingham</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="a99"><summary><span class="num">99</span><span class="q">¿Con qué estenosis comienza a disminuir el diámetro interno del vaso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Con una estenosis ~40%</p><p class="meta"><span class="cite">diapo 42</span></p></div></details>
+<details class="item" id="a100"><summary><span class="num">100</span><span class="q">¿Quiénes sufren disección aórtica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hombres entre 40 y 60 años con hipertensión · pacientes jóvenes con enfermedades sindrómicas que afectan la aorta (Marfan)</p><p class="meta"><span class="cite">diapo 49</span></p></div></details>
+</section>
+<section data-items id="s14-c2_12_corazon">
+<h2>C2 12 · Corazón</h2>
+<details class="item" id="a101"><summary><span class="num">101</span><span class="q">¿Cuáles son las cifras del corazón hipertrofiado?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Peso que puede superar 500 g · pared del ventrículo izquierdo a veces mayor de 2,0 cm</p><p class="meta"><span class="cite">diapo 60</span></p></div></details>
+<details class="item" id="a102"><summary><span class="num">102</span><span class="q">¿Cómo es el corazón pulmonar crónico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pared del ventrículo derecho engruesada, a veces hasta 1,0 cm o más</p><p class="meta"><span class="cite">diapo 62</span></p></div></details>
+<details class="item" id="a103"><summary><span class="num">103</span><span class="q">¿Qué son las verrugas de la fiebre reumática aguda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Vegetaciones pequeñas (1-2 mm) sobre necrosis fibrinoide, a lo largo de las líneas de cierre de las valvas</p><p class="meta"><span class="cite">diapo 76</span></p></div></details>
+<details class="item" id="a104"><summary><span class="num">104</span><span class="q">¿Qué válvulas se afectan en la cardiopatía reumática crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mitral prácticamente siempre (aislada ~2/3 de los casos; con la aórtica ~25%); tricúspide infrecuente; pulmonar rara vez</p><p class="meta"><span class="cite">diapo 77</span></p></div></details>
+<details class="item" id="a105"><summary><span class="num">105</span><span class="q">¿Qué porcentaje de pacientes con prótesis presenta problemas graves en 10 años?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">60%</p><p class="meta"><span class="cite">diapo 90</span></p></div></details>
+<details class="item" id="a106"><summary><span class="num">106</span><span class="q">¿Qué porcentaje de miocardiopatía dilatada es genético y qué mutación predomina?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hasta 50% genético; las mutaciones truncantes de la titina son responsables de hasta 20%</p><p class="meta"><span class="cite">diapo 116</span></p></div></details>
+</section>
+<section data-items id="s15-c2_12b_corazon_insuficiencia_congenitas_e_isquemia_diapositi">
+<h2>C2 12b · Corazón: insuficiencia, congénitas e isquemia (diapositivas 1-50)</h2>
+<details class="item" id="a107"><summary><span class="num">107</span><span class="q">¿Cómo se clasifican las CIA por localización?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tipo secumdum, 90% (formación deficiente del septo segundo) · tipo primum, 5% (adyacentes a las válvulas AV) · defectos del seno venoso, 5% (cerca de la vena cava superior)</p><p class="meta"><span class="cite">diapo 19</span></p></div></details>
+<details class="item" id="a108"><summary><span class="num">108</span><span class="q">¿Dónde se localizan las CIV y con qué frecuencia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">90% en el tabique membranoso (la mayoría de 2-3 cm) · 10% infundibulares (bajo la válvula pulmonar) o dentro del tabique muscular</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a109"><summary><span class="num">109</span><span class="q">¿Qué estenosis define la estenosis crítica y qué ocurre a un 90%?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">70%: umbral para isquemia sintomática · 90%: flujo coronario inadecuado incluso en reposo</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="a110"><summary><span class="num">110</span><span class="q">¿Cuáles son los tiempos de los fenómenos en los miocardiocitos isquémicos (tabla 12.4)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Reducción del ATP: segundos · pérdida de contractilidad: &lt;2 min · ATP al 50%: 10 min · ATP al 10%: 40 min · lesión celular irreversible: 20-40 min · lesión microvascular: después</p><p class="meta"><span class="cite">diapo 35</span></p></div></details>
+<details class="item" id="a111"><summary><span class="num">111</span><span class="q">¿Cuáles son las complicaciones mecánicas y estructurales del infarto de miocardio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Disfunción contractil · disfunción de músculos papilares · infarto de ventrículo derecho con insuficiencia cardíaca derecha · rotura de miocardio (3 a 7 días) · dilatación de cavidades · trombo mural · aneurisma ventricular</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a112"><summary><span class="num">112</span><span class="q">¿En qué momento se produce la rotura de miocardio tras el infarto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">3 a 7 días</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a113"><summary><span class="num">113</span><span class="q">¿Cuándo aparece habitualmente la cardiopatía isquémica crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Después del infarto, por descompensación funcional del miocardio no infartado hipertrofiado; casi el 50% de los receptores de trasplante cardíaco</p><p class="meta"><span class="cite">diapo 47</span></p></div></details>
+</section>
+<section data-items id="s16-c2_13_leucocitos_ganglios_bazo_y_timo">
+<h2>C2 13 · Leucocitos, ganglios, bazo y timo</h2>
+<details class="item" id="a114"><summary><span class="num">114</span><span class="q">¿Qué son los inmunoblastos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Linfocitos T activados de 3 a 4 veces el tamaño de los linfocitos en reposo, con núcleos redondeados, cromatina abierta y nucléolos prominentes</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="a115"><summary><span class="num">115</span><span class="q">¿Qué es la leucemia linfoblástica aguda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El cáncer más frecuente en niños; 85% son LLA-B; las LLA-T son más frecuentes en adolescentes masculinos</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a116"><summary><span class="num">116</span><span class="q">¿Qué hallazgo del mediastino es típico de la LLA-T?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masas tímicas, en 50-70% de los casos</p><p class="meta"><span class="cite">diapo 23</span></p></div></details>
+<details class="item" id="a117"><summary><span class="num">117</span><span class="q">¿Cómo se ve la afectación medular del linfoma folicular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Agregados linfoideos paratrabeculares, en el 85% de los casos</p><p class="meta"><span class="cite">diapo 32</span></p></div></details>
+<details class="item" id="a118"><summary><span class="num">118</span><span class="q">¿Cuáles son los reordenamientos del linfoma B difuso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">BCL6 (30%) · BCL2 (10%) · MYC (5%)</p><p class="meta"><span class="cite">diapo 20</span></p></div></details>
+<details class="item" id="a119"><summary><span class="num">119</span><span class="q">¿Cómo es la morfología del linfoma B difuso de células grandes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células grandes (4-5 veces un linfocito pequeño) con núcleo vesicular por cromatina marginada hacia la membrana, 2-3 nucléolos adyacentes a la membrana o uno central, y citoplasma moderadamente abundante; crecimiento difuso</p><p class="meta"><span class="cite">diapo 38</span></p></div></details>
+<details class="item" id="a120"><summary><span class="num">120</span><span class="q">¿Qué datos destacan de la tricoleucemia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neoplasia rara de linfocitos B · 2% de todas las leucemias · hombres:mujeres 5:1 · edad mediana 55 años</p><p class="meta"><span class="cite">diapo 47</span></p></div></details>
+<details class="item" id="a121"><summary><span class="num">121</span><span class="q">¿Qué porcentaje de las muertes por neoplasias linfoides corresponden a neoplasias de células plasmáticas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">15%</p><p class="meta"><span class="cite">diapo 57</span></p></div></details>
+<details class="item" id="a122"><summary><span class="num">122</span><span class="q">¿Cómo se ven las lesiones óseas del mieloma en radiografía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Defectos en sacabocados, normalmente de 1-4 cm de diámetro</p><p class="meta"><span class="cite">diapo 60</span></p></div></details>
+<details class="item" id="a123"><summary><span class="num">123</span><span class="q">¿Qué porcentaje de blastos diagnostica leucemia mieloide aguda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Al menos 20% de blastos mieloides en la médula ósea</p><p class="meta"><span class="cite">diapo 80</span></p></div></details>
+<details class="item" id="a124"><summary><span class="num">124</span><span class="q">¿Cómo evoluciona la policitemia vera?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">A una fase de gasto con fibrosis medular extensa y hematopoyesis extramedular; transformación a LMA en el 1% de los pacientes</p><p class="meta"><span class="cite">diapo 91</span></p></div></details>
+<details class="item" id="a125"><summary><span class="num">125</span><span class="q">¿Cómo se ve la sangre periférica en la leucemia mieloide crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Numerosos neutrófilos maduros con algunos metamielocitos y mielocitos; el bazo alcanza 2.630 g (normal 150-200 g) con pulpa roja expandida por hematopoyesis neoplásica</p><p class="meta"><span class="cite">diapo 89-90</span></p></div></details>
+<details class="item" id="a126"><summary><span class="num">126</span><span class="q">¿Cómo es el bazo en la fase de gasto de la policitemia vera?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esplenomegalia masiva (3.020 g; normal 150-200 g), principalmente por hematopoyesis extramedular en el contexto de mielofibrosis medular avanzada</p><p class="meta"><span class="cite">diapo 92</span></p></div></details>
+</section>
+<section data-items id="s17-c2_14_eritrocitos_y_trastornos_hemorragicos">
+<h2>C2 14 · Eritrocitos y trastornos hemorrágicos</h2>
+<details class="item" id="a127"><summary><span class="num">127</span><span class="q">¿Cuáles son las características comunes a todas las anemias hemolíticas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Acortamiento de la vida de los eritrocitos bajo los 120 días · elevación de eritropoyetina e incremento compensador de la eritropoyesis · acumulación de productos de degradación de la hemoglobina</p><p class="meta"><span class="cite">diapo 5</span></p></div></details>
+<details class="item" id="a128"><summary><span class="num">128</span><span class="q">¿En qué porcentaje de adultos con esferocitosis hay colelitiasis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">40-50%</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="a129"><summary><span class="num">129</span><span class="q">¿Qué peso tiene la esplenomegalia de la esferocitosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Moderada, 500-1.000 g, por congestión de los cordones de Billroth y aumento de fagocitos</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+</section>
+<section data-items id="s18-c2_15_pulmon">
+<h2>C2 15 · Pulmón</h2>
+<details class="item" id="a130"><summary><span class="num">130</span><span class="q">¿Cómo se define clínicamente la bronquitis crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tos persistente con expectoración durante al menos 3 meses, al menos durante 2 años consecutivos, en ausencia de otra causa identificable</p><p class="meta"><span class="cite">diapo 22</span></p></div></details>
+<details class="item" id="a131"><summary><span class="num">131</span><span class="q">¿Con qué se desarrollan las bronquiectasias?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Afecciones congénitas o hereditarias que predisponen a infecciones crónicas · neumonía necrosante grave · obstrucción bronquial · trastornos inmunitarios · 50% son idiopáticas</p><p class="meta"><span class="cite">diapo 32</span></p></div></details>
+<details class="item" id="a132"><summary><span class="num">132</span><span class="q">¿Cómo afecta a los pulmones la bronquiectasia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lóbulos inferiores bilateralmente, en vías respiratorias de trayecto vertical; bronquios dilatados hasta 4 veces su tamaño, seguibles hasta la pleura, llenos de secreciones mucopurulentas</p><p class="meta"><span class="cite">diapo 33</span></p></div></details>
+<details class="item" id="a133"><summary><span class="num">133</span><span class="q">¿Qué bacterias se cultivan con mayor frecuencia en el esputo de bronquiectasias?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Haemophilus influenzae en alrededor de la mitad · Pseudomonas aeruginosa en 12-30%</p><p class="meta"><span class="cite">diapo 34</span></p></div></details>
+<details class="item" id="a134"><summary><span class="num">134</span><span class="q">¿Qué es la fibrosis masiva progresiva?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cicatrices intensamente ennegrecidas de 1 cm o mayores, de colágeno denso y pigmento, con centro necrótico por isquemia, sobre neumoconiosis de base simple</p><p class="meta"><span class="cite">diapo 54</span></p></div></details>
+<details class="item" id="a135"><summary><span class="num">135</span><span class="q">¿Qué son los cuerpos de Schaumann y los cuerpos asteroides?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cuerpos de Schaumann: concreciones laminadas de calcio y proteínas en las células gigantes, en ~60% de los granulomas; cuerpos asteroides: inclusiones estrelladas; ninguno es patognomónico</p><p class="meta"><span class="cite">diapo 68</span></p></div></details>
+<details class="item" id="a136"><summary><span class="num">136</span><span class="q">¿Qué porcentaje de casos de sarcoidosis afecta al pulmón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">90%</p><p class="meta"><span class="cite">diapo 72</span></p></div></details>
+<details class="item" id="a137"><summary><span class="num">137</span><span class="q">¿Cómo se afecta el pulmón en la sarcoidosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Macroscópicamente consolidaciones no cavitadas y no necrosantes de 1-2 cm por coalescencia de granulomas, distribuidas siguiendo los linfáticos de bronquios y vasos; los granulomas de la submucosa bronquial dan alto rendimiento a la biopsia broncoscópica</p><p class="meta"><span class="cite">diapo 69</span></p></div></details>
+<details class="item" id="a138"><summary><span class="num">138</span><span class="q">¿Qué órganos se afectan en la sarcoidosis fuera del pulmón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Ganglios hiliares y mediastínicos (casi todos los casos, a veces calcificados) · amígdalas en 25-33% · bazo en 75%, con esplenomegalia franca solo en 20% · hígado algo menos frecuente</p><p class="meta"><span class="cite">diapo 70</span></p></div></details>
+<details class="item" id="a139"><summary><span class="num">139</span><span class="q">¿Cuáles son las formas de proteinosis alveolar pulmonar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Autoinmunitaria (90%) · secundaria · hereditaria</p><p class="meta"><span class="cite">diapo 80</span></p></div></details>
+<details class="item" id="a140"><summary><span class="num">140</span><span class="q">¿Qué porcentaje de los émbolos causa un infarto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aproximadamente 10%</p><p class="meta"><span class="cite">diapo 84</span></p></div></details>
+<details class="item" id="a141"><summary><span class="num">141</span><span class="q">¿Cómo es el infarto pulmonar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Clásicamente hemorrágico, rojo-azulado, en cuña con el vértice hacia el hilio; ~75% afectan los lóbulos inferiores y en más del 50% son múltiples</p><p class="meta"><span class="cite">diapo 84</span></p></div></details>
+<details class="item" id="a142"><summary><span class="num">142</span><span class="q">¿Qué proporción de émbolos es silente y qué proporción es mortal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">60-80% son clínicamente silentes; una minoría (5%) causa corazón pulmonar agudo, shock o muerte, normalmente por émbolos grandes en silla de montar</p><p class="meta"><span class="cite">diapo 87</span></p></div></details>
+<details class="item" id="a143"><summary><span class="num">143</span><span class="q">¿Qué se denomina hoy adenocarcinoma in situ pulmonar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumores de 3 cm o menos con crecimiento puro lepidico sobre estructuras preexistentes, sin invasión del estroma</p><p class="meta"><span class="cite">diapo 127</span></p></div></details>
+<details class="item" id="a144"><summary><span class="num">144</span><span class="q">¿Cuáles son los tipos de mesotelioma maligno?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Epitelioide (60-80%) · sarcomatoide (10-20%) · bifásico (10-15%)</p><p class="meta"><span class="cite">diapo 138</span></p></div></details>
+</section>
+<section data-items id="s19-c2_16_cabeza_y_cuello">
+<h2>C2 16 · Cabeza y cuello</h2>
+<details class="item" id="a145"><summary><span class="num">145</span><span class="q">¿Qué superlativo tiene la candidiasis oral?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Es la infección por hongos de la cavidad oral más frecuente; Candida albicans es flora normal en el 50% de la población</p><p class="meta"><span class="cite">diapo 7</span></p></div></details>
+<details class="item" id="a146"><summary><span class="num">146</span><span class="q">¿Qué proporción de las eritroplasias muestran displasia grave?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aproximadamente el 90%: displasia grave, carcinoma in situ o carcinoma mínimamente invasivo</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="a147"><summary><span class="num">147</span><span class="q">¿Qué proporción de los tumores malignos de cabeza y cuello son carcinoma epidermoide?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aproximadamente el 95%; el resto son principalmente adenocarcinomas de glándulas salivales</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="a148"><summary><span class="num">148</span><span class="q">¿Qué proporción de los CE de la orofaringe se asocian al VPH?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hasta el 80%, con variantes oncogénicas del virus papiloma humano (en particular VPH-16)</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="a149"><summary><span class="num">149</span><span class="q">¿Cómo es el neuroblastoma olfativo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Distribución bimodal entre 15 y 50 años; neoplasia de células redondas pequeñas azules; IHQ positiva para enolasa neuronal específica, sinaptofisina, CD56 y cromogranina</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="a150"><summary><span class="num">150</span><span class="q">¿Qué es el carcinoma de la línea media NUT?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumor poco frecuente de la nasofaringe, la glándula salival u otras estructuras de la línea media del tórax o el abdomen; se confunde con carcinoma escamoso y la mayoría sobrevive menos de 1 año</p><p class="meta"><span class="cite">diapo 33</span></p></div></details>
+<details class="item" id="a151"><summary><span class="num">151</span><span class="q">¿Cómo es el tumor del cuerpo carotídeo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Paraganglioma parasimpático que rara vez supera los 6 cm y se origina cerca de la bifurcación de la carótida común; nidos de células principales (zellballen) rodeados por finos tabiques vasculares</p><p class="meta"><span class="cite">diapo 49</span></p></div></details>
+<details class="item" id="a152"><summary><span class="num">152</span><span class="q">¿Qué porcentaje de los paragangliomas extrasuprarrenales ocurre en cabeza y cuello?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">60%</p><p class="meta"><span class="cite">diapo 51</span></p></div></details>
+<details class="item" id="a153"><summary><span class="num">153</span><span class="q">¿Qué superlativo tiene el carcinoma adenoideo quístico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El 50% ocurre en glándulas salivales menores</p><p class="meta"><span class="cite">diapo 65</span></p></div></details>
+</section>
+<section data-items id="s20-c2_17_tubo_digestivo">
+<h2>C2 17 · Tubo digestivo</h2>
+<details class="item" id="a154"><summary><span class="num">154</span><span class="q">¿Cómo se subclasifica el esófago de Barrett?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Segmento largo (≥ 3 cm) o segmento corto (&lt; 3 cm); el corto tiene menor riesgo de displasia o carcinoma</p><p class="meta"><span class="cite">diapo 9</span></p></div></details>
+<details class="item" id="a155"><summary><span class="num">155</span><span class="q">¿Cuáles son las complicaciones de la enfermedad ulcerosa péptica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hemorragia (15-20%, la más frecuente) · perforación (hasta 5%; dos tercios de las muertes) · obstrucción (~2%)</p><p class="meta"><span class="cite">diapo 24</span></p></div></details>
+<details class="item" id="a156"><summary><span class="num">156</span><span class="q">¿Qué marcadores expresa el MALToma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">CD19 y CD20 positivos; CD5 y CD10 negativos; CD43 positivo en ~25% de los casos</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="a157"><summary><span class="num">157</span><span class="q">¿Cuál es el marcador diagnóstico más útil del GIST?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">KIT (CD117), detectable en las células de Cajal y en el 95% de los GIST gástricos</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a158"><summary><span class="num">158</span><span class="q">¿Qué ocurre en el infarto transparietal por obstrucción arterial aguda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Necrosis coagulativa de la muscular propia en 1-4 días, con posible perforación y serositis con exudados purulentos y fibrina</p><p class="meta"><span class="cite">diapo 50</span></p></div></details>
+<details class="item" id="a159"><summary><span class="num">159</span><span class="q">¿Qué produce la Salmonella en el íleon?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Placas de Peyer aumentadas de tamaño en elevaciones en meseta de hasta 8 cm, con úlceras ovaladas orientadas a lo largo del eje del íleon</p><p class="meta"><span class="cite">diapo 58</span></p></div></details>
+<details class="item" id="a160"><summary><span class="num">160</span><span class="q">¿Qué porcentaje de los casos de Crohn tiene granulomas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aproximadamente 35%; son granulomas no necrosantes</p><p class="meta"><span class="cite">diapo 70</span></p></div></details>
+</section>
+<section data-items id="s21-c2_18_higado_y_via_biliar">
+<h2>C2 18 · Hígado y vía biliar</h2>
+<details class="item" id="a161"><summary><span class="num">161</span><span class="q">¿Cómo se define la insuficiencia hepática aguda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hepatopatía aguda asociada a encefalopatía y coagulopatía que ocurre en las 26 semanas posteriores a la lesión hepática inicial, en ausencia de una hepatopatía preexistente</p><p class="meta"><span class="cite">diapo 2</span></p></div></details>
+<details class="item" id="a162"><summary><span class="num">162</span><span class="q">¿Cómo se ve macroscópicamente el hígado en la necrosis masiva?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pequeño (~700 g), teñido de bilis, blando y congestivo</p><p class="meta"><span class="cite">diapo 4</span></p></div></details>
+<details class="item" id="a163"><summary><span class="num">163</span><span class="q">¿Cómo se transmite la hepatitis A y qué características tiene?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Vía fecal-oral; ARN monocatenario; incubación 2-6 semanas; nunca produce hepatopatía crónica; diagnóstico con anticuerpos IgM séricos</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a164"><summary><span class="num">164</span><span class="q">¿Cómo se transmite la hepatitis B y qué características tiene?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Parenteral, contacto sexual y perinatal; ADN parcialmente circular; incubación 2-26 semanas; crónica en 5-10%; diagnóstico con HBsAg, anticuerpos anti-HBcAg o PCR para ADN</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a165"><summary><span class="num">165</span><span class="q">¿Cómo se transmite la hepatitis C y qué características tiene?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Parenteral (y consumo de cocaína intranasal); ARN monocatenario; incubación 4-26 semanas; diagnóstico con ELISA para anticuerpos y PCR para ARN</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a166"><summary><span class="num">166</span><span class="q">¿Qué es el virus de la hepatitis D?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">ARN monocatenario defectuoso, de transmisión parenteral; crónica en 10% de la coinfección y 90-100% en la superinfección con VHB</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a167"><summary><span class="num">167</span><span class="q">¿Qué particularidad tiene la hepatitis E?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Vía fecal-oral; ARN monocatenario; incubación 4-5 semanas; produce hepatitis crónica solamente en huéspedes inmunodeprimidos</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a168"><summary><span class="num">168</span><span class="q">¿Cómo se define la hepatitis autoinmunitaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hepatitis crónica y progresiva asociada a predisposición genética, autoanticuerpos y respuesta terapéutica a la inmunodepresión; predomina en mujeres (78%)</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a169"><summary><span class="num">169</span><span class="q">¿Qué se requiere para el diagnóstico histológico de EHNA?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esteatosis (≥ 5% de los hepatocitos) · inflamación lobulillar · hepatocitos balonizados</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="a170"><summary><span class="num">170</span><span class="q">¿Cómo es la cirrosis alcohólica «quemada»?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Micronodular (nódulos ~3 mm), con pequeños nódulos atrapados en tejido fibroso azul (tricrómico) y sin grasa residual; puede dar tinte verdoso por colestasis</p><p class="meta"><span class="cite">diapo 37</span></p></div></details>
+<details class="item" id="a171"><summary><span class="num">171</span><span class="q">¿Qué porcentaje de las cirrosis criptógenas se deben a EHNA?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Más del 90% ("EHNA quemada")</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="a172"><summary><span class="num">172</span><span class="q">¿Cuándo se desarrolla la cirrosis en la atresia biliar si no se corrige?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre los 3 y los 6 meses de edad</p><p class="meta"><span class="cite">diapo 65</span></p></div></details>
+<details class="item" id="a173"><summary><span class="num">173</span><span class="q">¿Cuándo debe evaluarse la colestasis neonatal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Ictericia después de 14 a 21 días del nacimiento (la ictericia fisiológica remite a las 2 semanas)</p><p class="meta"><span class="cite">diapo 63</span></p></div></details>
+<details class="item" id="a174"><summary><span class="num">174</span><span class="q">¿Qué es la atresia biliar extrahepática?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Obstrucción total o parcial del árbol biliar extrahepático en los primeros 3 meses de vida; representa un tercio de los casos de colestasis neonatal y 50-60% de los niños remitidos para trasplante de hígado</p><p class="meta"><span class="cite">diapo 64</span></p></div></details>
+<details class="item" id="a175"><summary><span class="num">175</span><span class="q">¿Cómo es la colangitis biliar primaria en tabla?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Edad media 50 años · 90% femenino · 95% AMA-positivos · asociada a síndrome de Sjögren (70%), enfermedad tiroidea y esclerodermia · radiología normal</p><p class="meta"><span class="cite">diapo 70</span></p></div></details>
+<details class="item" id="a176"><summary><span class="num">176</span><span class="q">¿Cómo es la colangitis esclerosante primaria en tabla?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Edad media 30 años · 70% masculino · 65% ANCA-positivos · asociada a enfermedad inflamatoria intestinal (70%) · radiología con estenosis y piedras en grandes conductos</p><p class="meta"><span class="cite">diapo 70</span></p></div></details>
+<details class="item" id="a177"><summary><span class="num">177</span><span class="q">¿Cómo se reconoce la hiperplasia nodular focal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cicatriz estrellada central (hasta en 80%), tabiques fibrosos radiados con arterias de paredes gruesas, reacción ductulillar sin conductos biliares interlobulillares; IHQ con glutamina sintetasa en "patrón similar a un mapa"</p><p class="meta"><span class="cite">diapo 93</span></p></div></details>
+<details class="item" id="a178"><summary><span class="num">178</span><span class="q">¿Qué proporción de los carcinomas hepatocelulares ocurren en hígados no cirróticos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre 15 y 20%</p><p class="meta"><span class="cite">diapo 100</span></p></div></details>
+<details class="item" id="a179"><summary><span class="num">179</span><span class="q">¿Qué son los tumores de Klatskin?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adenocarcinomas perihiliares en la unión de los conductos hepáticos derecho e izquierdo; representan el 60-70% de los adenocarcinomas biliares extrahepáticos</p><p class="meta"><span class="cite">diapo 105</span></p></div></details>
+<details class="item" id="a180"><summary><span class="num">180</span><span class="q">¿Cuál es el factor de riesgo más importante del carcinoma de vesícula biliar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Los cálculos biliares, presentes en el 95% de los casos</p><p class="meta"><span class="cite">diapo 112</span></p></div></details>
+</section>
+<section data-items id="s22-c2_19_pancreas">
+<h2>C2 19 · Páncreas</h2>
+<details class="item" id="a181"><summary><span class="num">181</span><span class="q">¿Qué porcentaje de los quistes pancreáticos son neoplásicos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">5-15%</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a182"><summary><span class="num">182</span><span class="q">¿Qué porcentaje de las neoplasias pancreáticas son quísticas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Menos del 5%</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+<details class="item" id="a183"><summary><span class="num">183</span><span class="q">¿Cómo se distribuye el carcinoma pancreático por localización?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cabeza 60% · cuerpo 15% · cola 5% · todo el páncreas 20%</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a184"><summary><span class="num">184</span><span class="q">¿Qué consecuencia produce el carcinoma de la cabeza del páncreas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Obstrucción del colédoco distal con dilatación del árbol biliar, en ~50% de los pacientes</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+<details class="item" id="a185"><summary><span class="num">185</span><span class="q">¿A quién afecta el pancreatoblastoma y qué lo caracteriza?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Niños de 1 a 15 años; islotes escamosos mezclados con células acinares</p><p class="meta"><span class="cite">diapo 24</span></p></div></details>
+</section>
+<section data-items id="s23-c2_20_rinon">
+<h2>C2 20 · Riñón</h2>
+<details class="item" id="a186"><summary><span class="num">186</span><span class="q">¿Cuál es la definición de síndrome nefrótico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Proteinuria &gt; 3,5 g/día, hipoalbuminemia, hiperlipidemia y lipiduria</p><p class="meta"><span class="cite">diapo 5</span></p></div></details>
+<details class="item" id="a187"><summary><span class="num">187</span><span class="q">¿Cuál es el aspecto macroscópico de la nefroesclerosis benigna?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Superficie cortical granular fina homogénea "como cuero áspero", riñones de 110 a 130 g</p><p class="meta"><span class="cite">diapo 33</span></p></div></details>
+<details class="item" id="a188"><summary><span class="num">188</span><span class="q">¿Cuál es la herencia y la evolución de la nefropatía poliquística del adulto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Autosómica dominante; insuficiencia renal crónica a partir de los 40-60 años</p><p class="meta"><span class="cite">diapo 39</span></p></div></details>
+<details class="item" id="a189"><summary><span class="num">189</span><span class="q">¿Cómo son los riñones en la nefropatía poliquística del adulto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aumentados de tamaño hasta 4 kg por riñón, con superficie formada solo por quistes de 3-4 cm, sin parénquima visible</p><p class="meta"><span class="cite">diapo 41</span></p></div></details>
+<details class="item" id="a190"><summary><span class="num">190</span><span class="q">¿Qué aspecto alcanza el riñón en la hidronefrosis avanzada?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Estructura quística de paredes finas de 15-20 cm, con obliteración total de las pirámides y corteza adelgazada</p><p class="meta"><span class="cite">diapo 47</span></p></div></details>
+<details class="item" id="a191"><summary><span class="num">191</span><span class="q">¿Cuál es la prevalencia y edad máxima de inicio de la urolitiasis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">5-10% de las personas en EE. UU.; afecta más a hombres; edad máxima entre los 20 y los 30 años</p><p class="meta"><span class="cite">diapo 49</span></p></div></details>
+<details class="item" id="a192"><summary><span class="num">192</span><span class="q">¿Dónde se forman los cálculos y qué son los coraliformes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Interior de los cálices, la pelvis renal y la vejiga; unilaterales en el 80%; los coraliformes son estructuras ramificadas que toman el molde de la pelvis y los cálices</p><p class="meta"><span class="cite">diapo 51</span></p></div></details>
+</section>
+<section data-items id="s24-c2_21_vias_urinarias_y_genital_masculino">
+<h2>C2 21 · Vías urinarias y genital masculino</h2>
+<details class="item" id="a193"><summary><span class="num">193</span><span class="q">¿Cuál es el aspecto cistoscópico de la malacoplaquia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Placas mucosas ligeramente sobreelevadas de color amarillo suave, de 3 a 4 cm de diámetro</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+<details class="item" id="a194"><summary><span class="num">194</span><span class="q">¿En qué grupo de edad son los tumores de células germinales el tumor maligno más frecuente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hombres caucásicos entre 15 y 45 años</p><p class="meta"><span class="cite">diapo 29</span></p></div></details>
+<details class="item" id="a195"><summary><span class="num">195</span><span class="q">¿Qué porcentaje de seminomas contiene sincitiotrofoblasto y qué marcador eleva?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">15%, con concentraciones séricas de hCG elevadas</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="a196"><summary><span class="num">196</span><span class="q">¿En qué zona surge el adenocarcinoma de próstata y en qué porcentaje?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Zona periférica, clásicamente en localización posterior, palpable al tacto rectal, en el 70% de los casos</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a197"><summary><span class="num">197</span><span class="q">¿Qué es la neoplasia intraepitelial prostática (PIN) y qué conserva?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Ácinos prostáticos grandes, arquitecturalmente benignos, con células atípicas citológicamente idénticas al carcinoma, que conservan capa basal al menos parcial y membrana basal intacta; presente en el 80% de las próstatas con carcinoma</p><p class="meta"><span class="cite">diapo 48</span></p></div></details>
+</section>
+<section data-items id="s25-c2_22_genital_femenino">
+<h2>C2 22 · Genital femenino</h2>
+<details class="item" id="a198"><summary><span class="num">198</span><span class="q">¿Qué carcinomas vulvares están relacionados con VPH de alto riesgo y cuáles no?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Relacionados con VPH: basaloide y verrugoso · no relacionados: epidermoide queratinizante, más frecuente (70% de los casos), en mujeres de más edad (promedio de 75 años)</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+<details class="item" id="a199"><summary><span class="num">199</span><span class="q">¿Cómo se ve el sarcoma botrioideo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa polipoidea redondeada como racimos de uvas, en lactantes y niñas menores de 5 años; rabdomioblastos con núcleos ovales y citoplasma en raqueta de tenis</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+<details class="item" id="a200"><summary><span class="num">200</span><span class="q">¿A qué edades se recomienda la vacuna anti-VPH?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">A todas las niñas y niños de 11 a 12 años</p><p class="meta"><span class="cite">diapo 25</span></p></div></details>
+<details class="item" id="a201"><summary><span class="num">201</span><span class="q">¿Qué caracteriza a la hiperplasia endometrial típica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Incremento de la relación glándulas/estroma, con glándulas de tamaños variados, a veces dilatadas, y estroma interpuesto; rara vez progresa a adenocarcinoma (1-3%)</p><p class="meta"><span class="cite">diapo 35</span></p></div></details>
+<details class="item" id="a202"><summary><span class="num">202</span><span class="q">¿Qué caracteriza a la hiperplasia atípica endometrial?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glándulas adosadas con perfiles complejos y atipia nuclear (cromatina abierta, nucléolos prominentes); carcinoma en la histerectomía hasta en 50%</p><p class="meta"><span class="cite">diapo 36</span></p></div></details>
+<details class="item" id="a203"><summary><span class="num">203</span><span class="q">¿Qué porcentaje de los tumores ováricos es benigno y en qué edades aparecen?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cerca del 80%; benignos en mujeres jóvenes de 20-45 años, malignos de 45-65 años</p><p class="meta"><span class="cite">diapo 48</span></p></div></details>
+<details class="item" id="a204"><summary><span class="num">204</span><span class="q">¿Qué grado de bilateralidad tienen los tumores serosos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">20% de los cistoadenomas serosos benignos · 30% de los borderline serosos · cerca del 66% de los carcinomas serosos</p><p class="meta"><span class="cite">diapo 52</span></p></div></details>
+<details class="item" id="a205"><summary><span class="num">205</span><span class="q">¿Cuánto representan los tumores mucinosos de ovario?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">20-25% de todas las neoplasias ováricas; los carcinomas mucinosos primarios son solo el 3% de los cánceres de ovario</p><p class="meta"><span class="cite">diapo 56</span></p></div></details>
+<details class="item" id="a206"><summary><span class="num">206</span><span class="q">¿Qué son los tumores de células transicionales de ovario?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumores de Brenner: células parecidas al urotelio, suelen ser benignos, ~10% de los tumores epiteliales ováricos, unilaterales en ~90%</p><p class="meta"><span class="cite">diapo 59</span></p></div></details>
+<details class="item" id="a207"><summary><span class="num">207</span><span class="q">¿Cómo se distinguen el tumor de Brenner maligno del carcinoma de células de transición?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Brenner maligno: nidos benignos mezclados con células malignas · carcinoma de transición: más del 50% de epitelio de transición maligno</p><p class="meta"><span class="cite">diapo 60</span></p></div></details>
+<details class="item" id="a208"><summary><span class="num">208</span><span class="q">¿Qué porcentaje representan los tumores de células germinales de ovario?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">15-20% de todos los tumores ováricos</p><p class="meta"><span class="cite">diapo 62</span></p></div></details>
+<details class="item" id="a209"><summary><span class="num">209</span><span class="q">¿Cuándo es bilateral el teratoma benigno y cuánto degenera?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bilateral en 10-15%; el 1% de los quistes dermoides sufre transformación maligna, con más frecuencia a carcinoma epidermoide</p><p class="meta"><span class="cite">diapo 64</span></p></div></details>
+<details class="item" id="a210"><summary><span class="num">210</span><span class="q">¿Cómo se ve el disgerminoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células grandes vesiculosas con citoplasma transparente y núcleos centrales regulares, en láminas separadas por estroma infiltrado por linfocitos; unilateral en 80-90%</p><p class="meta"><span class="cite">diapo 70</span></p></div></details>
+<details class="item" id="a211"><summary><span class="num">211</span><span class="q">¿Qué porcentaje representan los fibromas y tecomas ováricos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cerca del 4% de todos los tumores ováricos</p><p class="meta"><span class="cite">diapo 75</span></p></div></details>
+<details class="item" id="a212"><summary><span class="num">212</span><span class="q">¿Cuál es el sitio más frecuente del embarazo ectópico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La porción extrauterina de la trompa de Falopio, cerca del 90% de los casos</p><p class="meta"><span class="cite">diapo 82</span></p></div></details>
+<details class="item" id="a213"><summary><span class="num">213</span><span class="q">¿Cómo se distribuyen los tumores serosos y mucinosos por categoría?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Serosos: benigno 60%, borderline 15%, maligno 25% · mucinosos: benigno 80%, borderline 10%, maligno 10% · teratoma: benigno 96%, maligno 4%</p><p class="meta"><span class="cite">diapo 49</span></p></div></details>
+</section>
+<section data-items id="s26-c2_23_mama">
+<h2>C2 23 · Mama</h2>
+<details class="item" id="a214"><summary><span class="num">214</span><span class="q">¿Qué porcentaje de carcinomas de mama invasivos no es visible en mamografía bidimensional ordinaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">10%</p><p class="meta"><span class="cite">diapo 4</span></p></div></details>
+<details class="item" id="a215"><summary><span class="num">215</span><span class="q">¿Qué manifestación produce el papiloma de grandes conductos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Secreción a través del pezón, a menudo hemorrágica por torsión del eje con infarto; en más del 80% de los casos</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="a216"><summary><span class="num">216</span><span class="q">¿Cómo se distingue la hiperplasia lobulillar atípica del CLIS?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células idénticas al CLIS, pero no llenan ni distienden más del 50% de los ácinos del lobulillo</p><p class="meta"><span class="cite">diapo 20</span></p></div></details>
+<details class="item" id="a217"><summary><span class="num">217</span><span class="q">¿Cuál es el riesgo relativo de carcinoma según la lesión epitelial de la mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">No proliferativos 1,0 (~3%) · proliferativa sin atipia 1,5-2 (~5-7%) · proliferativa con atipia 4-5 (~13-17%) · carcinoma in situ 8-10 (~25-30%)</p><p class="meta"><span class="cite">diapo 22</span></p></div></details>
+<details class="item" id="a218"><summary><span class="num">218</span><span class="q">¿Cuál es la vía más frecuente de aparición del cáncer de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La de los carcinomas luminales positivos para RE (50-65% de los cánceres)</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+<details class="item" id="a219"><summary><span class="num">219</span><span class="q">¿Qué frecuencia tiene la enfermedad de Paget del pezón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">1-4% de los cánceres de mama</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="a220"><summary><span class="num">220</span><span class="q">¿Cómo se manifiesta el carcinoma infiltrante NST sin tamizaje mamográfico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa de al menos 2-3 cm, radiodensa, irregular y dura por reacción desmoplásica; al cortar produce un sonido chirriante característico</p><p class="meta"><span class="cite">diapo 37</span></p></div></details>
+<details class="item" id="a221"><summary><span class="num">221</span><span class="q">¿Qué porcentaje de la incidencia del cáncer de mama masculino representa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Solo 1% de la de las mujeres</p><p class="meta"><span class="cite">diapo 51</span></p></div></details>
+<details class="item" id="a222"><summary><span class="num">222</span><span class="q">¿Qué tipo molecular predomina en el cáncer de mama masculino?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Luminal, más del 90%</p><p class="meta"><span class="cite">diapo 51</span></p></div></details>
+</section>
+<section data-items id="s27-c2_24_sistema_endocrino">
+<h2>C2 24 · Sistema endocrino</h2>
+<details class="item" id="a223"><summary><span class="num">223</span><span class="q">¿Qué son los adenomas agresivos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adenomas sin cápsula que infiltran seno cavernoso, duramadre y cerebro; hasta en el 30% de los pacientes</p><p class="meta"><span class="cite">diapo 4</span></p></div></details>
+<details class="item" id="a224"><summary><span class="num">224</span><span class="q">¿Cuándo aparece la hipofunción de la hipófisis anterior?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cuando se pierde o está ausente alrededor del 75% del parénquima</p><p class="meta"><span class="cite">diapo 8</span></p></div></details>
+<details class="item" id="a225"><summary><span class="num">225</span><span class="q">¿Cuáles son las causas de tirotóxicosis asociadas a hiperfunción de la glándula?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hiperplasia difusa por enfermedad de Graves (~85%) · bocio hiperfuncional · adenoma tiroideo hiperfuncional</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="a226"><summary><span class="num">226</span><span class="q">¿En cuánto remite el hipertiroidismo de la tiroiditis de De Quervain?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">2-6 semanas, incluso sin tratamiento</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+<details class="item" id="a227"><summary><span class="num">227</span><span class="q">¿Cuáles son los carcinomas tiroideos y su frecuencia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Papilar (80-85%) · folicular (10-15%) · poco diferenciado y anaplásico (5% acumulados) · medular (5%)</p><p class="meta"><span class="cite">diapo 33</span></p></div></details>
+<details class="item" id="a228"><summary><span class="num">228</span><span class="q">¿Qué es el microcarcinoma papilar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Carcinoma papilar convencional de tamaño inferior a 1 cm</p><p class="meta"><span class="cite">diapo 34</span></p></div></details>
+<details class="item" id="a229"><summary><span class="num">229</span><span class="q">¿En qué zonas es más frecuente el carcinoma folicular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En zonas con deficiencia dietética de yodo, donde suponen el 25-40% de los cánceres tiroideos</p><p class="meta"><span class="cite">diapo 38</span></p></div></details>
+<details class="item" id="a230"><summary><span class="num">230</span><span class="q">¿Qué mortabilidad tienen los carcinomas tiroideos poco diferenciados y anaplásicos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Menos del 5% de los tumores tiroideos, pero mortalidad próxima al 100% en los anaplásicos</p><p class="meta"><span class="cite">diapo 43</span></p></div></details>
+<details class="item" id="a231"><summary><span class="num">231</span><span class="q">¿Qué es el carcinoma medular de tiroides?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neoplasia neuroendocrina derivada de las células parafoliculares (células C); secreta calcitonina; ~5% de las neoplasias tiroideas</p><p class="meta"><span class="cite">diapo 45</span></p></div></details>
+<details class="item" id="a232"><summary><span class="num">232</span><span class="q">¿Qué frecuencia tienen las lesiones paratiroideas que producen hiperfunción?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adenoma 85-95% · hiperplasia primaria 5-10% · carcinoma paratiroideo 1%</p><p class="meta"><span class="cite">diapo 49</span></p></div></details>
+<details class="item" id="a233"><summary><span class="num">233</span><span class="q">¿Qué es la diabetes tipo 1?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Enfermedad autoinmunitaria con destrucción de las células pancreáticas y deficiencia absoluta de insulina; 5-10% de las diabetes; subtipo más frecuente en menores de 20 años</p><p class="meta"><span class="cite">diapo 53</span></p></div></details>
+<details class="item" id="a234"><summary><span class="num">234</span><span class="q">¿Qué es la diabetes tipo 2?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Resistencia periférica a la insulina más respuesta secretora inadecuada de las células pancreáticas ("deficiencia relativa"); 90-95% de los diabéticos; mayoría con sobrepeso</p><p class="meta"><span class="cite">diapo 53</span></p></div></details>
+<details class="item" id="a235"><summary><span class="num">235</span><span class="q">¿Qué porcentaje de los insulinomas son carcinomas verdaderos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Solo ~10%, diagnosticados por invasión local y metástasis</p><p class="meta"><span class="cite">diapo 58</span></p></div></details>
+<details class="item" id="a236"><summary><span class="num">236</span><span class="q">¿Qué proporción de gastrinomas es maligna y cuál se asocia a MEN-1?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Más de la mitad invasivos o metastatizados al diagnóstico; ~25% asociados a MEN-1</p><p class="meta"><span class="cite">diapo 61</span></p></div></details>
+<details class="item" id="a237"><summary><span class="num">237</span><span class="q">¿Qué pigmento contiene la hiperplasia corticosuprarrenal micronodular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lipofuscina (nódulos oscuros de 1 a 3 mm)</p><p class="meta"><span class="cite">diapo 65</span></p></div></details>
+<details class="item" id="a238"><summary><span class="num">238</span><span class="q">¿Qué porcentaje de corteza debe estar comprometido para la insuficiencia clínica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Al menos el 90% de la corteza suprarrenal</p><p class="meta"><span class="cite">diapo 75</span></p></div></details>
+</section>
+<section data-items id="s28-c2_25_piel">
+<h2>C2 25 · Piel</h2>
+<details class="item" id="a239"><summary><span class="num">239</span><span class="q">¿Qué es la urticaria pigmentaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Forma cutánea de la mastocitosis que afecta sobre todo a niños y supone más del 50% de todos los casos</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+</section>
+<section data-items id="s29-c2_26_huesos_articulaciones_y_tejidos_blandos">
+<h2>C2 26 · Huesos, articulaciones y tejidos blandos</h2>
+<details class="item" id="a240"><summary><span class="num">240</span><span class="q">¿Cómo es el osteocondroma macroscópicamente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sésil o pediculado, de 1 a 20 cm</p><p class="meta"><span class="cite">diapo 9</span></p></div></details>
+<details class="item" id="a241"><summary><span class="num">241</span><span class="q">¿Qué es el encondroma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nódulo bien delimitado de menos de 3 cm, compuesto por cartílago hialino con condrocitos benignos</p><p class="meta"><span class="cite">diapo 11</span></p></div></details>
+<details class="item" id="a242"><summary><span class="num">242</span><span class="q">¿Qué caracteriza a la displasia fibrosa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lesión lítica intramedular con trabéculas curvilíneas de tejido óseo sin reborde osteoblástico prominente en fondo fibroblástico; ~20% con nódulos de cartílago</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+<details class="item" id="a243"><summary><span class="num">243</span><span class="q">¿Qué caracteriza a la fascitis nodular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lesión de menos de 3 cm con fibroblastos y miofibroblastos hinchados inmaduros, mitosis frecuentes sin formas atípicas y distribución zonal</p><p class="meta"><span class="cite">diapo 34</span></p></div></details>
+</section>
+</section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Banco construido desde las presentaciones del profesor. Las citas remiten a la diapositiva o a la página de los apuntes.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+
+(function(){
+  const items = Array.from(document.querySelectorAll('details.item'));
+  if (!items.length) return;
+  const total = items.length;
+  const count = document.getElementById('count');
+  const fill = document.getElementById('barFill');
+  const search = document.getElementById('search');
+  const sections = Array.from(document.querySelectorAll('main section[data-items]'));
+
+  function abiertos(){ return items.filter(d => d.open).length; }
+  function pintar(){
+    const n = abiertos();
+    if (count) count.textContent = n + ' de ' + total + ' respuestas';
+    if (fill) fill.style.width = (100 * n / total) + '%';
+  }
+  items.forEach(d => d.addEventListener('toggle', pintar));
+  pintar();
+
+  document.querySelectorAll('[data-abrir]').forEach(b => b.addEventListener('click', () => {
+    items.forEach(d => { if (d.hidden !== true) d.open = b.dataset.abrir === '1'; });
+    pintar();
+  }));
+
+  if (search) search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    let visibles = 0;
+    items.forEach(d => {
+      const txt = d.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const ok = !q || txt.includes(q);
+      d.hidden = !ok;
+      if (ok) visibles++;
+    });
+    sections.forEach(s => {
+      const hay = Array.from(s.querySelectorAll('details.item')).some(d => !d.hidden);
+      s.hidden = !hay && !!q;
+    });
+    if (count) count.textContent = visibles + ' de ' + total + ' a la vista';
+  });
+})();
+</script>
+</body>
+</html>

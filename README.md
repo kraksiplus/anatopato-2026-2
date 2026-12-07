@@ -10,6 +10,7 @@ Publicado en https://kraksiplus.github.io/anatopato-2026-2/
 |---|---|
 | [Certamen 1](c1/index.html) | 10 capítulos del Robbins con citas por página, el Manual integrado y un atlas visual de 30 figuras |
 | [Certamen 2](c2/index.html) | 16 capítulos del Robbins, con cita de la página impresa |
+| [Examen final](final/index.html) | Banco de 2.260 preguntas de las clases, por tema, con anexos y un simulacro de 150 |
 
 Cada guía es un HTML autocontenido: funciona sin internet, guarda el tema claro u oscuro y se imprime o exporta a PDF desde el navegador.
 
@@ -38,6 +39,7 @@ index.html          Portada de los dos certámenes
 creditos.html       Fuente y titularidad de cada figura
 c1/                 Certamen 1: índice, manual y 10 capítulos
 c2/                 Certamen 2: índice y 16 capítulos
+final/              Examen final: índice, 29 temas, 5 anexos, simulacro
 assets/fig/         Figuras recortadas en WebP
 _build/             Plantilla, estilos, manifiesto, generador y metadatos de figuras
 ```
@@ -46,8 +48,14 @@ Para regenerar el HTML:
 
 ```bash
 python3 _build/build.py
+python3 _build/build_repaso.py
+python3 _build/build_final.py
 python3 _build/qa.py
 ```
+
+El banco del examen final se genera desde `../Anatopato/Examen_Final/`. Cada tema es un
+HTML autocontenido: las preguntas se abren al tocarlas, hay búsqueda por tema y el
+progreso se cuenta en la barra superior.
 
 El generador lee los resúmenes Markdown desde `../Anatopato/`, fuera de este repositorio. El repositorio publicado solo contiene el HTML final y las figuras seleccionadas.
 

@@ -1,0 +1,854 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>26 · Huesos, articulaciones y tejidos blandos · Examen final</title>
+<meta name="description" content="58 preguntas: Clasificación · Osteoma osteoide y osteoblastoma · Osteosarcoma · Osteocondroma y condroma…">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="26 · Huesos, articulaciones y tejidos blandos · Examen final">
+<meta property="og:description" content="58 preguntas: Clasificación · Osteoma osteoide y osteoblastoma · Osteosarcoma · Osteocondroma y condroma…">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.wrap-links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.2rem;
+  padding:.8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.toolbar input[type=search]{flex:1;min-width:12rem;font:inherit;padding:.5rem .7rem;
+  border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.toolbar .count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{height:6px;flex-basis:100%;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar > span{display:block;height:100%;width:0;background:var(--brand-2);transition:width .2s}
+.item{border:1px solid var(--line);border-top:0;background:var(--surface)}
+.item:first-of-type{border-top:1px solid var(--line);border-radius:10px 10px 0 0}
+.item:last-of-type{border-radius:0 0 10px 10px}
+.item summary{display:flex;gap:.7rem;align-items:baseline;padding:.7rem .9rem;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary:hover{background:var(--surface-2)}
+.item[open] summary{border-bottom:1px solid var(--line)}
+.num{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted);
+  min-width:2em;font-variant-numeric:tabular-nums}
+.q{flex:1;font-weight:600}
+.item[open] .q{color:var(--brand)}
+.chev{width:.5rem;height:.5rem;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);transition:transform .15s;margin-left:auto;flex:none}
+.item[open] .chev{transform:rotate(-135deg)}
+.a{padding:.5rem .9rem .9rem 3.6rem}
+.a .ans{margin:0 0 .5rem}
+.a .meta{display:flex;flex-wrap:wrap;gap:.35rem;margin:0}
+.cite{font-family:var(--font-mono,monospace);font-size:.72rem;padding:.1rem .4rem;
+  border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--surface-2)}
+.tag{font-size:.7rem;padding:.1rem .45rem;border-radius:99px;letter-spacing:.02em}
+.tag-libro{background:var(--accent-2);color:var(--accent);border:1px solid currentColor}
+.tag-profe{background:var(--brand-3);color:var(--brand);border:1px solid currentColor}
+.vacios ul{margin:.4rem 0 0}
+.pager{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;margin:2rem 0 0}
+.pager a{flex:1;min-width:14rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.pager a:hover{border-color:var(--brand)}
+.pager span{display:block;font-size:.75rem;color:var(--muted)}
+.final-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
+.final-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.final-grid a:hover{border-color:var(--brand);transform:translateY(-1px)}
+.final-grid .n{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted)}
+.final-grid h3{margin:.2rem 0 .35rem;font-size:1rem}
+.final-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+.final-grid .chip{display:inline-block;margin-top:.5rem;font-size:.72rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:99px;padding:.05rem .45rem}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--surface-2)}
+@media print{.toolbar{display:none}.item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Examen final · C2 26</p>
+    <h1>Huesos, articulaciones y tejidos blandos</h1>
+    <p class="lede">58 preguntas: Clasificación · Osteoma osteoide y osteoblastoma · Osteosarcoma · Osteocondroma y condroma…</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>58</strong></div><div><span>Bloque</span><strong>C2 26</strong></div><div><span>Formato</span><strong>pregunta y respuesta</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Contenido de la página">
+    <h2>Contenido</h2>
+    <nav><ul class="toc"><li><a href="#s01-clasificacion">Clasificación</a></li>
+<li><a href="#s02-osteoma_osteoide_y_osteoblastoma">Osteoma osteoide y osteoblastoma</a></li>
+<li><a href="#s03-osteosarcoma">Osteosarcoma</a></li>
+<li><a href="#s04-osteocondroma_y_condroma">Osteocondroma y condroma</a></li>
+<li><a href="#s05-condrosarcoma">Condrosarcoma</a></li>
+<li><a href="#s06-sarcoma_de_ewing">Sarcoma de Ewing</a></li>
+<li><a href="#s07-tumor_de_celulas_gigantes_y_quiste_oseo_aneurismatico">Tumor de células gigantes y quiste óseo aneurismático</a></li>
+<li><a href="#s08-defecto_cortical_fibroso_fibroma_no_osificante_y_displasia_f">Defecto cortical fibroso, fibroma no osificante y displasia fibrosa</a></li>
+<li><a href="#s09-tumores_articulares">Tumores articulares</a></li>
+<li><a href="#s10-tumores_de_tejidos_blandos">Tumores de tejidos blandos</a></li>
+<li><a href="#s11-articulaciones_y_hueso_metabolico_libro">Articulaciones y hueso metabólico (libro)</a></li>
+<li><a href="#vacios">Vacíos de la clase</a></li></ul></nav>
+  </aside>
+  <main id="contenido">
+<section class="card">
+<div class="toolbar">
+<input id="search" type="search" placeholder="Buscar en este tema…" aria-label="Buscar en este tema">
+<button class="btn" type="button" data-abrir="1">Mostrar todas</button>
+<button class="btn" type="button" data-abrir="0">Ocultar todas</button>
+<span class="count" id="count"></span>
+<div class="bar"><span id="barFill"></span></div>
+</div>
+<section data-items id="s01-clasificacion">
+<div class="section-kicker"><span class="n">01</span> Clasificación</div>
+<h2>Clasificación</h2>
+<details class="item" id="c2_26_huesos-01"><summary><span class="num">01</span><span class="q">¿Cuáles son las categorías de tumores y lesiones seudotumorales de los huesos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Formadores de hueso · formadores de cartílago · de origen desconocido · lesiones semejantes a neoplasias primarias · metastásicos</p><p class="meta"><span class="cite">diapo 2</span></p></div></details>
+<details class="item" id="c2_26_huesos-02"><summary><span class="num">02</span><span class="q">¿Cuáles son los tumores formadores de hueso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Osteoma osteoide y osteoblastoma · osteosarcoma</p><p class="meta"><span class="cite">diapo 2</span></p></div></details>
+<details class="item" id="c2_26_huesos-03"><summary><span class="num">03</span><span class="q">¿Cuáles son los tumores formadores de cartílago?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Osteocondroma · condroma · condrosarcoma</p><p class="meta"><span class="cite">diapo 2</span></p></div></details>
+<details class="item" id="c2_26_huesos-04"><summary><span class="num">04</span><span class="q">¿Cuáles son los tumores óseos de origen desconocido?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sarcoma de Ewing · tumor de células gigantes · quiste óseo aneurismático</p><p class="meta"><span class="cite">diapo 2</span></p></div></details>
+<details class="item" id="c2_26_huesos-05"><summary><span class="num">05</span><span class="q">¿Qué lesiones semejan neoplasias óseas primarias?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Defecto cortical fibroso y fibroma no osificante</p><p class="meta"><span class="cite">diapo 2</span></p></div></details>
+</section>
+<section data-items id="s02-osteoma_osteoide_y_osteoblastoma">
+<div class="section-kicker"><span class="n">02</span> Osteoma osteoide y osteoblastoma</div>
+<h2>Osteoma osteoide y osteoblastoma</h2>
+<details class="item" id="c2_26_huesos-06"><summary><span class="num">06</span><span class="q">¿Cómo se ven al microscopio el osteoma osteoide y el osteoblastoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Trabéculas interconectadas al azar de tejido óseo revestidas por una sola capa de osteoblastos prominentes, en tejido conjuntivo laxo vascularizado</p><p class="meta"><span class="cite">diapo 3</span></p></div></details>
+<details class="item" id="c2_26_huesos-07"><summary><span class="num">07</span><span class="q">¿Qué rasgos distinguen al osteoma osteoide del osteosarcoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tamaño pequeño, márgenes bien definidos y osteoblastos citológicamente benignos</p><p class="meta"><span class="cite">diapo 3</span></p></div></details>
+</section>
+<section data-items id="s03-osteosarcoma">
+<div class="section-kicker"><span class="n">03</span> Osteosarcoma</div>
+<h2>Osteosarcoma</h2>
+<details class="item" id="c2_26_huesos-08"><summary><span class="num">08</span><span class="q">¿En qué se basa el diagnóstico de osteosarcoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células tumorales malignas que producen osteoide no mineralizado o hueso mineralizado, fino y cordonal</p><p class="meta"><span class="cite">diapo 5</span></p></div></details>
+<details class="item" id="c2_26_huesos-09"><summary><span class="num">09</span><span class="q">¿Cómo se clasifica un osteosarcoma con abundante cartílago?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Osteosarcoma condroblástico</p><p class="meta"><span class="cite">diapo 5</span></p></div></details>
+<details class="item" id="c2_26_huesos-10"><summary><span class="num">10</span><span class="q">¿Qué rasgos citológicos tiene el osteosarcoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pleomorfismo, núcleos hipercromáticos, células gigantes tumorales atípicas y mitosis abundantes anómalas (p. ej., tripolares)</p><p class="meta"><span class="cite">diapo 5</span></p></div></details>
+<details class="item" id="c2_26_huesos-11"><summary><span class="num">11</span><span class="q">¿Qué es el triángulo de Codman?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Capa triangular proximal de hueso reactivo depositada por el periostio levantado en el osteosarcoma</p><p class="meta"><span class="cite">diapo 6</span></p></div></details>
+<details class="item" id="c2_26_huesos-12"><summary><span class="num">12</span><span class="q">¿Cómo se ve el osteosarcoma en el corte del hueso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumor blanco tostado que llena la cavidad medular metafisaria y diafisaria proximal, infiltra la corteza, levanta el periostio y forma masas de tejidos blandos a ambos lados del hueso</p><p class="meta"><span class="cite">diapo 7</span></p></div></details>
+</section>
+<section data-items id="s04-osteocondroma_y_condroma">
+<div class="section-kicker"><span class="n">04</span> Osteocondroma y condroma</div>
+<h2>Osteocondroma y condroma</h2>
+<details class="item" id="c2_26_huesos-13"><summary><span class="num">13</span><span class="q">¿Qué caracteriza al osteocondroma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cápsula de cartílago hialino con osificación endocondral; su cavidad medular está en continuidad con la del hueso huésped</p><p class="meta"><span class="cite">diapo 9</span></p></div></details>
+<details class="item" id="c2_26_huesos-14"><summary><span class="num">14</span><span class="q">¿Cómo es el osteocondroma macroscópicamente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sésil o pediculado, de 1 a 20 cm</p><p class="meta"><span class="cite">diapo 9</span></p></div></details>
+<details class="item" id="c2_26_huesos-15"><summary><span class="num">15</span><span class="q">¿Qué es el encondroma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nódulo bien delimitado de menos de 3 cm, compuesto por cartílago hialino con condrocitos benignos</p><p class="meta"><span class="cite">diapo 11</span></p></div></details>
+<details class="item" id="c2_26_huesos-16"><summary><span class="num">16</span><span class="q">¿Cómo se ve el encondroma en la radiografía?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nódulo radiotransparente de cartílago con calcificación central, que adelgaza la corteza pero no la penetra</p><p class="meta"><span class="cite">diapo 12</span></p></div></details>
+<details class="item" id="c2_26_huesos-17"><summary><span class="num">17</span><span class="q">¿Cómo es el casquete cartilaginoso del osteocondroma al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cartílago desorganizado con apariencia de placa de crecimiento</p><p class="meta"><span class="cite">diapo 10</span></p></div></details>
+<details class="item" id="c2_26_huesos-18"><summary><span class="num">18</span><span class="q">¿En qué síndromes los encondromas son más celulares y atípicos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Enfermedad de Ollier y síndrome de Maffucci</p><p class="meta"><span class="cite">diapo 11</span></p></div></details>
+</section>
+<section data-items id="s05-condrosarcoma">
+<div class="section-kicker"><span class="n">05</span> Condrosarcoma</div>
+<h2>Condrosarcoma</h2>
+<details class="item" id="c2_26_huesos-19"><summary><span class="num">19</span><span class="q">¿Cómo se gradúa el condrosarcoma convencional?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Según atipia celular, de 1 a 3</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="c2_26_huesos-20"><summary><span class="num">20</span><span class="q">¿Cuáles son las variantes del condrosarcoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Desdiferenciado · de células claras · mesenquimatoso</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="c2_26_huesos-21"><summary><span class="num">21</span><span class="q">¿Qué es el condrosarcoma desdiferenciado?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Condro sarcoma de bajo grado con un segundo componente de alto grado que no produce cartílago</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="c2_26_huesos-22"><summary><span class="num">22</span><span class="q">¿Qué caracteriza al condrosarcoma de células claras?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sábanas de condrocitos malignos de citoplasma claro, células gigantes tipo osteoclasto y formación de hueso intralesional</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="c2_26_huesos-23"><summary><span class="num">23</span><span class="q">¿Qué caracteriza al condrosarcoma mesenquimatoso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Islotes de cartílago hialino bien diferenciado rodeados por sábanas de pequeñas células redondas primitivas</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="c2_26_huesos-24"><summary><span class="num">24</span><span class="q">¿Cómo invadi el condrosarcoma convencional el hueso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El cartílago neoplásico infiltra el espacio medular y rodea las trabéculas óseas preexistentes; se disemina a través de la corteza</p><p class="meta"><span class="cite">diapo 14</span></p></div></details>
+<details class="item" id="c2_26_huesos-25"><summary><span class="num">25</span><span class="q">¿Cómo se ve el condrosarcoma convencional en el corte?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Nódulos de cartílago hialino y mixoide que penetran la cavidad medular, crecen a través de la corteza y forman una masa de tejido blando relativamente bien circunscrita, con trabéculas óseas normales atrapadas</p><p class="meta"><span class="cite">diapo 15</span></p></div></details>
+</section>
+<section data-items id="s06-sarcoma_de_ewing">
+<div class="section-kicker"><span class="n">06</span> Sarcoma de Ewing</div>
+<h2>Sarcoma de Ewing</h2>
+<details class="item" id="c2_26_huesos-26"><summary><span class="num">26</span><span class="q">¿Dónde surge el sarcoma de Ewing y cómo crece?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En la cavidad medular; invade corteza, periostio y tejidos blandos</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+<details class="item" id="c2_26_huesos-27"><summary><span class="num">27</span><span class="q">¿Qué caracteriza microscópicamente al sarcoma de Ewing?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sábanas de células pequeñas y redondas uniformes con escaso citoplasma claro por abundancia de glucógeno, poco estroma y necrosis geográfica</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+<details class="item" id="c2_26_huesos-28"><summary><span class="num">28</span><span class="q">¿Qué indican las rosetas de Homer-Wright en el sarcoma de Ewing?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Diferenciación neuroectodérmica</p><p class="meta"><span class="cite">diapo 16</span></p></div></details>
+</section>
+<section data-items id="s07-tumor_de_celulas_gigantes_y_quiste_oseo_aneurismatico">
+<div class="section-kicker"><span class="n">07</span> Tumor de células gigantes y quiste óseo aneurismático</div>
+<h2>Tumor de células gigantes y quiste óseo aneurismático</h2>
+<details class="item" id="c2_26_huesos-29"><summary><span class="num">29</span><span class="q">¿Qué células componen el tumor de células gigantes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células tumorales mononucleares ovales uniformes y abundantes células gigantes tipo osteoclasto con 100 o más núcleos</p><p class="meta"><span class="cite">diapo 18</span></p></div></details>
+<details class="item" id="c2_26_huesos-30"><summary><span class="num">30</span><span class="q">¿Qué no sintetizan las células del tumor de células gigantes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Ni hueso ni cartílago</p><p class="meta"><span class="cite">diapo 18</span></p></div></details>
+<details class="item" id="c2_26_huesos-31"><summary><span class="num">31</span><span class="q">¿Cómo es el quiste óseo aneurismático macroscópicamente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Múltiples espacios quísticos llenos de sangre separados por tabiques finos blanco tostados</p><p class="meta"><span class="cite">diapo 20</span></p></div></details>
+<details class="item" id="c2_26_huesos-32"><summary><span class="num">32</span><span class="q">¿Qué hallazgo característico contiene un tercio de los quistes óseos aneurismáticos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">"Hueso azul": matriz metaplásica basófila densamente calcificada</p><p class="meta"><span class="cite">diapo 20</span></p></div></details>
+<details class="item" id="c2_26_huesos-33"><summary><span class="num">33</span><span class="q">¿Cómo se ve el quiste óseo aneurismático al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Espacios quísticos llenos de sangre rodeados por pared fibrosa con fibroblastos en proliferación, hueso reactivo y células gigantes tipo osteoclasto</p><p class="meta"><span class="cite">diapo 22</span></p></div></details>
+<details class="item" id="c2_26_huesos-34"><summary><span class="num">34</span><span class="q">¿Qué hallazgo de imagen es característico del quiste óseo aneurismático?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Niveles de líquido en la resonancia magnética; componente de tejido blando delimitado por borde delgado de hueso subperióstico reactivo</p><p class="meta"><span class="cite">diapo 21</span></p></div></details>
+</section>
+<section data-items id="s08-defecto_cortical_fibroso_fibroma_no_osificante_y_displasia_f">
+<div class="section-kicker"><span class="n">08</span> Defecto cortical fibroso, fibroma no osificante y displasia fibrosa</div>
+<h2>Defecto cortical fibroso, fibroma no osificante y displasia fibrosa</h2>
+<details class="item" id="c2_26_huesos-35"><summary><span class="num">35</span><span class="q">¿Qué caracteriza a los defectos corticales fibrosos y fibromas no osificantes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masas radiotransparentes pequeñas bien delimitadas con borde esclerótico; fibroblastos en patrón estoriforme, macrófagos espumosos, células gigantes y hemosiderina</p><p class="meta"><span class="cite">diapo 23</span></p></div></details>
+<details class="item" id="c2_26_huesos-36"><summary><span class="num">36</span><span class="q">¿Qué caracteriza a la displasia fibrosa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lesión lítica intramedular con trabéculas curvilíneas de tejido óseo sin reborde osteoblástico prominente en fondo fibroblástico; ~20% con nódulos de cartílago</p><p class="meta"><span class="cite">diapo 26</span></p></div></details>
+</section>
+<section data-items id="s09-tumores_articulares">
+<div class="section-kicker"><span class="n">09</span> Tumores articulares</div>
+<h2>Tumores articulares</h2>
+<details class="item" id="c2_26_huesos-37"><summary><span class="num">37</span><span class="q">¿Cuáles son los tumores articulares y lesiones seudotumorales?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Quistes sinoviales y gangliones · tumor tenosinovial de células gigantes</p><p class="meta"><span class="cite">diapo 28</span></p></div></details>
+<details class="item" id="c2_26_huesos-38"><summary><span class="num">38</span><span class="q">¿Cuál es el antiguo nombre del tumor tenosinovial de células gigantes difuso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sinovitis vellonodular pigmentada</p><p class="meta"><span class="cite">diapo 30</span></p></div></details>
+<details class="item" id="c2_26_huesos-39"><summary><span class="num">39</span><span class="q">¿Qué células abundan en el tumor tenosinovial de células gigantes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Macrófagos, a veces multinucleados, con hemosiderina o lípidos espumosos</p><p class="meta"><span class="cite">diapo 29</span></p></div></details>
+</section>
+<section data-items id="s10-tumores_de_tejidos_blandos">
+<div class="section-kicker"><span class="n">10</span> Tumores de tejidos blandos</div>
+<h2>Tumores de tejidos blandos</h2>
+<details class="item" id="c2_26_huesos-40"><summary><span class="num">40</span><span class="q">¿Cuáles son las categorías de tumores de tejidos blandos de la clase?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adiposos (lipoma, liposarcoma) · fibrosos (fascitis nodular, fibromatosis) · músculo esquelético (rabdomiosarcoma) · músculo liso (leiomioma, leiomiosarcoma) · origen incierto (sarcoma sinovial, sarcoma pleomorfo indiferenciado)</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="c2_26_huesos-41"><summary><span class="num">41</span><span class="q">¿Cuáles son los subtipos histológicos del liposarcoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bien diferenciado · mixoide · pleomorfo</p><p class="meta"><span class="cite">diapo 32</span></p></div></details>
+<details class="item" id="c2_26_huesos-42"><summary><span class="num">42</span><span class="q">¿Qué células caracterizan al liposarcoma pleomorfo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adipocitos inmaduros denominados lipoblastos mezclados con células anaplásicas</p><p class="meta"><span class="cite">diapo 32</span></p></div></details>
+<details class="item" id="c2_26_huesos-43"><summary><span class="num">43</span><span class="q">¿Qué caracteriza a la fascitis nodular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lesión de menos de 3 cm con fibroblastos y miofibroblastos hinchados inmaduros, mitosis frecuentes sin formas atípicas y distribución zonal</p><p class="meta"><span class="cite">diapo 34</span></p></div></details>
+<details class="item" id="c2_26_huesos-44"><summary><span class="num">44</span><span class="q">¿Cómo se ven al microscopio los liposarcomas bien diferenciado y mixoide?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bien diferenciado: adipocitos maduros con células fusiformes dispersas de núcleos hipercromáticos · mixoide: abundante sustancia fundamental basófila con rica red capilar, adipocitos inmaduros y células redondas a estrelladas primitivas</p><p class="meta"><span class="cite">diapo 33</span></p></div></details>
+<details class="item" id="c2_26_huesos-45"><summary><span class="num">45</span><span class="q">¿Qué rasgos apoyan la benignidad de la fascitis nodular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células fusiformes hinchadas orientadas al azar en estroma mixoide, con eritrocitos extravasados; actividad mitótica sin formas atípicas</p><p class="meta"><span class="cite">diapo 35</span></p></div></details>
+<details class="item" id="c2_26_huesos-46"><summary><span class="num">46</span><span class="q">¿Qué caracteriza a las fibromatosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Fibroblastos inocuos en fascículos largos paralelos en colágeno denso; parecen cicatrices; infiltran músculo, nervios y grasa</p><p class="meta"><span class="cite">diapo 36</span></p></div></details>
+<details class="item" id="c2_26_huesos-47"><summary><span class="num">47</span><span class="q">¿Cuál es el nombre de las fibromatosis profundas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tumores desmoides</p><p class="meta"><span class="cite">diapo 31</span></p></div></details>
+<details class="item" id="c2_26_huesos-48"><summary><span class="num">48</span><span class="q">¿Cuáles son los subtipos de rabdomiosarcoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Embrionario (con la variante sarcoma botrioideo en estructuras huecas) · alveolar · células fusiformes/esclerosantes · pleomorfo</p><p class="meta"><span class="cite">diapo 38</span></p></div></details>
+<details class="item" id="c2_26_huesos-49"><summary><span class="num">49</span><span class="q">¿Qué tinción confirma la diferenciación rabdomioblástica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Inmunohistoquímica para miogenina</p><p class="meta"><span class="cite">diapo 38</span></p></div></details>
+<details class="item" id="c2_26_huesos-50"><summary><span class="num">50</span><span class="q">¿Cuáles son los tipos de sarcoma sinovial y su marcador?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Monofásico (células fusiformes) · bifásico (más estructuras glandulares); positivos para queratinas</p><p class="meta"><span class="cite">diapo 40</span></p></div></details>
+<details class="item" id="c2_26_huesos-51"><summary><span class="num">51</span><span class="q">¿Qué define al sarcoma pleomorfo indiferenciado?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sin diferenciación hacia una estirpe reconocida ni defectos genéticos característicos; células anaplásicas pleomorfas con mitosis atípicas</p><p class="meta"><span class="cite">diapo 42</span></p></div></details>
+</section>
+<section data-items id="s11-articulaciones_y_hueso_metabolico_libro">
+<div class="section-kicker"><span class="n">11</span> Articulaciones y hueso metabólico (libro)</div>
+<h2>Articulaciones y hueso metabólico (libro)</h2>
+<details class="item" id="c2_26_huesos-52"><summary><span class="num">52</span><span class="q">¿Qué caracteriza a la artrosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Degeneración del cartílago articular por desgaste: fisuración, erosión del cartílago, hueso subcondral eburnado (eburnación), quistes subcondrales y osteofitos marginales</p><p class="meta"><span class="cite">Robbins cap. 26</span><span class="tag tag-libro">Robbins</span></p></div></details>
+<details class="item" id="c2_26_huesos-53"><summary><span class="num">53</span><span class="q">¿Qué caracteriza a la artritis reumatoide?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Sinovitis crónica destructiva con pannus inflamatorio que erosiona cartílago y hueso, proliferación sinovial linfocítica y deformidad articular</p><p class="meta"><span class="cite">Robbins cap. 26</span><span class="tag tag-libro">Robbins</span></p></div></details>
+<details class="item" id="c2_26_huesos-54"><summary><span class="num">54</span><span class="q">¿Qué diferencia a la artrosis de la artritis reumatoide?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Artrosis: degenerativa, cartílago, no hay pannus ni inflamación sistémica · AR: inflamatoria inmunomediada, sinovitis con pannus, erosiones y afectación sistémica</p><p class="meta"><span class="cite">Robbins cap. 26</span><span class="tag tag-libro">Robbins</span></p></div></details>
+<details class="item" id="c2_26_huesos-55"><summary><span class="num">55</span><span class="q">¿Qué cristales produce la gota?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Urato monosódico: agujas aciculares con birrefringencia negativa bajo luz polarizada; el tofo tiene macrófagos y células gigantes en reacción a cuerpo extraño</p><p class="meta"><span class="cite">Robbins cap. 26</span><span class="tag tag-libro">Robbins</span></p></div></details>
+<details class="item" id="c2_26_huesos-56"><summary><span class="num">56</span><span class="q">¿Cómo es el hueso en la osteoporosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Masa ósea reducida con trabéculas delgadas y corteza adelgazada, pero matriz normal; tipo 1 posmenopáusica y tipo 2 senil</p><p class="meta"><span class="cite">Robbins cap. 26</span><span class="tag tag-libro">Robbins</span></p></div></details>
+<details class="item" id="c2_26_huesos-57"><summary><span class="num">57</span><span class="q">¿Cuáles son las tres fases de la enfermedad de Paget?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Osteolítica (osteoclastos) → mixta → osteoblástica (hueso nuevo tosco y trabecular)</p><p class="meta"><span class="cite">Robbins cap. 26</span><span class="tag tag-libro">Robbins</span></p></div></details>
+<details class="item" id="c2_26_huesos-58"><summary><span class="num">58</span><span class="q">¿Qué hallazgo histológico es característico de la enfermedad de Paget?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Patrón en mosaico de placas cemento, por unión irregular de las unidades óseas</p><p class="meta"><span class="cite">Robbins cap. 26</span><span class="tag tag-libro">Robbins</span></p></div></details>
+</section>
+</section>
+<section class="card vacios" id="vacios">
+<div class="section-kicker"><span class="n">+</span> Límites</div>
+<h2>Vacíos de la clase</h2><ul>
+<li>La clase cubrió solo tumores: no incluyó artrosis, artritis reumatoide, gota, osteoporosis ni enfermedad de Paget; los ítem 44-50 se completaron con el Robbins `(libro)`.</li>
+<li>No dio la epidemiología de edad ni la localización típica (metáfisis, diáfisis, epífisis) de cada tumor óseo, que el profesor pregunta.</li>
+<li>No desarrolló la genética del sarcoma de Ewing (translocación EWS-FLI1) ni la del quiste óseo aneurismático.</li>
+<li>El OCR de la diapo 14 quedó truncado en el criterio de gradación del condrosarcoma.</li>
+</ul></section>
+<nav class="pager" aria-label="Temas"><a href="c2_25_piel.html"><span>Anterior</span>25 · Piel</a></nav>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Banco construido desde las presentaciones del profesor. Las citas remiten a la diapositiva o a la página de los apuntes.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+
+(function(){
+  const items = Array.from(document.querySelectorAll('details.item'));
+  if (!items.length) return;
+  const total = items.length;
+  const count = document.getElementById('count');
+  const fill = document.getElementById('barFill');
+  const search = document.getElementById('search');
+  const sections = Array.from(document.querySelectorAll('main section[data-items]'));
+
+  function abiertos(){ return items.filter(d => d.open).length; }
+  function pintar(){
+    const n = abiertos();
+    if (count) count.textContent = n + ' de ' + total + ' respuestas';
+    if (fill) fill.style.width = (100 * n / total) + '%';
+  }
+  items.forEach(d => d.addEventListener('toggle', pintar));
+  pintar();
+
+  document.querySelectorAll('[data-abrir]').forEach(b => b.addEventListener('click', () => {
+    items.forEach(d => { if (d.hidden !== true) d.open = b.dataset.abrir === '1'; });
+    pintar();
+  }));
+
+  if (search) search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    let visibles = 0;
+    items.forEach(d => {
+      const txt = d.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const ok = !q || txt.includes(q);
+      d.hidden = !ok;
+      if (ok) visibles++;
+    });
+    sections.forEach(s => {
+      const hay = Array.from(s.querySelectorAll('details.item')).some(d => !d.hidden);
+      s.hidden = !hay && !!q;
+    });
+    if (count) count.textContent = visibles + ' de ' + total + ' a la vista';
+  });
+})();
+</script>
+</body>
+</html>

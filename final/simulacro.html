@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="es-CL" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulacro de 150 · Examen final</title>
+<meta name="description" content="Mezcla al azar de todo el banco. Contesta primero y recién después abre la respuesta.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Simulacro de 150 · Examen final">
+<meta property="og:description" content="Mezcla al azar de todo el banco. Contesta primero y recién después abre la respuesta.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
+:root{
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
+}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
+}
+@media print{
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
+}
+
+.wrap-links{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 0}
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:0 0 1.2rem;
+  padding:.8rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.toolbar input[type=search]{flex:1;min-width:12rem;font:inherit;padding:.5rem .7rem;
+  border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.toolbar .count{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bar{height:6px;flex-basis:100%;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.bar > span{display:block;height:100%;width:0;background:var(--brand-2);transition:width .2s}
+.item{border:1px solid var(--line);border-top:0;background:var(--surface)}
+.item:first-of-type{border-top:1px solid var(--line);border-radius:10px 10px 0 0}
+.item:last-of-type{border-radius:0 0 10px 10px}
+.item summary{display:flex;gap:.7rem;align-items:baseline;padding:.7rem .9rem;cursor:pointer;list-style:none}
+.item summary::-webkit-details-marker{display:none}
+.item summary:hover{background:var(--surface-2)}
+.item[open] summary{border-bottom:1px solid var(--line)}
+.num{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted);
+  min-width:2em;font-variant-numeric:tabular-nums}
+.q{flex:1;font-weight:600}
+.item[open] .q{color:var(--brand)}
+.chev{width:.5rem;height:.5rem;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);transition:transform .15s;margin-left:auto;flex:none}
+.item[open] .chev{transform:rotate(-135deg)}
+.a{padding:.5rem .9rem .9rem 3.6rem}
+.a .ans{margin:0 0 .5rem}
+.a .meta{display:flex;flex-wrap:wrap;gap:.35rem;margin:0}
+.cite{font-family:var(--font-mono,monospace);font-size:.72rem;padding:.1rem .4rem;
+  border:1px solid var(--line);border-radius:99px;color:var(--muted);background:var(--surface-2)}
+.tag{font-size:.7rem;padding:.1rem .45rem;border-radius:99px;letter-spacing:.02em}
+.tag-libro{background:var(--accent-2);color:var(--accent);border:1px solid currentColor}
+.tag-profe{background:var(--brand-3);color:var(--brand);border:1px solid currentColor}
+.vacios ul{margin:.4rem 0 0}
+.pager{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;margin:2rem 0 0}
+.pager a{flex:1;min-width:14rem;padding:.8rem 1rem;border:1px solid var(--line);border-radius:10px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.pager a:hover{border-color:var(--brand)}
+.pager span{display:block;font-size:.75rem;color:var(--muted)}
+.final-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.8rem}
+.final-grid a{display:block;padding:.9rem 1rem;border:1px solid var(--line);border-radius:12px;
+  text-decoration:none;color:inherit;background:var(--surface)}
+.final-grid a:hover{border-color:var(--brand);transform:translateY(-1px)}
+.final-grid .n{font-family:var(--font-mono,monospace);font-size:.75rem;color:var(--muted)}
+.final-grid h3{margin:.2rem 0 .35rem;font-size:1rem}
+.final-grid p{margin:0;font-size:.85rem;color:var(--muted)}
+.final-grid .chip{display:inline-block;margin-top:.5rem;font-size:.72rem;color:var(--muted);
+  border:1px solid var(--line);border-radius:99px;padding:.05rem .45rem}
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid var(--line);padding:.5rem .6rem;text-align:left;vertical-align:top}
+th{background:var(--surface-2)}
+@media print{.toolbar{display:none}.item{break-inside:avoid}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Examen final · ensayo</p>
+    <h1>Simulacro de 150</h1>
+    <p class="lede">Mezcla al azar de todo el banco. Contesta primero y recién después abre la respuesta.</p>
+    <div class="meta-grid"><div><span>Preguntas</span><strong>150</strong></div><div><span>Formato</span><strong>mezclado</strong></div></div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="index.html">Todos los temas</a>
+    </div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Contenido de la página">
+    <h2>Contenido</h2>
+    <nav><ul class="toc"><li><a href="#s01-preguntas">Preguntas</a></li></ul></nav>
+  </aside>
+  <main id="contenido">
+<section class="card">
+<div class="toolbar">
+<span class="count" id="count"></span>
+<button class="btn" type="button" data-abrir="1">Mostrar todas</button>
+<button class="btn" type="button" data-abrir="0">Ocultar todas</button>
+<div class="bar"><span id="barFill"></span></div>
+</div>
+<section data-items id="s01-preguntas">
+<h2>Preguntas</h2>
+<details class="item" id="sim-1"><summary><span class="num">001</span><span class="q">¿Cuál es el orden temporal de los cambios nucleares?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Picnosis → cariorrexis → cariolisis</p><p class="meta"></p></div></details>
+<details class="item" id="sim-2"><summary><span class="num">002</span><span class="q">¿Por qué mecanismos se acumulan sustancias dentro de la célula?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Metabolismo anómalo (hígado graso) · mutación de proteínas con defecto de plegamiento o transporte · ausencia de enzima (enfermedades de depósito lisosómico) · ingestión de materiales no digeribles</p><p class="meta"></p></div></details>
+<details class="item" id="sim-3"><summary><span class="num">003</span><span class="q">¿Qué son los xantomas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Acumulación intracelular de colesterol en macrófagos de la piel y tendones</p><p class="meta"></p></div></details>
+<details class="item" id="sim-4"><summary><span class="num">004</span><span class="q">¿Qué es la inflamación serosa y cómo se ve?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Traspaso de líquido (trasudado) al medio, con poca población celular; se produce en cavidades como la pleural y el líquido es excretado por las células mesoteliales</p><p class="meta"></p></div></details>
+<details class="item" id="sim-5"><summary><span class="num">005</span><span class="q">¿Qué son los granulomas de cuerpo extraño?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Respuesta a materiales inertes (talco, sutura) que forman abscesos y cuerpos extraños, sin respuesta inmunitaria específica</p><p class="meta"></p></div></details>
+<details class="item" id="sim-6"><summary><span class="num">006</span><span class="q">¿Cuál es el rango de leucocitosis normal del apunte?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Entre 4.000 y 11.000 células por µl</p><p class="meta"></p></div></details>
+<details class="item" id="sim-7"><summary><span class="num">007</span><span class="q">¿Qué estimula la proliferación celular de la reparación y de qué depende?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Factores de crecimiento; depende de la integridad de la matriz extracelular y del desarrollo de células maduras a partir de células madre tisulares</p><p class="meta"></p></div></details>
+<details class="item" id="sim-8"><summary><span class="num">008</span><span class="q">¿Cuál es la úlcera de cicatrización más frecuente y cómo es?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Úlcera venosa (varices), indolora</p><p class="meta"></p></div></details>
+<details class="item" id="sim-9"><summary><span class="num">009</span><span class="q">¿Qué causa la retención de sodio y agua?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Daño renal o tomar mucha agua</p><p class="meta"></p></div></details>
+<details class="item" id="sim-10"><summary><span class="num">010</span><span class="q">¿Cuáles son los pasos de la formación del trombo (hemostasia normal)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Vasoconstricción arteriolar → hemostasia primaria (plaquetas) → hemostasia secundaria (coagulación) → estabilización y reabsorción del coágulo</p><p class="meta"></p></div></details>
+<details class="item" id="sim-11"><summary><span class="num">011</span><span class="q">¿Qué cambia en GpIIb/IIIa durante el cambio de forma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Alteración conformacional que eleva su afinidad por el fibrinógeno</p><p class="meta"></p></div></details>
+<details class="item" id="sim-12"><summary><span class="num">012</span><span class="q">¿Qué produce la homocistinemia y cuáles son sus causas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Estado protrombótico; hereditaria (déficit de cistationina β-sintetasa) o adquirida (déficit de vitaminas B6, B12 y ácido fólico)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-13"><summary><span class="num">013</span><span class="q">¿Cómo se llaman los trombos en válvulas cardiacas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Vegetaciones</p><p class="meta"></p></div></details>
+<details class="item" id="sim-14"><summary><span class="num">014</span><span class="q">¿Cuándo aparece la inflamación aguda en el infarto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">A los 1-2 días, en los bordes bien definidos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-15"><summary><span class="num">015</span><span class="q">¿Qué tipo de necrosis se ve en el infarto encefálico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Necrosis licuefactiva</p><p class="meta"></p></div></details>
+<details class="item" id="sim-16"><summary><span class="num">016</span><span class="q">¿Cuáles son los tres tipos principales de shock?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cardiogénico · hipovolémico · séptico</p><p class="meta"></p></div></details>
+<details class="item" id="sim-17"><summary><span class="num">017</span><span class="q">¿Cómo se afectan los riñones en el shock?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Trombos de fibrina en los glomérulos; el deterioro funcional da paso a oliguria, acidosis, desequilibrios electrolíticos y a menudo insuficiencia renal</p><p class="meta"></p></div></details>
+<details class="item" id="sim-18"><summary><span class="num">018</span><span class="q">¿Qué trastornos autosómicos dominantes se listan en el resto de sistemas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Urinario: poliquistosis renal · digestivo: poliposis familiar del colon · hematopoyético: esferocitosis hereditaria · von Willebrand · esquelético: Marfan · osteogenia imperfecta · acondroplasia</p><p class="meta"></p></div></details>
+<details class="item" id="sim-19"><summary><span class="num">019</span><span class="q">¿Qué es el síndrome de Marfan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Trastorno de los tejidos conjuntivos con cambios en esqueleto, ojos y aparato cardiovascular; herencia autosómica dominante (70-85% familiar, resto esporádico)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-20"><summary><span class="num">020</span><span class="q">¿Qué función altera la mutación de apo B-100?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La unión de las moléculas de LDL a sus receptores, aumentando el colesterol sérico</p><p class="meta"></p></div></details>
+<details class="item" id="sim-21"><summary><span class="num">021</span><span class="q">¿Cuál es el hallazgo retiniano de Tay-Sachs?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Mancha de color rojo cereza en la mácula, por células ganglionares tumefactas que acentúan el color de la coroides contrastante</p><p class="meta"></p></div></details>
+<details class="item" id="sim-22"><summary><span class="num">022</span><span class="q">¿Qué causan las mutaciones en repeticiones de trinucleótidos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Enfermedades principalmente neurodegenerativas por pérdida de función, ganancia de función tóxica o toxicidad mediada por ARN</p><p class="meta"></p></div></details>
+<details class="item" id="sim-23"><summary><span class="num">023</span><span class="q">¿Cuáles son los rasgos de Angelman?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Discapacidad intelectual · microcefalia · ataxia · convulsiones · risa inapropiada (fenotipo antes llamado "payasos felices")</p><p class="meta"></p></div></details>
+<details class="item" id="sim-24"><summary><span class="num">024</span><span class="q">¿Cómo viola la herencia mendeliana un mosaicismo gonadal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Un padre o madre fenotípicamente normal puede generar gametos mutantes y transmitir un trastorno dominante (como osteogenia imperfecta)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-25"><summary><span class="num">025</span><span class="q">¿Qué es la inmunidad innata?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Defensa siempre presente y preparada; actúa en las primeras 0 a 12 horas contra microbios y células dañadas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-26"><summary><span class="num">026</span><span class="q">¿Qué es el inflamasoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Complejo de NLRP3 (proteína detectora) + adaptador + caspasa 1, que reconoce productos de células muertas y microbios</p><p class="meta"></p></div></details>
+<details class="item" id="sim-27"><summary><span class="num">027</span><span class="q">¿Qué reconocen los receptores para lectina tipo C?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Glucanos micóticos en macrófagos y células dendríticas; desencadenan respuestas frente a hongos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-28"><summary><span class="num">028</span><span class="q">¿Cuál es la vía del complemento por inmunocomplejos y las otras?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Clásica (complejos Ag-Ac) · alternativa · de lectinas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-29"><summary><span class="num">029</span><span class="q">¿Qué porcentaje de los linfocitos T maduros circulantes son CD4+?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">60 a 70% (linfocitos T colaboradores)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-30"><summary><span class="num">030</span><span class="q">¿Qué reconocen los linfocitos T citotóxicos y con qué matan?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Péptidos unidos a CPH clase I (están restringidos por la clase I); matan con perforinas y granzimas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-31"><summary><span class="num">031</span><span class="q">¿Cuál es el factor subyacente central de alergia y autoinmunidad?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El desequilibrio entre mecanismos efectores y de control: falla en la regulación normal</p><p class="meta"></p></div></details>
+<details class="item" id="sim-32"><summary><span class="num">032</span><span class="q">¿Qué antígeno diana tiene la enfermedad de Graves?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El receptor para la TSH (hipertiroidismo)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-33"><summary><span class="num">033</span><span class="q">¿Qué linfocitos dirigen el tipo IV?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">CD4+ (subgrupos Th1 y Th17) que causan inflamación destructiva y CTL CD8+ citotóxicos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-34"><summary><span class="num">034</span><span class="q">¿Qué tejidos se afectan con mayor frecuencia en el LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Piel · articulaciones · riñón · membranas serosas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-35"><summary><span class="num">035</span><span class="q">¿Cuál es el mecanismo central de la mayoría de las lesiones viscerales del LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El depósito de inmunocomplejos (tipo III) en vasos y glomérulos, con inflamación aguda y necrosis fibrinoide</p><p class="meta"></p></div></details>
+<details class="item" id="sim-36"><summary><span class="num">036</span><span class="q">¿Cuáles son los criterios inmunológicos del LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">ANA · anti-ADNbc · anti-Sm · antifosfolípidos · complemento bajo (C3, C4, CH50) · Coombs directo</p><p class="meta"></p></div></details>
+<details class="item" id="sim-37"><summary><span class="num">037</span><span class="q">¿Cuál es el hallazgo esplénico típico del LES?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hiperplasia concéntrica del músculo liso e íntima de las arteriolas esplénicas, con aspecto en "hojas de cebolla"</p><p class="meta"></p></div></details>
+<details class="item" id="sim-38"><summary><span class="num">038</span><span class="q">¿Cómo se daña el riñón en el Sjögren?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Predomina la nefritis tubulointersticial (acidosis tubular renal, uricosuria, fosfaturia); las lesiones glomerulares son sumamente infrecuentes</p><p class="meta"></p></div></details>
+<details class="item" id="sim-39"><summary><span class="num">039</span><span class="q">¿Cuánto dura la latencia clínica del VIH?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">7 a 10 años con un "punto de ajuste vírico", mientras se destruyen hasta 2.000 millones de linfocitos T diarios</p><p class="meta"></p></div></details>
+<details class="item" id="sim-40"><summary><span class="num">040</span><span class="q">¿Cómo se ve el ganglio linfático en la infección por VIH?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hiperplasia folicular inicial con centros germinales hipertrofiados y manto atenuado → involución linfocítica ("quemado") con recuentos críticos (&lt;50 CD4/µl)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-41"><summary><span class="num">041</span><span class="q">¿Qué es el amiloide?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Depósitos extracelulares de proteínas fibrilares mal plegadas e insolubles, dispuestas en hoja β plegada</p><p class="meta"></p></div></details>
+<details class="item" id="sim-42"><summary><span class="num">042</span><span class="q">¿Cómo se ve el hígado amiloideo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hepatomegalia con aspecto de "cera" por amiloide en el espacio de Disse</p><p class="meta"></p></div></details>
+<details class="item" id="sim-43"><summary><span class="num">043</span><span class="q">¿Qué trastorno hemorrágico produce el amiloide?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Las fibrillas AL se unen y neutralizan el factor X circulante, con sangrados espontáneos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-44"><summary><span class="num">044</span><span class="q">¿Qué es una neoplasia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Un "nuevo crecimiento" donde la proliferación celular escapa a los controles normales, siendo autónoma y habitualmente monoclonal</p><p class="meta"></p></div></details>
+<details class="item" id="sim-45"><summary><span class="num">045</span><span class="q">¿Qué contiene el teratoma quístico del ovario?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Piel, pelo, glándulas sebáceas, dientes y tejido neural</p><p class="meta"></p></div></details>
+<details class="item" id="sim-46"><summary><span class="num">046</span><span class="q">¿Cómo se nombran los tumores mesenquimatosos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Benignos en "-oma" (fibroma, lipoma, condroma, osteoma) · malignos en "-sarcoma" (fibrosarcoma, liposarcoma, condrosarcoma, osteosarcoma)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-47"><summary><span class="num">047</span><span class="q">¿Qué mide el sistema TNM?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">T: tamaño y extensión local del primario · N: ganglios linfáticos regionales · M: metástasis a distancia</p><p class="meta"></p></div></details>
+<details class="item" id="sim-48"><summary><span class="num">048</span><span class="q">¿Por qué las mujeres tienen más infecciones urinarias?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Por la menor longitud de la uretra; su frecuencia es más de diez veces la de los hombres</p><p class="meta"></p></div></details>
+<details class="item" id="sim-49"><summary><span class="num">049</span><span class="q">¿Cómo se diseminan dentro del cuerpo algunos virus y toxinas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">A través de los nervios: virus varicela-zóster y rabia</p><p class="meta"></p></div></details>
+<details class="item" id="sim-50"><summary><span class="num">050</span><span class="q">¿Qué lesión produce el herpes simple en la mucosa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Vesícula intraepitelial por lesión y separación de células epiteliales infectadas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-51"><summary><span class="num">051</span><span class="q">¿Cuándo hay ausencia de reacción inflamatoria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En inmunodepresión profunda: M. avium en sida no tratado y mucormicosis en trasplantados con neutropenia</p><p class="meta"></p></div></details>
+<details class="item" id="sim-52"><summary><span class="num">052</span><span class="q">¿Qué virus causa la parotiditis y cómo se transmite?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Paramyxoviridae; transmisión aérea por secreciones respiratorias</p><p class="meta"></p></div></details>
+<details class="item" id="sim-53"><summary><span class="num">053</span><span class="q">¿Qué porcentaje de parotiditis es bilateral?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">70%</p><p class="meta"></p></div></details>
+<details class="item" id="sim-54"><summary><span class="num">054</span><span class="q">¿Qué es la latencia vírica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Persistencia del genoma vírico en la célula sin producción de partículas infecciosas, con posibilidad de reactivación</p><p class="meta"></p></div></details>
+<details class="item" id="sim-55"><summary><span class="num">055</span><span class="q">¿En qué lóbulos se asienta la encefalitis herpética y cuál es su lesión?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lóbulos temporales, asociada al VHS-1; necrosis del tejido cerebral</p><p class="meta"></p></div></details>
+<details class="item" id="sim-56"><summary><span class="num">056</span><span class="q">¿Qué es la erisipela y qué la produce?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Inflamación cutánea eritematosa de borde serpiginoso y bien delimitado ("mariposa" en cara), por exotoxinas de S. pyogenes; infiltrado neutrófilo difuso con necrosis leve</p><p class="meta"></p></div></details>
+<details class="item" id="sim-57"><summary><span class="num">057</span><span class="q">¿Qué tamaño de partículas es el más dañino y por qué?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Las menores de 10 µm: se inhalan hasta los alvéolos, son fagocitadas por macrófagos y neutrófilos y liberan mediadores inflamatorios</p><p class="meta"></p></div></details>
+<details class="item" id="sim-58"><summary><span class="num">058</span><span class="q">¿Qué cutis de plombemia definen daño por rangos en niños?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">&lt;5 µg/dl: umbral de acción CDC · 10-15: ↓CI y audición · 15-20: neuropatía · 70-100: cólico, anemia franca, nefropatía y encefalopatía · 150: muerte (profe)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-59"><summary><span class="num">059</span><span class="q">¿Qué efecto neurológico clásico tiene el alcohol?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Síndrome de Wernicke-Kórsakov por deficiencia de tiamina (vitamina B1)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-60"><summary><span class="num">060</span><span class="q">¿Qué dosis letales tiene la aspirina?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">2 a 4 g en niños y 10 a 30 g en adultos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-61"><summary><span class="num">061</span><span class="q">¿Qué caracteriza a la marihuana respiratoria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Los cigarrillos triplican la retención de alquitrán frente al tabaco por caladas más profundas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-62"><summary><span class="num">062</span><span class="q">¿Cómo se clasifican las quemaduras por profundidad?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Superficiales (epidermis) · de grosor parcial (dermis, con ampollas) · de grosor completo (subcutáneo y músculo, blancas e indoloras)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-63"><summary><span class="num">063</span><span class="q">¿Qué define al kwashiorkor?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Privación de proteínas proporcionalmente mayor que la calórica: edema, hipoalbuminemia, hígado graso, atrofia mucosa intestinal y atrofia tímica más marcada</p><p class="meta"></p></div></details>
+<details class="item" id="sim-64"><summary><span class="num">064</span><span class="q">¿Qué produce la deficiencia de vitamina A?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Ceguera nocturna (precoz) · xeroftalmía con manchas de Bitot · queratomalacia con ceguera irreversible · metaplasia escamosa respiratoria</p><p class="meta"></p></div></details>
+<details class="item" id="sim-65"><summary><span class="num">065</span><span class="q">¿Qué infecciones maternas son teratógenas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Rubéola · toxoplasmosis · sífilis · citomegalovirus · VIH</p><p class="meta"></p></div></details>
+<details class="item" id="sim-66"><summary><span class="num">066</span><span class="q">¿Cuál es el efecto del péptido natriurético auricular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Excreta Na+ y agua, produce vasodilatación y baja la volemia</p><p class="meta"></p></div></details>
+<details class="item" id="sim-67"><summary><span class="num">067</span><span class="q">¿Qué activan los cristales de colesterol en la placa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Inflamasoma NLRP3 → IL-1β e IL-18</p><p class="meta"></p></div></details>
+<details class="item" id="sim-68"><summary><span class="num">068</span><span class="q">¿Cuáles son los cuatro componentes principales de la placa ateroesclerótica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células (CML, macrófagos, linfocitos T) · matriz extracelular (colágeno, elastina, proteoglucanos) · lípidos intracelulares y extracelulares · calcificaciones</p><p class="meta"></p></div></details>
+<details class="item" id="sim-69"><summary><span class="num">069</span><span class="q">¿Cómo es la arteritis de Takayasu en los cortes?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Engrosamiento intimal pronunciado y fibrosis de la adventicia con mínima luz residual; histología: destrucción y fibrosis de la media con infiltrados mononucleares y células gigantes</p><p class="meta"></p></div></details>
+<details class="item" id="sim-70"><summary><span class="num">070</span><span class="q">¿Cuáles son los trastornos hereditarios asociados a arritmia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Malformaciones cardiacas · miocardiopatía hipertrófica · prolapso de la válvula mitral · trastornos eléctricos primarios</p><p class="meta"></p></div></details>
+<details class="item" id="sim-71"><summary><span class="num">071</span><span class="q">¿Cuáles son las complicaciones del prolapso mitral?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Endocarditis infecciosa · insuficiencia mitral ocasionalmente con rotura de cuerdas · accidente cerebrovascular u otro infarto sistémico por embolia · arritmias ventriculares y auriculares</p><p class="meta"></p></div></details>
+<details class="item" id="sim-72"><summary><span class="num">072</span><span class="q">¿Qué lado daña la cardiopatía carcinoide y qué valvulopatía produce?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Clásicamente el derecho; insuficiencia tricuspídea y estenosis pulmonar</p><p class="meta"></p></div></details>
+<details class="item" id="sim-73"><summary><span class="num">073</span><span class="q">¿Qué cambios produce la hipertrofia cardíaca en el miocardio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aumento de tamaño y masa · síntesis de proteínas · inducción de genes inmediatos-precoces · programa génico fetal · proteínas anómalas · fibrosis · vasculatura inadecuada</p><p class="meta"></p></div></details>
+<details class="item" id="sim-74"><summary><span class="num">074</span><span class="q">¿Cuáles son las causas más frecuentes de insuficiencia cardíaca izquierda?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cardiopatía isquémica · hipertensión · valvulopatía mitral o aórtica · miocardiopatías primarias</p><p class="meta"></p></div></details>
+<details class="item" id="sim-75"><summary><span class="num">075</span><span class="q">¿Dónde predomina el edema en la insuficiencia cardíaca derecha?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pies y tobillos, edema pretibial; edema presacro en encamados crónicos; puede llegar a anasarca</p><p class="meta"></p></div></details>
+<details class="item" id="sim-76"><summary><span class="num">076</span><span class="q">¿Dónde se localizan las CIV y con qué frecuencia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">90% en el tabique membranoso (la mayoría de 2-3 cm) · 10% infundibulares (bajo la válvula pulmonar) o dentro del tabique muscular</p><p class="meta"></p></div></details>
+<details class="item" id="sim-77"><summary><span class="num">077</span><span class="q">¿Cuáles son los cambios agudos de las placas (lesión aterotrombótica inestable)?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Rotura · erosión superficial · ulceración · fisura · hemorragia profunda</p><p class="meta"></p></div></details>
+<details class="item" id="sim-78"><summary><span class="num">078</span><span class="q">¿Qué hay en el infarto de 7-10 días?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Macro: máximo de color amarillo parduzco y blando, bordes rojizos parduzcos · MO: fagocitosis bien desarrollada y tejido de granulación en los bordes descendidos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-79"><summary><span class="num">079</span><span class="q">¿En qué se diferencia la angina inestable del infarto en su patogenia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Angina inestable: pequeñas fisuras o roturas de placa con agregación plaquetaria, vasoconstricción y trombo mural no necesariamente oclusivo · infarto: trombosis aguda tras disrupción de placa, la mayoría en placas sin estenosis crítica previa</p><p class="meta"></p></div></details>
+<details class="item" id="sim-80"><summary><span class="num">080</span><span class="q">¿Qué hongos causan infecciones profundas en el paciente neutropénico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Candida · Aspergillus</p><p class="meta"></p></div></details>
+<details class="item" id="sim-81"><summary><span class="num">081</span><span class="q">¿Cómo se distinguen los linfoblastos de los mieloblastos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Linfoblastos: cromatina más condensada, nucléolos menos llamativos, citoplasma escaso sin gránulos, mieloperoxidasa-negativos y PAS-positivos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-82"><summary><span class="num">082</span><span class="q">¿Qué muestra el frotis de sangre en la LLC?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Pequeños linfocitos tumorales con cromatina condensada, células de frotis y esferocitos por la anemia hemolítica autoinmunitaria coexistente</p><p class="meta"></p></div></details>
+<details class="item" id="sim-83"><summary><span class="num">083</span><span class="q">¿Qué hallazgo es patognomónico de la LLC/LLP?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Los centros de proliferación (agregados laxos de linfocitos activados mayores)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-84"><summary><span class="num">084</span><span class="q">¿Qué son las seudocélulas Pelger-Hüet?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neutrófilos con solo dos lóbulos nucleares, típicas del síndrome mielodisplásico</p><p class="meta"></p></div></details>
+<details class="item" id="sim-85"><summary><span class="num">085</span><span class="q">¿Qué cinasas patogénicas se asocian a las mieloproliferativas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">BCR-ABL (leucemia mieloide crónica) · JAK2 mutada (policitemia vera y mielofibrosis primaria)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-86"><summary><span class="num">086</span><span class="q">¿Cómo se ve la sangre periférica en la leucemia mieloide crónica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Numerosos neutrófilos maduros con algunos metamielocitos y mielocitos; el bazo alcanza 2.630 g (normal 150-200 g) con pulpa roja expandida por hematopoyesis neoplásica</p><p class="meta"></p></div></details>
+<details class="item" id="sim-87"><summary><span class="num">087</span><span class="q">¿Cuál es el signo morfológico más específico de la esferocitosis hereditaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esferocitos: eritrocitos anormalmente pequeños, hipercrómicos, sin zona central pálida</p><p class="meta"></p></div></details>
+<details class="item" id="sim-88"><summary><span class="num">088</span><span class="q">¿Cuál es la herencia de la esferocitosis hereditaria y de las talasemias?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Esferocitosis: autosómico dominante · talasemias: autosómicos codominantes</p><p class="meta"></p></div></details>
+<details class="item" id="sim-89"><summary><span class="num">089</span><span class="q">¿Cuáles son las causas de anemia megaloblástica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Deficiencia de vitamina B12 · deficiencia de ácido fólico · no responde a B12 ni ácido fólico (inhibidores de la síntesis de ADN, p. ej., metotrexato)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-90"><summary><span class="num">090</span><span class="q">¿Qué factores de coagulación deficientes se citan como diátesis hemorrágicas?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Factor VIII (hemofilia A) · factor IX (hemofilia B) · vWF (enfermedad de von Willebrand)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-91"><summary><span class="num">091</span><span class="q">¿Qué comprende la remodelación de las vías respiratorias en el asma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Engrosamiento de la pared · fibrosis de la membrana subbasal (colágeno I y III) · aumento de la vascularización · aumento de glándulas submucosas y células caliciformes · hipertrofia/hiperplasia del músculo bronquial</p><p class="meta"></p></div></details>
+<details class="item" id="sim-92"><summary><span class="num">092</span><span class="q">¿Qué citocinas Th2 son mediadores importantes del asma atópica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">IL-4 · IL-5 · IL-13</p><p class="meta"></p></div></details>
+<details class="item" id="sim-93"><summary><span class="num">093</span><span class="q">¿Cómo afecta a los pulmones la bronquiectasia?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lóbulos inferiores bilateralmente, en vías respiratorias de trayecto vertical; bronquios dilatados hasta 4 veces su tamaño, seguibles hasta la pleura, llenos de secreciones mucopurulentas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-94"><summary><span class="num">094</span><span class="q">¿Dónde comienza la fibrosis de la asbestosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En los lóbulos inferiores y subpleurales</p><p class="meta"></p></div></details>
+<details class="item" id="sim-95"><summary><span class="num">095</span><span class="q">¿Cómo se ve macroscópicamente la silicosis avanzada?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La cicatrización contrae el lóbulo superior hasta formar una masa pequeña y oscura, con denso engrosamiento pleural</p><p class="meta"></p></div></details>
+<details class="item" id="sim-96"><summary><span class="num">096</span><span class="q">¿Cómo es el granuloma de la sarcoidosis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Granuloma no necrosante bien formado, de macrófagos epitelioides densamente agrupados con células gigantes; la necrosis central es poco frecuente</p><p class="meta"></p></div></details>
+<details class="item" id="sim-97"><summary><span class="num">097</span><span class="q">¿Cómo es la histología subaguda de la neumonitis por hipersensibilidad?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neumonitis intersticial con linfocitos, células plasmáticas y macrófagos (los eosinófilos son poco frecuentes), con granulomas no necrosantes</p><p class="meta"></p></div></details>
+<details class="item" id="sim-98"><summary><span class="num">098</span><span class="q">¿Qué porcentaje de los émbolos causa un infarto?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Aproximadamente 10%</p><p class="meta"></p></div></details>
+<details class="item" id="sim-99"><summary><span class="num">099</span><span class="q">¿Cómo se define la hipertensión pulmonar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Presión arterial pulmonar media igual o mayor a 25 mmHg en reposo</p><p class="meta"></p></div></details>
+<details class="item" id="sim-100"><summary><span class="num">100</span><span class="q">¿Cuáles son los dos patrones anatómicos de la neumonía bacteriana?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Bronconeumonía lobulillar (consolidación parcheada) · neumonía lobular (consolidación de un gran parte o todo un lóbulo)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-101"><summary><span class="num">101</span><span class="q">¿Dónde se localizan los abscesos pulmonares por aspiración?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En el lado derecho (el bronquio principal derecho sigue una trayectoria más vertical) y son únicos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-102"><summary><span class="num">102</span><span class="q">¿Cómo se ve Histoplasma capsulatum en los tejidos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Levaduras pequeñas que llenan los fagocitos, en gemación con base fina en forma de pera, demostrables con tinción de plata dentro de granulomas pulmonares laminados</p><p class="meta"></p></div></details>
+<details class="item" id="sim-103"><summary><span class="num">103</span><span class="q">¿Qué superlativos tiene el cáncer de pulmón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El que se diagnostica con mayor frecuencia y la primera causa de mortalidad por cáncer en el mundo</p><p class="meta"></p></div></details>
+<details class="item" id="sim-104"><summary><span class="num">104</span><span class="q">¿Cuáles son los tres subtipos histológicos principales del carcinoma de pulmón?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adenocarcinoma (el más frecuente) · carcinoma epidermoide · carcinoma de células pequeñas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-105"><summary><span class="num">105</span><span class="q">¿Cuáles son los tipos de mesotelioma maligno?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Epitelioide (60-80%) · sarcomatoide (10-20%) · bifásico (10-15%)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-106"><summary><span class="num">106</span><span class="q">¿Qué es la gingivitis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Inflamación de la mucosa oral que rodea los dientes, causada por la acumulación de placa dental y cálculos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-107"><summary><span class="num">107</span><span class="q">¿Cuáles son los tumores de la nariz, los senos nasales y la nasofaringe?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Angiofibroma nasofaríngeo · papiloma nasosinusal · neuroblastoma olfativo (estesioneuroblastoma) · carcinoma de la línea media NUT · carcinoma nasofaríngeo</p><p class="meta"></p></div></details>
+<details class="item" id="sim-108"><summary><span class="num">108</span><span class="q">¿De dónde surge el neuroblastoma olfativo?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">De células olfatorias neuroectodérmicas de la mucosa, particularmente en la parte superior de la cavidad nasal</p><p class="meta"></p></div></details>
+<details class="item" id="sim-109"><summary><span class="num">109</span><span class="q">¿Cómo se forma el mucocele?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Traumatismo o bloqueo del conducto salival que permite la filtración de saliva al tejido conjuntivo circundante</p><p class="meta"></p></div></details>
+<details class="item" id="sim-110"><summary><span class="num">110</span><span class="q">¿Qué distingue al cáncer de la úlcera péptica en la morfología?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Los márgenes sobreelevados son más característicos de los cánceres; la úlcera péptica es de base lisa y limpia</p><p class="meta"></p></div></details>
+<details class="item" id="sim-111"><summary><span class="num">111</span><span class="q">¿Cuál es la neoplasia maligna más frecuente del estómago?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Adenocarcinoma gástrico</p><p class="meta"></p></div></details>
+<details class="item" id="sim-112"><summary><span class="num">112</span><span class="q">¿Cómo se reconocen las células en anillo de sello al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Grandes vacuolas de mucina citoplásmica que desplazan el núcleo falciforme a la periferia, sin formación de glándulas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-113"><summary><span class="num">113</span><span class="q">¿Qué es el megacolon tóxico?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Dilatación del colon por inflamación de la muscular propia y disfunción neuromuscular en casos graves de colitis ulcerosa, con riesgo considerable de perforación</p><p class="meta"></p></div></details>
+<details class="item" id="sim-114"><summary><span class="num">114</span><span class="q">¿Cuáles son las principales causas de cirrosis en la clase?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hepatitis B crónica · hepatitis C crónica · hígado graso no alcohólico · hepatopatía alcohólica</p><p class="meta"></p></div></details>
+<details class="item" id="sim-115"><summary><span class="num">115</span><span class="q">¿Cuáles son las secuelas graves de la insuficiencia hepática?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Coagulopatía · encefalopatía · hipertensión portal · varices esofágicas sangrantes · síndrome hepatorrenal · hipertensión portopulmonar</p><p class="meta"></p></div></details>
+<details class="item" id="sim-116"><summary><span class="num">116</span><span class="q">¿Cómo se transmite la hepatitis B y qué características tiene?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Parenteral, contacto sexual y perinatal; ADN parcialmente circular; incubación 2-26 semanas; crónica en 5-10%; diagnóstico con HBsAg, anticuerpos anti-HBcAg o PCR para ADN</p><p class="meta"></p></div></details>
+<details class="item" id="sim-117"><summary><span class="num">117</span><span class="q">¿Qué es la emperipolesis?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Linfocitos y células plasmáticas dentro del citoplasma de los hepatocitos, en la limitante portal de la hepatitis autoinmunitaria</p><p class="meta"></p></div></details>
+<details class="item" id="sim-118"><summary><span class="num">118</span><span class="q">¿Qué fármacos producen esteatosis microvesicular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tetraciclina · ácido valproico · zidovudina</p><p class="meta"></p></div></details>
+<details class="item" id="sim-119"><summary><span class="num">119</span><span class="q">¿Qué célula inflamatoria predomina en la hepatitis alcohólica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neutrófilos, más prominentes que en la esteatohepatitis no alcohólica, que rodean los hepatocitos balonizados</p><p class="meta"></p></div></details>
+<details class="item" id="sim-120"><summary><span class="num">120</span><span class="q">¿Cómo es la cirrosis alcohólica «quemada»?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Micronodular (nódulos ~3 mm), con pequeños nódulos atrapados en tejido fibroso azul (tricrómico) y sin grasa residual; puede dar tinte verdoso por colestasis</p><p class="meta"></p></div></details>
+<details class="item" id="sim-121"><summary><span class="num">121</span><span class="q">¿Cómo se ve la colangitis ascendente?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neutrófilos dentro del revestimiento epitelial del conducto biliar y en su luz</p><p class="meta"></p></div></details>
+<details class="item" id="sim-122"><summary><span class="num">122</span><span class="q">¿Cómo se agrupan las causas principales de colestasis neonatal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Enfermedad biliar obstructiva (atresia biliar) · etiologías no obstructivas (escasez de conductos, enfermedades infecciosas o metabólicas, defectos del transportador biliar, hepatitis neonatal idiopática)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-123"><summary><span class="num">123</span><span class="q">¿Cuál es la complicación temida de la colangitis esclerosante primaria?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El colangiocarcinoma, tras una neoplasia intraepitelial biliar</p><p class="meta"></p></div></details>
+<details class="item" id="sim-124"><summary><span class="num">124</span><span class="q">¿Qué superlativos tiene el adenoma hepatocelular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neoplasia benigna que ocurre habitualmente en mujeres jóvenes y está fuertemente asociada al uso de anticonceptivos orales y esteroides anabolizantes</p><p class="meta"></p></div></details>
+<details class="item" id="sim-125"><summary><span class="num">125</span><span class="q">¿Cuáles son las lesiones precursoras del carcinoma hepatocelular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Cambio de células grandes · cambio de células pequeñas · nódulos displásicos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-126"><summary><span class="num">126</span><span class="q">¿Cuál es la tríada de la variante fibrolaminar del carcinoma hepatocelular?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Células grandes poligonales con citoplasma granular oncocítico · núcleos vesiculares con nucléolo prominente · laminillas paralelas de haces de colágeno denso</p><p class="meta"></p></div></details>
+<details class="item" id="sim-127"><summary><span class="num">127</span><span class="q">¿Qué es la hidropesía de la vesícula biliar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Vesícula atrófica, con obstrucción crónica y a menudo dilatada, que contiene solo secreciones claras</p><p class="meta"></p></div></details>
+<details class="item" id="sim-128"><summary><span class="num">128</span><span class="q">¿Cómo es el estroma de la neoplasia quística mucinosa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Estroma denso "ovárico"</p><p class="meta"></p></div></details>
+<details class="item" id="sim-129"><summary><span class="num">129</span><span class="q">¿Qué segmento afecta preferentemente la LTA tóxica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Los túbulos contorneados proximales</p><p class="meta"></p></div></details>
+<details class="item" id="sim-130"><summary><span class="num">130</span><span class="q">¿Qué significan los cambios sarcomatoides en el carcinoma renal?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Son infrecuentes en todos los tipos, pero representan una característica claramente fatídica</p><p class="meta"></p></div></details>
+<details class="item" id="sim-131"><summary><span class="num">131</span><span class="q">¿Cuál es el tipo VPH-negativo más común de carcinoma de pene?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El carcinoma epidermoide convencional (habitual): casi la mitad de todos los cánceres de pene</p><p class="meta"></p></div></details>
+<details class="item" id="sim-132"><summary><span class="num">132</span><span class="q">¿En qué zona surge la HBP y cómo comprime la uretra?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">En la zona de transición; comprime la uretra hasta formar un orificio en forma de hendidura</p><p class="meta"></p></div></details>
+<details class="item" id="sim-133"><summary><span class="num">133</span><span class="q">¿Qué estructuras son frecuentes en todos los tumores serosos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Las calcificaciones concéntricas: cuerpos de psamoma</p><p class="meta"></p></div></details>
+<details class="item" id="sim-134"><summary><span class="num">134</span><span class="q">¿Qué marcador inmunohistoquímico caracteriza al tumor de granulosa?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">La inhibina</p><p class="meta"></p></div></details>
+<details class="item" id="sim-135"><summary><span class="num">135</span><span class="q">¿Cómo se ve la mola hidatidiforme completa al macroscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Útero muy distendido por vellosidades coriónicas vesiculosas agrandadas</p><p class="meta"></p></div></details>
+<details class="item" id="sim-136"><summary><span class="num">136</span><span class="q">¿Cómo se ve la adenosis esclerosante al microscopio?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Lobulillo aumentado de tamaño con ácinos comprimidos y distorsionados por estroma denso, dispuestos en remolino y con margen externo bien delimitado (a diferencia del carcinoma); puede haber calcificaciones</p><p class="meta"></p></div></details>
+<details class="item" id="sim-137"><summary><span class="num">137</span><span class="q">¿Qué carcinoma subyace a la enfermedad de Paget con masa palpable?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Carcinoma infiltrante, generalmente negativo para RE y sobreexpresor de HER2</p><p class="meta"></p></div></details>
+<details class="item" id="sim-138"><summary><span class="num">138</span><span class="q">¿Qué signos cutáneos producen los carcinomas grandes de mama?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Retracción de la piel (hoyuelos) por invasión de la dermis y retracción del pezón cuando afecta la parte central; pueden fijarse a la pared torácica</p><p class="meta"></p></div></details>
+<details class="item" id="sim-139"><summary><span class="num">139</span><span class="q">¿Qué secreta el adenoma somatótropo y qué produce?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">GH; gigantismo en niños y acromegalia en adultos</p><p class="meta"></p></div></details>
+<details class="item" id="sim-140"><summary><span class="num">140</span><span class="q">¿Cuáles son las causas de tirotóxicosis asociadas a hiperfunción de la glándula?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Hiperplasia difusa por enfermedad de Graves (~85%) · bocio hiperfuncional · adenoma tiroideo hiperfuncional</p><p class="meta"></p></div></details>
+<details class="item" id="sim-141"><summary><span class="num">141</span><span class="q">¿Qué lesión de nueva descripción integra la categoría del carcinoma papilar?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Neoplasia tiroidea folicular no invasiva con características nucleares de tipo papilar, de bajo grado y riesgo de recidiva tan bajo que se eliminó el término "carcinoma"</p><p class="meta"></p></div></details>
+<details class="item" id="sim-142"><summary><span class="num">142</span><span class="q">¿Cuál es la principal causa de hipercalcemia sintomática?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Las neoplasias malignas, por metástasis osteolíticas o proteína relacionada con la PTH</p><p class="meta"></p></div></details>
+<details class="item" id="sim-143"><summary><span class="num">143</span><span class="q">¿Qué proporción de gastrinomas es maligna y cuál se asocia a MEN-1?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Más de la mitad invasivos o metastatizados al diagnóstico; ~25% asociados a MEN-1</p><p class="meta"></p></div></details>
+<details class="item" id="sim-144"><summary><span class="num">144</span><span class="q">¿Qué porcentaje de corteza debe estar comprometido para la insuficiencia clínica?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Al menos el 90% de la corteza suprarrenal</p><p class="meta"></p></div></details>
+<details class="item" id="sim-145"><summary><span class="num">145</span><span class="q">¿Cuáles son los tipos de melanoma?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Extensivo superficial · nodular · lentigo maligno · acral lentiginoso</p><p class="meta"></p></div></details>
+<details class="item" id="sim-146"><summary><span class="num">146</span><span class="q">¿Con qué se pueden confundir los carcinomas ecrinos y apocrinos?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Con el adenocarcinoma metastásico, por su tendencia a formar estructuras glandulares</p><p class="meta"></p></div></details>
+<details class="item" id="sim-147"><summary><span class="num">147</span><span class="q">¿Cuáles son los tipos de dermatitis de la interfase según el profesor?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Tipo degeneración vacuolar · tipo liquenoide (y sus combinaciones con espongiosis y psoriasiforme)</p><p class="meta"></p></div></details>
+<details class="item" id="sim-148"><summary><span class="num">148</span><span class="q">¿Cuáles son las infecciones cutáneas de la clase?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Verrugas · molusco contagioso · impétigo · infecciones micóticas superficiales</p><p class="meta"></p></div></details>
+<details class="item" id="sim-149"><summary><span class="num">149</span><span class="q">¿Qué virus produce la verruga vulgar y qué cambios muestra?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">Virus del papiloma humano; hiperplasia papilomatosa con palidez nuclear y gránulos de queratohialina</p><p class="meta"></p></div></details>
+<details class="item" id="sim-150"><summary><span class="num">150</span><span class="q">¿Cómo invadi el condrosarcoma convencional el hueso?</span><span class="chev" aria-hidden="true"></span></summary><div class="a"><p class="ans">El cartílago neoplásico infiltra el espacio medular y rodea las trabéculas óseas preexistentes; se disemina a través de la corteza</p><p class="meta"></p></div></details>
+</section></section>
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Banco construido desde las presentaciones del profesor. Las citas remiten a la diapositiva o a la página de los apuntes.</p>
+  <p><a href="../creditos.html">Créditos y fuentes de las figuras</a></p>
+</footer>
+
+<script>
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
+
+(function(){
+  const items = Array.from(document.querySelectorAll('details.item'));
+  if (!items.length) return;
+  const total = items.length;
+  const count = document.getElementById('count');
+  const fill = document.getElementById('barFill');
+  const search = document.getElementById('search');
+  const sections = Array.from(document.querySelectorAll('main section[data-items]'));
+
+  function abiertos(){ return items.filter(d => d.open).length; }
+  function pintar(){
+    const n = abiertos();
+    if (count) count.textContent = n + ' de ' + total + ' respuestas';
+    if (fill) fill.style.width = (100 * n / total) + '%';
+  }
+  items.forEach(d => d.addEventListener('toggle', pintar));
+  pintar();
+
+  document.querySelectorAll('[data-abrir]').forEach(b => b.addEventListener('click', () => {
+    items.forEach(d => { if (d.hidden !== true) d.open = b.dataset.abrir === '1'; });
+    pintar();
+  }));
+
+  if (search) search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    let visibles = 0;
+    items.forEach(d => {
+      const txt = d.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      const ok = !q || txt.includes(q);
+      d.hidden = !ok;
+      if (ok) visibles++;
+    });
+    sections.forEach(s => {
+      const hay = Array.from(s.querySelectorAll('details.item')).some(d => !d.hidden);
+      s.hidden = !hay && !!q;
+    });
+    if (count) count.textContent = visibles + ' de ' + total + ' a la vista';
+  });
+})();
+</script>
+</body>
+</html>
