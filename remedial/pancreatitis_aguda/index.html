@@ -1,230 +1,580 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-CL" data-theme="light">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Guía de Estudio: Pancreatitis aguda</title>
-<style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pancreatitis aguda · Remedial · Anatomía Patológica UBB</title>
+<meta name="description" content="Guía de estudio de pancreatitis aguda: morfología, Atlanta 2012, ACG 2024 y literatura Q1.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Pancreatitis aguda · Remedial · Anatomía Patológica UBB">
+<meta property="og:description" content="Guía de estudio de pancreatitis aguda: morfología, Atlanta 2012, ACG 2024 y literatura Q1.">
+<meta property="og:type" content="website">
+<style>  :root{
+    --bg:#f6f4ee;
+    --surface:#fffdf8;
+    --surface-2:#efeae0;
+    --surface-3:#e6dfd1;
+    --ink:#1d2a2e;
+    --muted:#5d6b70;
+    --line:#d8d1c3;
+    --brand:#7f1d1d;
+    --brand-2:#a33a3a;
+    --brand-3:#f7e4e4;
+    --accent:#b45309;
+    --accent-2:#fef3c7;
+    --rose:#9f1239;
+    --rose-2:#ffe4e6;
+    --blue:#1e3a8a;
+    --blue-2:#dbeafe;
+    --shadow:0 10px 30px rgba(20,40,40,.08);
+    --radius:16px;
+    --serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;
+    --sans:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  [data-theme="dark"]{
+    --bg:#0f1617;
+    --surface:#162022;
+    --surface-2:#1d2a2c;
+    --surface-3:#263638;
+    --ink:#e8eeec;
+    --muted:#a7b6b2;
+    --line:#2c3c3d;
+    --brand:#5eead4;
+    --brand-2:#2dd4bf;
+    --brand-3:#123330;
+    --accent:#fbbf24;
+    --accent-2:#3a2a0a;
+    --rose:#fb7185;
+    --rose-2:#3b1119;
+    --blue:#93c5fd;
+    --blue-2:#12233f;
+    --shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:var(--sans);
+    line-height:1.65;
+    color:var(--ink);
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--brand-2);text-decoration-thickness:1px;text-underline-offset:2px}
+  a:hover{color:var(--brand)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--surface);color:var(--ink);
+    padding:.7rem 1rem;z-index:100;border:1px solid var(--line);border-radius:0 0 10px 0
+  }
+  .skip-link:focus{left:0}
+
+  /* HERO */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 85% -10%,rgba(255,255,255,.16),transparent 60%),
+      linear-gradient(135deg,#2a0d12 0%,#4a1218 55%,#a33a3a 100%);
+    color:#f7fbfa;
+    padding:clamp(2rem,5vw,4.2rem) clamp(1.2rem,4vw,3rem) clamp(2.4rem,5vw,3.6rem);
+    position:relative;
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border:1px solid rgba(255,255,255,.18);border-radius:50%;
+    box-shadow:0 0 0 40px rgba(255,255,255,.04),0 0 0 90px rgba(255,255,255,.03);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1120px;margin:0 auto;position:relative;z-index:1}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+    color:#e7c4c4;font-weight:700;margin:0 0 1rem
+  }
+  .eyebrow::before{content:"";width:28px;height:1px;background:#e7c4c4;display:inline-block}
+  .hero h1{
+    font-family:var(--serif);
+    font-size:clamp(2rem,5.4vw,4rem);
+    line-height:1.06;
+    margin:0 0 .7rem;
+    letter-spacing:-.02em;
+    max-width:15ch;
+    text-wrap:balance;
+  }
+  .hero .lede{
+    font-size:clamp(1.02rem,2vw,1.28rem);
+    max-width:70ch;color:#d7f1ec;margin:.4rem 0 1.6rem
+  }
+  .hero .lede em{color:#fff}
+  .meta-grid{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+    gap:.75rem;margin:1.6rem 0 1.2rem;max-width:1000px
+  }
+  .meta-grid div{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.16);
+    border-radius:12px;padding:.7rem .85rem;backdrop-filter:blur(3px)
+  }
+  .meta-grid span{
+    display:block;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;
+    color:#a8dfd6;font-weight:700;margin-bottom:.2rem
+  }
+  .meta-grid strong{font-size:.92rem;font-weight:600;color:#f7fbfa;line-height:1.35}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem}
+  .btn{
+    appearance:none;border:1px solid rgba(255,255,255,.28);
+    background:rgba(255,255,255,.10);color:#fff;
+    padding:.62rem .95rem;border-radius:10px;font:inherit;font-size:.9rem;font-weight:650;
+    cursor:pointer;transition:background .15s ease,transform .15s ease
+  }
+  .btn:hover{background:rgba(255,255,255,.2);transform:translateY(-1px)}
+  .btn.primary{background:#fff;color:#0b4a45;border-color:#fff}
+  .btn.primary:hover{background:#e9fbf6}
+
+  /* LAYOUT */
+  .shell{
+    max-width:1420px;margin:0 auto;
+    display:grid;grid-template-columns:290px minmax(0,1fr);
+    gap:clamp(1rem,3vw,2.4rem);
+    padding:2rem clamp(1rem,3vw,2rem) 4rem;
+    align-items:start;
+  }
+  .sidebar{
+    position:sticky;top:1rem;align-self:start;
+    max-height:calc(100vh - 2rem);overflow:auto;
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);padding:1rem;
+    box-shadow:var(--shadow);
+    scrollbar-width:thin;
+  }
+  .sidebar h2{
+    font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--muted);margin:.2rem 0 .7rem
+  }
+  .toc{list-style:none;margin:0;padding:0;font-size:.9rem}
+  .toc li{margin:.12rem 0}
+  .toc a{
+    display:block;padding:.42rem .55rem;border-radius:8px;color:var(--ink);
+    text-decoration:none;border-left:3px solid transparent;line-height:1.3
+  }
+  .toc a:hover{background:var(--surface-2)}
+  .toc a.active{background:var(--brand-3);border-left-color:var(--brand-2);font-weight:700;color:var(--brand)}
+  .toc .figs{
+    margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--line);
+    display:flex;flex-wrap:wrap;gap:.35rem;align-items:center;font-size:.82rem;color:var(--muted)
+  }
+  .toc .figs a{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:1.7rem;height:1.7rem;border:1px solid var(--line);border-radius:7px;
+    padding:0;background:var(--surface-2);font-weight:700;color:var(--brand)
+  }
+  main{min-width:0}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.1rem,2.6vw,2rem);box-shadow:var(--shadow);margin:1.35rem 0;
+    scroll-margin-top:1rem;
+  }
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .section-kicker{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;
+    color:var(--brand-2);font-weight:800;margin-bottom:.45rem
+  }
+  .section-kicker .n{
+    display:inline-flex;align-items:center;justify-content:center;
+    min-width:1.55rem;height:1.55rem;padding:0 .35rem;border-radius:6px;
+    background:var(--brand);color:#fff;font-size:.75rem;letter-spacing:0
+  }
+  h2{
+    font-family:var(--serif);font-size:clamp(1.55rem,3.2vw,2.2rem);
+    line-height:1.15;margin:.1rem 0 .8rem;letter-spacing:-.015em;text-wrap:balance
+  }
+  h3{font-family:var(--serif);font-size:clamp(1.18rem,2.2vw,1.45rem);line-height:1.25;margin:1.6rem 0 .55rem}
+  h4{font-size:1rem;margin:1.2rem 0 .4rem;letter-spacing:.01em}
+  p{margin:.65rem 0}
+  ul,ol{margin:.55rem 0 .8rem;padding-left:1.35rem}
+  li{margin:.28rem 0}
+  li::marker{color:var(--brand-2)}
+  strong{font-weight:750}
+  em{font-style:italic}
+  .cite{
+    display:inline-block;font-size:.74rem;font-weight:700;line-height:1.2;
+    color:var(--brand);background:var(--brand-3);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent);
+    padding:.08rem .38rem;border-radius:5px;white-space:nowrap;vertical-align:.08em
+  }
+  .small{font-size:.88rem;color:var(--muted)}
+  .th-abbr{display:none}
+  .muted{color:var(--muted)}
+
+  /* CALLOUTS */
+  .keybox,.databox,.warnbox,.quotebox{
+    border-radius:12px;padding:1rem 1.05rem;margin:1rem 0;border:1px solid var(--line)
+  }
+  .keybox{background:var(--brand-3);border-left:5px solid var(--brand-2)}
+  .databox{background:var(--accent-2);border-left:5px solid var(--accent)}
+  .warnbox{background:var(--rose-2);border-left:5px solid var(--rose)}
+  .quotebox{background:var(--surface-2);border-left:5px solid var(--blue);font-family:var(--serif);font-size:1.05rem}
+  .box-title{
+    display:block;font-family:var(--sans);font-size:.72rem;letter-spacing:.11em;
+    text-transform:uppercase;font-weight:800;margin-bottom:.35rem
+  }
+  .keybox .box-title{color:var(--brand)}
+  .databox .box-title{color:var(--accent)}
+  .warnbox .box-title{color:var(--rose)}
+  .quotebox .box-title{color:var(--blue)}
+
+  /* GRIDS */
+  .grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1rem 0}
+  .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.85rem;margin:1rem 0}
+  .stat{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;
+    padding:.9rem 1rem
+  }
+  .stat b{display:block;font-family:var(--serif);font-size:1.65rem;line-height:1.1;color:var(--brand)}
+  .stat span{display:block;font-size:.82rem;color:var(--muted);margin-top:.25rem}
+  .mini-card{
+    background:var(--surface-2);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem
+  }
+  .mini-card h4{margin:.05rem 0 .35rem;font-size:.98rem}
+  .mini-card p,.mini-card ul{font-size:.9rem;margin:.35rem 0}
+  .tag{
+    display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.04em;
+    padding:.15rem .5rem;border-radius:999px;background:var(--brand-3);color:var(--brand);
+    border:1px solid color-mix(in srgb,var(--brand-2) 25%,transparent)
+  }
+  .tag.amber{background:var(--accent-2);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent)}
+  .tag.rose{background:var(--rose-2);color:var(--rose);border-color:color-mix(in srgb,var(--rose) 25%,transparent)}
+
+  /* TABLES */
+  .table-wrap{
+    overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:1rem 0;
+    background:var(--surface);-webkit-overflow-scrolling:touch
+  }
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:720px}
+  caption{
+    caption-side:top;text-align:left;padding:.8rem .9rem .2rem;
+    font-size:.82rem;color:var(--muted);font-weight:600
+  }
+  th,td{padding:.62rem .7rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+  th{
+    background:var(--surface-2);font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);font-weight:800;position:sticky;top:0;z-index:1
+  }
+  tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface-2) 45%,var(--surface))}
+  tbody tr:hover td{background:var(--brand-3)}
+  td.nw{white-space:nowrap}
+  .t1{min-width:1180px;font-size:.8rem}
+  .t1 th,.t1 td{padding:.5rem .55rem}
+  .t1 td:first-child{font-weight:650}
+
+  /* FIGURES */
+  figure.diagram{
+    margin:1.25rem 0;background:#fbfaf6;border:1px solid #d8d1c3;border-radius:14px;
+    padding:1rem;color:#1d2a2e;box-shadow:0 4px 16px rgba(20,40,40,.05)
+  }
+  figure.diagram svg{display:block;width:100%;height:auto}
+  figure.diagram figcaption{font-size:.86rem;color:#5d6b70;margin:.75rem .15rem 0;line-height:1.5}
+  figure.diagram figcaption b{color:#1d2a2e}
+  .fig-label{
+    display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;
+    font-weight:800;color:#7f1d1d;background:#f7e4e4;border:1px solid #b7e4da;
+    padding:.15rem .5rem;border-radius:999px;margin-bottom:.6rem
+  }
+
+  /* DETAILS Q&A */
+  details.qa{
+    border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+    padding:.2rem .9rem;margin:.55rem 0
+  }
+  details.qa summary{
+    cursor:pointer;font-weight:700;padding:.65rem 0;list-style:none;
+    display:flex;gap:.55rem;align-items:flex-start
+  }
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{
+    content:"+";flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;
+    width:1.35rem;height:1.35rem;border-radius:6px;background:var(--brand);color:#fff;
+    font-weight:800;font-size:.95rem;line-height:1;margin-top:.1rem
+  }
+  details.qa[open] summary::before{content:"−"}
+  details.qa .answer{padding:.1rem 0 .9rem 1.95rem;font-size:.94rem}
+  details.qa .answer p:first-child{margin-top:0}
+  .qa-tools{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1rem}
+  .qa-tools button{
+    font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+    background:var(--surface);color:var(--ink);border:1px solid var(--line);
+    padding:.4rem .65rem;border-radius:8px
+  }
+  .qa-tools button:hover{background:var(--brand-3);border-color:var(--brand-2)}
+
+  /* CHECKLIST */
+  .checklist{list-style:none;padding-left:0}
+  .checklist li{padding-left:1.7rem;position:relative;margin:.45rem 0}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:.05rem;color:var(--brand-2);font-weight:900
+  }
+
+  /* FOOTER */
+  footer{
+    border-top:1px solid var(--line);background:var(--surface);
+    padding:2rem clamp(1rem,4vw,3rem);color:var(--muted);font-size:.86rem
+  }
+  footer .foot-inner{max-width:1120px;margin:0 auto;display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+  footer strong{color:var(--ink)}
+
+  @media (max-width:980px){
+    .shell{grid-template-columns:1fr;padding-top:1.2rem}
+    .sidebar{position:static;max-height:none;order:-1}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.1rem}
+  }
+  @media (max-width:560px){
+    .hero h1{max-width:none}
+    .meta-grid{grid-template-columns:1fr}
+    .card{padding:1rem}
+    table{font-size:.82rem}
+  }
+  @media print{
+    :root{--bg:#fff;--surface:#fff;--surface-2:#f3f3f3;--surface-3:#eee;--ink:#111;--muted:#444;--line:#bbb;--shadow:none}
+    @page{margin:12mm}
+    body{background:#fff;font-size:10.5pt}
+    .table-wrap{overflow:visible!important;border:none!important}
+    table{min-width:0!important;width:100%!important;font-size:6.4pt!important;table-layout:fixed}
+    .t1{min-width:0!important;font-size:6.4pt!important}
+    .t1 th:nth-child(1){width:13%}
+    .t1 th:nth-child(2){width:6%}
+    .t1 th:nth-child(3){width:11%}
+    .t1 th:nth-child(4){width:11%}
+    .t1 th:nth-child(5){width:7%}
+    .t1 th:nth-child(6){width:6%}
+    .t1 th:nth-child(7){width:17%}
+    .t1 th:nth-child(8){width:18%}
+    .t1 th:nth-child(9){width:7%}
+    th,td{padding:.2rem .2rem!important;word-break:normal;overflow-wrap:anywhere;hyphens:auto}
+    th{position:static!important;word-break:normal!important;overflow-wrap:normal!important;hyphens:none!important}
+    thead{display:table-header-group}
+    .hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #111}
+    .hero .lede,.meta-grid span{color:#333}
+    .meta-grid div{background:#f4f4f4;border-color:#ccc}
+    .meta-grid strong{color:#111}
+    .hero-actions,.sidebar,.skip-link,.qa-tools{display:none!important}
+    .shell{display:block;max-width:none;padding:0}
+    .card{box-shadow:none;border:1px solid #ccc;break-inside:avoid;page-break-inside:avoid}
+    h2,h3{break-after:avoid}
+    figure.diagram,.table-wrap,details.qa{break-inside:avoid;page-break-inside:avoid}
+    .th-full{display:none}
+    .th-abbr{display:inline}
+    a{color:#111;text-decoration:none}
+  }
+  p,li,td,figcaption{text-wrap:pretty}
+  blockquote{
+    margin:1.1rem 0;padding:.9rem 1.1rem;background:var(--surface-2);
+    border-left:4px solid var(--brand-2);border-radius:0 12px 12px 0;color:var(--ink)
+  }
+  blockquote p{margin:.4rem 0}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1.2rem 0}
+  .guide-grid a{display:block;text-decoration:none;color:inherit;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .15s ease,border-color .15s ease}
+  .guide-grid a:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+  .guide-grid a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .guide-grid .gn{font-family:var(--serif);font-size:1.6rem;color:var(--brand-2);line-height:1}
+  .guide-grid h3{margin:.3rem 0 .4rem;font-size:1.05rem;font-family:var(--sans);font-weight:700;color:var(--ink)}
+  .guide-grid p{margin:0;font-size:.9rem;color:var(--muted)}
+  .badges{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .badges span{font-size:.72rem;font-weight:700;letter-spacing:.03em;background:var(--brand-3);
+    color:var(--brand);border-radius:999px;padding:.18rem .55rem}
+  caption{caption-side:top;text-align:left;font-size:.82rem;font-weight:700;color:var(--muted);padding:.2rem .2rem .5rem}
+
+/* ===== Anatomía Patológica: paleta burdeos sobre el sistema visual de Semio C3 ===== */
 :root{
-  --bg:#f1ede4; --paper:#fffdf8; --ink:#22262b; --muted:#626a73;
-  --line:#d8d0c2; --accent:#0b6b5b; --accent2:#8a4b2a;
-  --tip:#e7f2ec; --warn:#fbf1d8; --trap:#fbe8e5; --note:#e8eff7;
-  --code:#f1ece2;
+  --bg:#f7f2ea;
+  --surface:#fffdf8;
+  --surface-2:#f0e7db;
+  --surface-3:#e6d8c7;
+  --ink:#241b1c;
+  --muted:#6d5b5c;
+  --line:#d9c9b8;
+  --brand:#7f1d1d;
+  --brand-2:#a33a3a;
+  --brand-3:#f7e4e4;
+  --accent:#b45309;
+  --accent-2:#fef3c7;
+  --rose:#9f1239;
+  --rose-2:#ffe4e6;
+  --blue:#1e3a8a;
+  --blue-2:#dbeafe;
+  --shadow:0 10px 30px rgba(60,20,20,.09);
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font:17px/1.68 Georgia,"Times New Roman",serif;}
-#side{position:fixed;top:0;left:0;bottom:0;width:276px;overflow-y:auto;
-  background:#e9e3d6;border-right:1px solid var(--line);padding:22px 14px 40px}
-#side .brand{font:700 12px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 10px 4px}
-#side .sub{font:12.5px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  color:var(--muted);margin:0 10px 16px}
-#side a{display:block;color:#3d464f;text-decoration:none;padding:6px 10px;border-radius:6px;
-  font:13.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-#side a:hover{background:#ded7c8;color:#111}
-#side a.on{background:#d7e8e2;color:var(--accent);font-weight:600}
-#side .sep{height:1px;background:var(--line);margin:14px 10px}
-#main{margin-left:276px;padding:26px 46px 120px;max-width:1040px}
-header.hero{background:var(--paper);border:1px solid var(--line);border-radius:14px;
-  padding:30px 34px 26px;margin-bottom:26px;box-shadow:0 2px 0 #00000008}
-header.hero .kicker{font:700 11.5px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
-header.hero h1{font:700 34px/1.15 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  margin:0 0 10px;letter-spacing:-.02em;color:#17252a}
-header.hero .lead{font:16.5px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  color:#4c555e;margin:0;max-width:780px}
-header.hero .meta{font:12.5px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  color:var(--muted);margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
-section{background:var(--paper);border:1px solid var(--line);border-radius:12px;
-  padding:26px 32px 30px;margin:0 0 22px;scroll-margin-top:16px}
-h2{font:700 24px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  margin:0 0 6px;color:#17252a;letter-spacing:-.01em}
-h2 .num{color:var(--accent);font-weight:700;margin-right:8px}
-h3{font:700 17px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  margin:24px 0 6px;color:#243138}
-h4{font:700 14.5px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  margin:18px 0 4px;color:#2d3a42;text-transform:uppercase;letter-spacing:.05em}
-p{margin:8px 0}
-ul,ol{margin:8px 0 8px 22px;padding:0}
-li{margin:4px 0}
-strong{color:#16242a}
-em{color:#3d4a52}
-blockquote.alc{margin:14px 0 0;padding:12px 16px;border-left:4px solid var(--accent);
-  background:var(--tip);border-radius:0 8px 8px 0;font-size:15.5px;color:#33433f}
-blockquote.alc p{margin:4px 0}
-.tip,.warn,.trap,.note{border-radius:9px;padding:12px 15px;margin:14px 0;font-size:15.5px;line-height:1.55}
-.tip{background:var(--tip);border-left:4px solid var(--accent)}
-.warn{background:var(--warn);border-left:4px solid #b07a12}
-.trap{background:var(--trap);border-left:4px solid #a33a2a}
-.note{background:var(--note);border-left:4px solid #3c6e9e}
-.tip b,.warn b,.trap b,.note b{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-table{width:100%;border-collapse:collapse;margin:14px 0;font:14.5px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-th{background:#efe9dd;color:#2a383f;font-weight:700}
-tr:nth-child(even) td{background:#faf7f0}
-td:first-child{font-weight:600;color:#2a383f}
-figure{margin:18px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
-figure img{display:block;width:100%;height:auto}
-figcaption{font:13px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  color:#5a636b;padding:9px 12px;border-top:1px solid var(--line);background:#faf7f0}
-.fig2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:760px){.fig2{grid-template-columns:1fr}}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;
-  background:var(--code);padding:1px 5px;border-radius:4px}
-.small{font-size:14px;color:var(--muted)}
-.kv{display:grid;grid-template-columns:180px 1fr;gap:4px 14px;margin:10px 0;
-  font:14.5px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-.kv dt{font-weight:700;color:#2a383f}
-.kv dd{margin:0}
-details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0;background:#fcfaf5}
-details summary{cursor:pointer;font:600 15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-details[open] summary{margin-bottom:7px}
-details p{margin:6px 0}
-.toc{columns:2;column-gap:28px;margin:8px 0 0 20px;font:14.5px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-.toc a{color:var(--accent);text-decoration:none}
-.toc a:hover{text-decoration:underline}
-@media(max-width:600px){.toc{columns:1}}
-.ref{font:13.5px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
-.ref li{margin:7px 0}
-footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  text-align:center;margin:30px 0 10px}
-.toplink{font:12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--muted);
-  text-decoration:none;float:right}
-.toplink:hover{color:var(--accent)}
-@media(max-width:900px){
-  #side{display:none}
-  #main{margin-left:0;padding:16px 15px 70px}
-  header.hero{padding:22px 20px}
-  header.hero h1{font-size:27px}
-  section{padding:20px 18px 24px}
+[data-theme="dark"]{
+  --bg:#141011;
+  --surface:#1d1617;
+  --surface-2:#261d1e;
+  --surface-3:#322627;
+  --ink:#f0e9e6;
+  --muted:#bda9a6;
+  --line:#3a2c2d;
+  --brand:#fca5a5;
+  --brand-2:#f87171;
+  --brand-3:#3a1414;
+  --accent:#fbbf24;
+  --accent-2:#3a2a0a;
+  --rose:#fb7185;
+  --rose-2:#3b1119;
+  --blue:#93c5fd;
+  --blue-2:#12233f;
+  --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.site-footer{
+  max-width:1280px;margin:0 auto;padding:2rem 1.2rem 3rem;
+  color:var(--muted);font-size:.82rem;line-height:1.6;
+  border-top:1px solid var(--line);
+}
+.site-footer p{margin:.25rem 0}
+.table-source{margin-top:.4rem}
+.exam-list li{margin:.5rem 0}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.2rem;margin:1.4rem 0}
+.cert-card{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s ease,border-color .15s ease}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--brand-2)}
+.cert-card h3{margin:.2rem 0 .6rem;font-size:1.45rem}
+.cert-card p{color:var(--muted);margin:.4rem 0 1rem}
+.cert-card .big{font-family:var(--serif);font-size:2.6rem;color:var(--brand);line-height:1}
+
+/* ===== Figuras de Robbins ===== */
+.fig{
+  margin:1.8rem 0;padding:1rem;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);
+}
+.fig-open{
+  display:block;background:#fff;border-radius:calc(var(--radius) - 4px);
+  overflow:hidden;cursor:zoom-in;line-height:0;text-align:center;
+}
+.fig-open img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto}
+.fig figcaption{margin-top:.85rem;font-size:.9rem;line-height:1.55;color:var(--ink)}
+.fig figcaption strong{color:var(--brand)}
+.fig-source{display:block;margin-top:.35rem;font-size:.78rem;color:var(--muted);line-height:1.45}
+.fig-source a{color:var(--brand);font-weight:600}
+.fig-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));
+  gap:.8rem;margin-top:1rem;
+}
+.fig-thumb{
+  display:flex;flex-direction:column;gap:.35rem;text-decoration:none;
+  color:var(--muted);font-size:.78rem;background:#fff;border:1px solid var(--line);
+  border-radius:calc(var(--radius) - 4px);padding:.4rem;
+  transition:border-color .15s ease,transform .15s ease;
+}
+.fig-thumb:hover{border-color:var(--brand-2);transform:translateY(-1px)}
+.fig-thumb img{width:100%;height:120px;object-fit:contain;background:#fff}
+.fig-thumb span{text-align:center;font-weight:700;color:var(--brand)}
+.fig-dialog{
+  position:fixed;inset:0;margin:auto;width:fit-content;height:fit-content;
+  max-width:min(96vw,1500px);max-height:92dvh;overflow:auto;overscroll-behavior:contain;
+  background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1rem;box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+.fig-dialog::backdrop{background:rgba(20,16,17,.82)}
+.fig-dialog img{
+  display:block;max-width:min(94vw,1400px);max-height:80vh;width:auto;height:auto;
+  margin:0 auto;background:#fff;
+}
+.fig-dialog p{margin:.8rem 0 0;color:var(--muted);font-size:.9rem;line-height:1.5}
+.fig-dialog-close{
+  position:absolute;top:.6rem;right:.6rem;z-index:2;
+  background:var(--brand);color:#fff;border:0;border-radius:999px;
+  padding:.3rem .8rem;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;
+}
+@media(max-width:600px){
+  .fig{padding:.6rem;margin:1.2rem 0}
+  .fig-grid{grid-template-columns:repeat(2,1fr)}
+  .fig-thumb img{height:90px}
 }
 @media print{
-  #side,.toplink{display:none!important}
-  body{background:#fff;font-size:11pt}
-  #main{margin:0;max-width:none;padding:0}
-  section{border:0;border-radius:0;padding:0;margin:0 0 16pt;page-break-before:auto}
-  h2{break-after:avoid}
-  h3{break-after:avoid}
-  header.hero{border:0;box-shadow:none;padding:0 0 12pt;margin-bottom:12pt}
-  a{color:inherit;text-decoration:none}
-  details{border:0;padding:0}
-  details:not([open]) summary{list-style:none}
-  details:not([open]) summary::after{content:" (respuesta en la versión digital)";color:#666;font-weight:400}
-  .tip,.warn,.trap,.note{break-inside:avoid}
-  #indice{break-inside:avoid;page-break-inside:avoid}
-  #bibliografia{page-break-before:always}
-  table{font-size:9.5pt}
-  figure{break-inside:avoid}
-  figure img{max-height:58vh;object-fit:contain}
-  .fig2{grid-template-columns:1fr 1fr}
-  .fig2 figure img{max-height:40vh}
+  .fig{break-inside:avoid;box-shadow:none;border:1px solid #ccc;padding:.4rem}
+  .fig-open{cursor:default}
+  .fig-open img{max-height:9.5cm;width:auto;margin:0 auto}
+  .fig-grid,.fig-dialog{display:none!important}
+  .fig-source a{color:#333}
 }
-</style>
+
+code{background:var(--surface-2);padding:.08em .35em;border-radius:4px;font-size:.9em}</style>
 </head>
 <body>
-
-<nav id="side">
-  <p class="brand">Anatomía Patológica</p>
-  <p class="sub">Guía de estudio · Certamen 2<br>Pancreatitis aguda</p>
-  <a href="../index.html" style="border:1px solid var(--line);margin-bottom:8px">← Remedial</a>
-  <div class="sep"></div>
-  <a href="#alcance">Alcance</a>
-  <a href="#como">Cómo usar esta guía</a>
-  <a href="#indice">Contenido</a>
-  <a href="#esqueleto">Esqueleto</a>
-  <div class="sep"></div>
-  <a href="#definicion">1. Definición y clasificación</a>
-  <a href="#epidemiologia">2. Epidemiología</a>
-  <a href="#etiologia">3. Etiología</a>
-  <a href="#fisiopatologia">4. Fisiopatología</a>
-  <a href="#morfologia">5. Anatomía patológica</a>
-  <a href="#clinica">6. Clínica y diagnóstico</a>
-  <a href="#complicaciones">7. Complicaciones</a>
-  <a href="#tratamiento">8. Tratamiento</a>
-  <a href="#pronostico">9. Pronóstico y seguimiento</a>
-  <div class="sep"></div>
-  <a href="#cifras">Cifras clave</a>
-  <a href="#errores">Errores típicos</a>
-  <a href="#conceptos">Conceptos y siglas</a>
-  <a href="#preguntas">Preguntas probables</a>
-  <a href="#treslineas">En 3 líneas</a>
-  <a href="#bibliografia">Bibliografía Q1</a>
-  <div class="sep"></div>
-  <a href="quiz.html" style="border:1px solid var(--line);margin-top:4px">Entrenador · 60 preguntas →</a>
-</nav>
-
-<main id="main">
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
 
 <header class="hero">
-  <p class="kicker">Guía de estudio · Certamen 2</p>
-  <h1>Pancreatitis aguda</h1>
-  <p class="lead">De la autodigestión enzimática a la necrosis grasa, la falla orgánica y la necrosis infectada. Una guía para entenderla, describirla y responder sin depender de la memoria literal.</p>
-  <p class="meta">Base: Robbins y Cotran, 10.ª ed., cap. 19, pp. 881–894 · Clase 19 · Literatura Q1 2019–2026 · Figuras 19.2, 19.3, 19.4 y 19.7</p>
+  <div class="hero-inner">
+    <p class="eyebrow">Remedial · Anatomía Patológica</p>
+    <h1>Pancreatitis aguda</h1>
+    <p class="lede">De la autodigestión enzimática a la necrosis grasa y la falla orgánica. Una guía para entenderla, describirla y responder sin depender de la memoria literal.</p>
+    <div class="meta-grid">
+      <div><span>Tema</span><strong>Pancreatitis aguda</strong></div>
+      <div><span>Capítulo</span><strong>19</strong></div>
+      <div><span>Páginas</span><strong>881-894</strong></div>
+      <div><span>Figuras</span><strong>4</strong></div>
+      <div><span>Autoevaluación</span><strong>22 + 60 preguntas</strong></div>
+      <div><span>Fuente</span><strong>Robbins y Cotran, 10ª ed.</strong></div>
+    </div>
+    <div class="hero-actions">
+      <button class="btn primary" id="printBtn" type="button">Imprimir / guardar PDF</button>
+      <button class="btn" id="themeBtn" type="button" aria-pressed="false">Modo oscuro</button>
+      <a class="btn" href="../index.html">Volver a Remedial</a>
+      <a class="btn" href="quiz.html">Quiz de 60 preguntas</a>
+    </div>
+  </div>
 </header>
 
-<section id="alcance">
-  <h2>Alcance</h2>
-  <blockquote class="alc">
-    <p><strong>Qué cubre:</strong> pancreatitis aguda, desde la definición y la patogenia hasta la morfología, las complicaciones y el manejo inicial. Incluye el seudoquiste y la necrosis encapsulada porque son la evolución natural de la enfermedad.</p>
+<div class="shell">
+  <aside class="sidebar" aria-label="Índice de la guía">
+    <h2>Contenido</h2>
+    <nav>
+      <ul class="toc">
+<li><a href="#alcance">Alcance</a></li><li><a href="#como">Cómo usar esta guía</a></li><li><a href="#esqueleto">Esqueleto</a></li><li><a href="#definicion">Definición y clasificación</a></li><li><a href="#epidemiologia">Epidemiología</a></li><li><a href="#etiologia">Etiología</a></li><li><a href="#fisiopatologia">Fisiopatología</a></li><li><a href="#morfologia">Anatomía patológica</a></li><li><a href="#clinica">Clínica y diagnóstico</a></li><li><a href="#complicaciones">Complicaciones</a></li><li><a href="#tratamiento">Tratamiento</a></li><li><a href="#pronostico">Pronóstico y seguimiento</a></li><li><a href="#cifras">Cifras clave</a></li><li><a href="#errores">Errores típicos</a></li><li><a href="#conceptos">Conceptos clave y siglas</a></li><li><a href="#preguntas">Preguntas probables</a></li><li><a href="#treslineas">Lo que tienes que poder decir en 3 líneas</a></li><li><a href="#bibliografia">Bibliografía Q1</a></li>
+      </ul>
+      <div class="figs">
+<a href="../../index.html">Portada</a> &nbsp;·&nbsp; <a href="../index.html">Remedial</a> &nbsp;·&nbsp; <a href="quiz.html">Quiz</a> &nbsp;·&nbsp; <a href="../../c2/index.html">C2</a>
+      </div>
+    </nav>
+  </aside>
+
+  <main id="contenido">
+<section id="alcance" class="card">
+  <div class="section-kicker"><span class="n">00</span> Guía</div><h2>Alcance</h2><div class="keybox">
+    <span class="box-title">Alcance</span><p><strong>Qué cubre:</strong> pancreatitis aguda, desde la definición y la patogenia hasta la morfología, las complicaciones y el manejo inicial. Incluye el seudoquiste y la necrosis encapsulada porque son la evolución natural de la enfermedad.</p>
     <p><strong>Qué queda fuera:</strong> pancreatitis crónica, pancreatitis autoinmunitaria, neoplasias quísticas y adenocarcinoma pancreático, salvo lo imprescindible para el diagnóstico diferencial.</p>
-  </blockquote>
-  <p class="small">Las citas <code>[R p. 882]</code> corresponden a Robbins, 10.ª edición. Los números entre corchetes <code>[1]</code>, <code>[2]</code> remiten a la bibliografía Q1 del final. Las afirmaciones mecanísticas obtenidas de modelos animales se marcan como <em>mecanismo propuesto</em>.</p>
+  </div>
+  <p class="small">Las citas <span class="cite">R p. 882</span> corresponden a Robbins, 10.ª edición. Los números entre corchetes <span class="cite">1</span>, <span class="cite">2</span> remiten a la bibliografía Q1 del final. Las afirmaciones mecanísticas obtenidas de modelos animales se marcan como <em>mecanismo propuesto</em>.</p>
 </section>
 
-<section id="como">
-  <h2>Cómo usar esta guía</h2>
-  <ol>
+<section id="como" class="card">
+  <div class="section-kicker"><span class="n">00</span> Método</div><h2>Cómo usar esta guía</h2><ol>
     <li><strong>Lee el Esqueleto.</strong> Son siete ideas; si las puedes explicar sin mirar, el resto se ordena solo.</li>
     <li><strong>Estudia por secciones.</strong> Después de cada una, tapa el texto y responde en voz alta las preguntas de esa sección.</li>
     <li><strong>Haz el quiz.</strong> 60 preguntas: 30 de recall, 20 de mecanismo y 10 casos clínicos. No pases a la siguiente sección con menos de 80% en la anterior.</li>
     <li><strong>Cierra con “En 3 líneas”.</strong> Si no puedes decirlo en tres frases, todavía no lo dominas.</li>
   </ol>
-  <div class="tip"><b>Regla de oro:</b> la pancreatitis aguda se entiende como una cascada, no como una lista. Todo lo que memorices debe colgar de una de estas tres ramas: activación de tripsina, necrosis grasa o respuesta sistémica.</div>
+  <div class="keybox"><b>Regla de oro:</b> la pancreatitis aguda se entiende como una cascada, no como una lista. Todo lo que memorices debe colgar de una de estas tres ramas: activación de tripsina, necrosis grasa o respuesta sistémica.</div>
 </section>
 
-<section id="indice">
-  <h2>Contenido</h2>
-  <ol class="toc">
-    <li><a href="#definicion">Definición y clasificación</a></li>
-    <li><a href="#epidemiologia">Epidemiología</a></li>
-    <li><a href="#etiologia">Etiología</a></li>
-    <li><a href="#fisiopatologia">Fisiopatología</a></li>
-    <li><a href="#morfologia">Anatomía patológica</a></li>
-    <li><a href="#clinica">Clínica y diagnóstico</a></li>
-    <li><a href="#complicaciones">Complicaciones</a></li>
-    <li><a href="#tratamiento">Tratamiento</a></li>
-    <li><a href="#pronostico">Pronóstico y seguimiento</a></li>
-    <li><a href="#cifras">Cifras clave</a></li>
-    <li><a href="#errores">Errores típicos</a></li>
-    <li><a href="#conceptos">Conceptos y siglas</a></li>
-    <li><a href="#preguntas">Preguntas probables</a></li>
-    <li><a href="#treslineas">En 3 líneas</a></li>
-    <li><a href="#bibliografia">Bibliografía Q1</a></li>
+<section id="esqueleto" class="card">
+  <div class="section-kicker"><span class="n">★</span> Repaso rápido</div><h2>Esqueleto</h2><ol>
+    <li><strong>Definición:</strong> inflamación aguda y reversible del páncreas por activación intraglandular de enzimas digestivas. Se diagnostica con 2 de 3 criterios: dolor típico, lipasa/amilasa &gt;3 veces el límite superior, o imagen característica <span class="cite">R p. 882; 1</span>.</li>
+    <li><strong>Etiología:</strong> litiasis biliar y alcohol explican ~80%. El resto: hipertrigliceridemia, fármacos, hipercalcemia, CPRE, traumatismo, infecciones, genética, tumores periampulares e idiopática <span class="cite">R p. 882; 1</span>.</li>
+    <li><strong>Patogenia:</strong> tres vías (obstrucción ductal, lesión acinar y transporte intracelular defectuoso) convergen en activación de tripsina y autodigestión <span class="cite">R p. 883</span>.</li>
+    <li><strong>Morfología:</strong> cuatro hallazgos básicos (edema, necrosis grasa con saponificación, inflamación aguda y hemorragia). La forma leve es intersticial; la grave, necrosante <span class="cite">R p. 885</span>.</li>
+    <li><strong>Clínica:</strong> dolor epigástrico constante irradiado a la espalda, náuseas y vómitos. La lipasa es el marcador más específico; la hipocalcemia traduce saponificación <span class="cite">R p. 885; 1</span>.</li>
+    <li><strong>Complicaciones:</strong> locales (colección, seudoquiste, necrosis encapsulada, infección) y sistémicas (SIRS, SDRA, lesión renal aguda, shock) <span class="cite">R p. 885; 2</span>.</li>
+    <li><strong>Pronóstico:</strong> 80% leve; 20% moderada o grave. La mortalidad global es 1–2%, pero en la grave llega a 20–30% <span class="cite">1,4</span>.</li>
   </ol>
 </section>
 
-<section id="esqueleto">
-  <h2>Esqueleto</h2>
-  <ol>
-    <li><strong>Definición:</strong> inflamación aguda y reversible del páncreas por activación intraglandular de enzimas digestivas. Se diagnostica con 2 de 3 criterios: dolor típico, lipasa/amilasa &gt;3 veces el límite superior, o imagen característica [R p. 882; 1].</li>
-    <li><strong>Etiología:</strong> litiasis biliar y alcohol explican ~80%. El resto: hipertrigliceridemia, fármacos, hipercalcemia, CPRE, traumatismo, infecciones, genética, tumores periampulares e idiopática [R p. 882; 1].</li>
-    <li><strong>Patogenia:</strong> tres vías (obstrucción ductal, lesión acinar y transporte intracelular defectuoso) convergen en activación de tripsina y autodigestión [R p. 883].</li>
-    <li><strong>Morfología:</strong> cuatro hallazgos básicos (edema, necrosis grasa con saponificación, inflamación aguda y hemorragia). La forma leve es intersticial; la grave, necrosante [R p. 885].</li>
-    <li><strong>Clínica:</strong> dolor epigástrico constante irradiado a la espalda, náuseas y vómitos. La lipasa es el marcador más específico; la hipocalcemia traduce saponificación [R p. 885; 1].</li>
-    <li><strong>Complicaciones:</strong> locales (colección, seudoquiste, necrosis encapsulada, infección) y sistémicas (SIRS, SDRA, lesión renal aguda, shock) [R p. 885; 2].</li>
-    <li><strong>Pronóstico:</strong> 80% leve; 20% moderada o grave. La mortalidad global es 1–2%, pero en la grave llega a 20–30% [1,4].</li>
-  </ol>
-</section>
-
-<section id="definicion">
-  <h2><span class="num">1</span>Definición y clasificación</h2>
-  <p>La pancreatitis aguda es una <strong>inflamación aguda del parénquima pancreático</strong> producida por activación y liberación intraglandular de enzimas digestivas. Es <strong>reversible</strong>: esa es la diferencia conceptual con la pancreatitis crónica, donde la fibrosis y la pérdida acinar son irreversibles [R p. 882, 886].</p>
+<section id="definicion" class="card">
+  <div class="section-kicker"><span class="n">01</span> Clasificación</div><h2>Definición y clasificación</h2><p>La pancreatitis aguda es una <strong>inflamación aguda del parénquima pancreático</strong> producida por activación y liberación intraglandular de enzimas digestivas. Es <strong>reversible</strong>: esa es la diferencia conceptual con la pancreatitis crónica, donde la fibrosis y la pérdida acinar son irreversibles <span class="cite">R p. 882, 886</span>.</p>
 
   <h3>Criterios diagnósticos</h3>
-  <p>Se necesitan <strong>dos de tres</strong> criterios [1]:</p>
-  <table>
+  <p>Se necesitan <strong>dos de tres</strong> criterios <span class="cite">1</span>:</p>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Criterio</th><th>Detalle</th><th>Comentario</th></tr></thead>
     <tbody>
       <tr><td>Dolor típico</td><td>Epigástrico o hipocondrio izquierdo, constante, irradiado a espalda, tórax o flancos</td><td>La intensidad no se correlaciona con la gravedad</td></tr>
@@ -232,21 +582,21 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>Imagen</td><td>Hallazgos característicos en TC, RM o ecografía</td><td>La TC no es necesaria al ingreso si el cuadro es típico</td></tr>
     </tbody>
   </table>
-  <div class="warn"><b>No confundir:</b> una lipasa elevada aislada, sin dolor compatible, no diagnostica pancreatitis. La elevación necesita contexto clínico [1].</div>
+  </div><div class="databox"><b>No confundir:</b> una lipasa elevada aislada, sin dolor compatible, no diagnostica pancreatitis. La elevación necesita contexto clínico <span class="cite">1</span>.</div>
 
   <h3>Clasificación morfológica</h3>
-  <table>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Tipo</th><th>Qué se necrosa</th><th>Frecuencia aproximada</th><th>Curso típico</th></tr></thead>
     <tbody>
       <tr><td>Intersticial edematosa</td><td>No hay necrosis verdadera; edema e inflamación</td><td>~80–85%</td><td>Leve, autolimitada</td></tr>
       <tr><td>Necrosante</td><td>Parénquima pancreático y/o grasa peripancreática</td><td>~15–20%</td><td>Moderada o grave; riesgo de infección</td></tr>
     </tbody>
   </table>
-  <p>La necrosis puede ser solo peripancreática, pancreática y peripancreática, o solo pancreática. La necrosis de parénquima es la que más se asocia a falla orgánica y a complicaciones tardías [1,2]. Se considera necrosis cuando hay áreas no viables mayores de 3 cm o que afectan más de 30% del páncreas [1].</p>
+  </div><p>La necrosis puede ser solo peripancreática, pancreática y peripancreática, o solo pancreática. La necrosis de parénquima es la que más se asocia a falla orgánica y a complicaciones tardías <span class="cite">1,2</span>. Se considera necrosis cuando hay áreas no viables mayores de 3 cm o que afectan más de 30% del páncreas <span class="cite">1</span>.</p>
 
   <h3>Clasificación de Atlanta 2012</h3>
-  <p>Define <strong>dos fases</strong> (temprana, &lt;1 semana, y tardía, &gt;1 semana) y <strong>tres grados de gravedad</strong> [2]:</p>
-  <table>
+  <p>Define <strong>dos fases</strong> (temprana, &lt;1 semana, y tardía, &gt;1 semana) y <strong>tres grados de gravedad</strong> <span class="cite">2</span>:</p>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Gravedad</th><th>Definición</th><th>Mortalidad aproximada</th></tr></thead>
     <tbody>
       <tr><td>Leve</td><td>Sin falla orgánica y sin complicaciones locales o sistémicas</td><td>&lt;1–2%</td></tr>
@@ -254,10 +604,10 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>Grave</td><td>Falla orgánica persistente (&gt;48 h)</td><td>20–30%</td></tr>
     </tbody>
   </table>
-  <div class="note"><b>Concepto clave:</b> la gravedad la define la <strong>falla orgánica persistente</strong>, no el dolor, la amilasa ni el tamaño de la necrosis. Una pancreatitis necrosante sin falla orgánica puede ser “moderadamente grave”, no “grave” [2].</div>
+  </div><div class="keybox"><b>Concepto clave:</b> la gravedad la define la <strong>falla orgánica persistente</strong>, no el dolor, la amilasa ni el tamaño de la necrosis. Una pancreatitis necrosante sin falla orgánica puede ser “moderadamente grave”, no “grave” <span class="cite">2</span>.</div>
 
   <h3>Léxico de las colecciones</h3>
-  <table>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Colección</th><th>Tiempo</th><th>¿Necrosis?</th><th>¿Pared?</th></tr></thead>
     <tbody>
       <tr><td>Colección líquida peripancreática aguda (APFC)</td><td>&lt;4 semanas</td><td>No</td><td>No</td></tr>
@@ -266,26 +616,24 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>Necrosis encapsulada (WON)</td><td>&gt;4 semanas</td><td>Sí</td><td>Sí</td></tr>
     </tbody>
   </table>
-  <p>El seudoquiste y la WON son la misma evolución temporal de dos sustratos distintos: líquido sin necrosis y necrosis licuada, respectivamente. La pared se forma después de unas cuatro semanas [2].</p>
+  </div><p>El seudoquiste y la WON son la misma evolución temporal de dos sustratos distintos: líquido sin necrosis y necrosis licuada, respectivamente. La pared se forma después de unas cuatro semanas <span class="cite">2</span>.</p>
 </section>
 
-<section id="epidemiologia">
-  <h2><span class="num">2</span>Epidemiología</h2>
-  <p>La incidencia mundial varía ampliamente, entre <strong>3,4 y 73,4 casos por 100.000 personas/año</strong>, según definiciones, codificación y región. La incidencia está aumentando entre <strong>2% y 5% por año</strong> [1]. Un metaanálisis global mostró un aumento medio anual de <strong>3,07%</strong> entre 1961 y 2016 [3].</p>
+<section id="epidemiologia" class="card">
+  <div class="section-kicker"><span class="n">02</span> Datos</div><h2>Epidemiología</h2><p>La incidencia mundial varía ampliamente, entre <strong>3,4 y 73,4 casos por 100.000 personas/año</strong>, según definiciones, codificación y región. La incidencia está aumentando entre <strong>2% y 5% por año</strong> <span class="cite">1</span>. Un metaanálisis global mostró un aumento medio anual de <strong>3,07%</strong> entre 1961 y 2016 <span class="cite">3</span>.</p>
   <ul>
-    <li><strong>Gravedad:</strong> ~80% leve; 20% moderada o grave. La mayoría de la mortalidad se concentra en el grupo grave [1,4].</li>
-    <li><strong>Mortalidad global:</strong> 1–2%. En la pancreatitis grave, 20–30% [1,4].</li>
-    <li><strong>Recurrencia:</strong> 20–29% después de un primer episodio; depende de que se trate la causa (litiasis, alcohol, hipertrigliceridemia) [1].</li>
-    <li><strong>Coste:</strong> en EE. UU. genera ~300.000 ingresos anuales y más de 2.500 millones de dólares [1].</li>
+    <li><strong>Gravedad:</strong> ~80% leve; 20% moderada o grave. La mayoría de la mortalidad se concentra en el grupo grave <span class="cite">1,4</span>.</li>
+    <li><strong>Mortalidad global:</strong> 1–2%. En la pancreatitis grave, 20–30% <span class="cite">1,4</span>.</li>
+    <li><strong>Recurrencia:</strong> 20–29% después de un primer episodio; depende de que se trate la causa (litiasis, alcohol, hipertrigliceridemia) <span class="cite">1</span>.</li>
+    <li><strong>Coste:</strong> en EE. UU. genera ~300.000 ingresos anuales y más de 2.500 millones de dólares <span class="cite">1</span>.</li>
   </ul>
-  <div class="note"><b>Dato local:</b> no se incluyen cifras chilenas porque los estudios nacionales disponibles están en revistas que no son Q1. Si se necesita contexto local, debe citarse aparte como dato oficial (DEIS/MINSAL), no como literatura Q1.</div>
+  <div class="keybox"><b>Dato local:</b> no se incluyen cifras chilenas porque los estudios nacionales disponibles están en revistas que no son Q1. Si se necesita contexto local, debe citarse aparte como dato oficial (DEIS/MINSAL), no como literatura Q1.</div>
   <p class="small">La discrepancia entre “10–20/100.000” del libro y “3,4–73,4/100.000” de la guía no es un error: refleja diferencias de definición, población y sistema de registro. En una respuesta oral, di el rango y explica por qué varía.</p>
 </section>
 
-<section id="etiologia">
-  <h2><span class="num">3</span>Etiología</h2>
-  <p>Dos causas explican ~80% de los casos: <strong>litiasis biliar</strong> (40–70%) y <strong>alcohol</strong> (25–35%) [1,4]. El resto obliga a buscar activamente porque cambia el manejo.</p>
-  <table>
+<section id="etiologia" class="card">
+  <div class="section-kicker"><span class="n">03</span> Causas</div><h2>Etiología</h2><p>Dos causas explican ~80% de los casos: <strong>litiasis biliar</strong> (40–70%) y <strong>alcohol</strong> (25–35%) <span class="cite">1,4</span>. El resto obliga a buscar activamente porque cambia el manejo.</p>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Causa</th><th>Mecanismo</th><th>Pista clínica</th></tr></thead>
     <tbody>
       <tr><td>Litiasis biliar</td><td>Obstrucción ampular, reflujo biliar, aumento de presión ductal</td><td>ALT/AST elevadas, dolor cólico previo, ecografía con cálculos</td></tr>
@@ -301,29 +649,25 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>Idiopática</td><td>Microlitiasis, barro biliar, disfunción del esfínter, causas no identificadas</td><td>Diagnóstico de exclusión; repetir ecografía y medir TG</td></tr>
     </tbody>
   </table>
-  <div class="tip"><b>Regla práctica:</b> en toda pancreatitis aguda: ecografía abdominal, ALT/AST, triglicéridos y calcio. Si no hay causa y el paciente tiene &gt;40 años, piensa en tumor periampular [1].</div>
+  </div><div class="keybox"><b>Regla práctica:</b> en toda pancreatitis aguda: ecografía abdominal, ALT/AST, triglicéridos y calcio. Si no hay causa y el paciente tiene &gt;40 años, piensa en tumor periampular <span class="cite">1</span>.</div>
   <h3>Pancreatitis por hipertrigliceridemia</h3>
-  <p>Se acepta como causa cuando los triglicéridos superan <strong>1.000 mg/dL</strong>; el riesgo aumenta con cada 100 mg/dL por encima del límite normal. Representa ~5% de los casos, pero hasta 56% de las pancreatitis en el embarazo [1]. El mecanismo combina hiperviscosidad por quilomicrones, isquemia de la microcirculación y liberación de ácidos grasos libres que lesionan la célula acinar y la mitocondria.</p>
+  <p>Se acepta como causa cuando los triglicéridos superan <strong>1.000 mg/dL</strong>; el riesgo aumenta con cada 100 mg/dL por encima del límite normal. Representa ~5% de los casos, pero hasta 56% de las pancreatitis en el embarazo <span class="cite">1</span>. El mecanismo combina hiperviscosidad por quilomicrones, isquemia de la microcirculación y liberación de ácidos grasos libres que lesionan la célula acinar y la mitocondria.</p>
 </section>
 
-<section id="fisiopatologia">
-  <h2><span class="num">4</span>Fisiopatología</h2>
-  <p>El páncreas fabrica enzimas digestivas como <strong>proenzimas inactivas</strong> (tripsinógeno, quimotripsinógeno, procarboxipeptidasa, proelastasa, profosfolipasa). Se activan en el duodeno por la enteropeptidasa, y la propia célula acinar secreta inhibidores de tripsina, como <strong>SPINK1</strong> [R p. 882]. La pancreatitis aparece cuando ese sistema de seguridad falla y la tripsina se activa dentro de la glándula.</p>
+<section id="fisiopatologia" class="card">
+  <div class="section-kicker"><span class="n">04</span> Mecanismo</div><h2>Fisiopatología</h2><p>El páncreas fabrica enzimas digestivas como <strong>proenzimas inactivas</strong> (tripsinógeno, quimotripsinógeno, procarboxipeptidasa, proelastasa, profosfolipasa). Se activan en el duodeno por la enteropeptidasa, y la propia célula acinar secreta inhibidores de tripsina, como <strong>SPINK1</strong> <span class="cite">R p. 882</span>. La pancreatitis aparece cuando ese sistema de seguridad falla y la tripsina se activa dentro de la glándula.</p>
 
   <h3>Las tres vías iniciadoras</h3>
-  <figure>
-    <img src="img/fig19_2_tres_vias.png" alt="Tres vías propuestas para la patogenia de la pancreatitis aguda">
-    <figcaption><strong>Figura 19.2.</strong> Tres vías propuestas para la patogenia de la pancreatitis aguda. Todas convergen en lesión de la célula acinar y activación enzimática. Fuente: Robbins, 10.ª ed., p. 883.</figcaption>
-  </figure>
-  <ol>
-    <li><strong>Obstrucción ductal.</strong> Cálculos, barro biliar, tumores periampulares, coledococeles, parásitos o páncreas dividido. Aumenta la presión intrapancreática, se acumula líquido rico en enzimas y la lipasa, que se secreta activa, produce necrosis grasa. El edema y la isquemia amplifican la lesión [R p. 883].</li>
-    <li><strong>Lesión primaria de la célula acinar.</strong> Alcohol, fármacos, isquemia, virus, hipercalcemia o traumatismo. El estrés oxidativo, el aumento de calcio intracelular y la disfunción mitocondrial favorecen la autoactivación de la tripsina [R p. 883].</li>
-    <li><strong>Transporte intracelular defectuoso.</strong> Las proenzimas se desvían a lisosomas, donde las catepsinas las activan. Es una vía propuesta, con evidencia más sólida en modelos experimentales que en humanos [R p. 884].</li>
+  <figure class="fig" id="fig-19-2"><a class="fig-open" href="img/fig19_2_tres_vias.png" data-caption="Figura 19.2. Tres vías propuestas para la patogenia de la pancreatitis aguda. Todas convergen en lesión de la célula acinar y activación enzimática. Fuente: Robbins, 10.ª ed., p. 883." data-alt="Tres vías propuestas para la patogenia de la pancreatitis aguda"><img src="img/fig19_2_tres_vias.png" alt="Tres vías propuestas para la patogenia de la pancreatitis aguda" loading="lazy" decoding="async"></a><figcaption><strong>Figura 19.2.</strong> Tres vías propuestas para la patogenia de la pancreatitis aguda. Todas convergen en lesión de la célula acinar y activación enzimática. Fuente: Robbins, 10.ª ed., p. 883.<span class="fig-source"><a href="../../creditos.html#fig-19-2">Ver créditos</a></span></figcaption>
+  </figure><ol>
+    <li><strong>Obstrucción ductal.</strong> Cálculos, barro biliar, tumores periampulares, coledococeles, parásitos o páncreas dividido. Aumenta la presión intrapancreática, se acumula líquido rico en enzimas y la lipasa, que se secreta activa, produce necrosis grasa. El edema y la isquemia amplifican la lesión <span class="cite">R p. 883</span>.</li>
+    <li><strong>Lesión primaria de la célula acinar.</strong> Alcohol, fármacos, isquemia, virus, hipercalcemia o traumatismo. El estrés oxidativo, el aumento de calcio intracelular y la disfunción mitocondrial favorecen la autoactivación de la tripsina <span class="cite">R p. 883</span>.</li>
+    <li><strong>Transporte intracelular defectuoso.</strong> Las proenzimas se desvían a lisosomas, donde las catepsinas las activan. Es una vía propuesta, con evidencia más sólida en modelos experimentales que en humanos <span class="cite">R p. 884</span>.</li>
   </ol>
 
   <h3>De la tripsina a la necrosis</h3>
-  <p>La tripsina activada corta otras proenzimas: la <strong>fosfolipasa</strong> destruye las membranas de los adipocitos y la <strong>elastasa</strong> daña las fibras elásticas de los vasos. También activa coagulación, complemento, calicreína y fibrinólisis. El resultado es un círculo vicioso de edema, isquemia, trombosis de pequeños vasos y más activación enzimática [R p. 883].</p>
-  <table>
+  <p>La tripsina activada corta otras proenzimas: la <strong>fosfolipasa</strong> destruye las membranas de los adipocitos y la <strong>elastasa</strong> daña las fibras elásticas de los vasos. También activa coagulación, complemento, calicreína y fibrinólisis. El resultado es un círculo vicioso de edema, isquemia, trombosis de pequeños vasos y más activación enzimática <span class="cite">R p. 883</span>.</p>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Mecanismo</th><th>Consecuencia anatomopatológica</th><th>Traducción clínica</th></tr></thead>
     <tbody>
       <tr><td>Lipasa activa</td><td>Necrosis grasa y saponificación</td><td>Hipocalcemia, manchas de necrosis grasa</td></tr>
@@ -333,40 +677,31 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
     </tbody>
   </table>
 
-  <h3>Mecanismos moleculares que el libro no desarrolla</h3>
+  </div><h3>Mecanismos moleculares que el libro no desarrolla</h3>
   <ul>
-    <li><strong>Calcio intracelular sostenido.</strong> El calcio alto favorece la autoactivación de la tripsina y la disfunción mitocondrial; el agotamiento de ATP impide la autodestrucción de la tripsina. La entrada de calcio por canales SOCE/ORAI1 y el sensor CASR son blancos de investigación [5,6].</li>
-    <li><strong>Autofagia alterada.</strong> La autofagia es un mecanismo de limpieza; cuando se bloquea, los gránulos de cimógeno se acumulan y la tripsina se activa dentro de la célula. Se han implicado ATG, LAMP2 y TFEB [5,6].</li>
-    <li><strong>Estrés del retículo endoplásmico y NF-κB.</strong> La célula acinar libera citocinas (IL-1β, IL-6, TNF, IL-8) y quimiocinas que reclutan neutrófilos y monocitos [5,6].</li>
-    <li><strong>NETs y DAMPs.</strong> Los neutrófilos forman redes extracelulares de ADN e histonas que amplifican la lesión y la inflamación; también se liberan patrones moleculares asociados a daño (HMGB1, ATP, ADN mitocondrial) [7].</li>
-    <li><strong>Microcirculación y barrera intestinal.</strong> La isquemia y la trombosis de vasos pequeños aumentan la necrosis; la disfunción de la barrera intestinal facilita la translocación bacteriana y la infección de la necrosis [5,6].</li>
+    <li><strong>Calcio intracelular sostenido.</strong> El calcio alto favorece la autoactivación de la tripsina y la disfunción mitocondrial; el agotamiento de ATP impide la autodestrucción de la tripsina. La entrada de calcio por canales SOCE/ORAI1 y el sensor CASR son blancos de investigación <span class="cite">5,6</span>.</li>
+    <li><strong>Autofagia alterada.</strong> La autofagia es un mecanismo de limpieza; cuando se bloquea, los gránulos de cimógeno se acumulan y la tripsina se activa dentro de la célula. Se han implicado ATG, LAMP2 y TFEB <span class="cite">5,6</span>.</li>
+    <li><strong>Estrés del retículo endoplásmico y NF-κB.</strong> La célula acinar libera citocinas (IL-1β, IL-6, TNF, IL-8) y quimiocinas que reclutan neutrófilos y monocitos <span class="cite">5,6</span>.</li>
+    <li><strong>NETs y DAMPs.</strong> Los neutrófilos forman redes extracelulares de ADN e histonas que amplifican la lesión y la inflamación; también se liberan patrones moleculares asociados a daño (HMGB1, ATP, ADN mitocondrial) <span class="cite">7</span>.</li>
+    <li><strong>Microcirculación y barrera intestinal.</strong> La isquemia y la trombosis de vasos pequeños aumentan la necrosis; la disfunción de la barrera intestinal facilita la translocación bacteriana y la infección de la necrosis <span class="cite">5,6</span>.</li>
   </ul>
-  <div class="note"><b>Nivel de evidencia:</b> los puntos anteriores son mecanismos fisiopatológicos y, en parte, datos de modelos animales. No los presentes como recomendaciones clínicas. La traducción clínica sólida está en la guía ACG 2024 y en las revisiones clínicas [1,4].</div>
+  <div class="keybox"><b>Nivel de evidencia:</b> los puntos anteriores son mecanismos fisiopatológicos y, en parte, datos de modelos animales. No los presentes como recomendaciones clínicas. La traducción clínica sólida está en la guía ACG 2024 y en las revisiones clínicas <span class="cite">1,4</span>.</div>
 </section>
 
-<section id="morfologia">
-  <h2><span class="num">5</span>Anatomía patológica</h2>
-  <p>La morfología oscila entre una inflamación edematosa limitada y una necrosis hemorrágica extensa. Los <strong>cuatro hallazgos básicos</strong> son: fuga microvascular y edema, necrosis grasa, inflamación aguda y afectación vascular con hemorragia intersticial [R p. 885].</p>
+<section id="morfologia" class="card">
+  <div class="section-kicker"><span class="n">05</span> Morfología</div><h2>Anatomía patológica</h2><p>La morfología oscila entre una inflamación edematosa limitada y una necrosis hemorrágica extensa. Los <strong>cuatro hallazgos básicos</strong> son: fuga microvascular y edema, necrosis grasa, inflamación aguda y afectación vascular con hemorragia intersticial <span class="cite">R p. 885</span>.</p>
 
   <h3>Pancreatitis intersticial aguda</h3>
-  <p>Es la forma leve. Hay edema intersticial, infiltrado inflamatorio y necrosis grasa focal en el páncreas y la grasa peripancreática. No hay necrosis parenquimatosa extensa [R p. 885].</p>
+  <p>Es la forma leve. Hay edema intersticial, infiltrado inflamatorio y necrosis grasa focal en el páncreas y la grasa peripancreática. No hay necrosis parenquimatosa extensa <span class="cite">R p. 885</span>.</p>
 
   <h3>Pancreatitis necrosante aguda</h3>
-  <p>Se necrosan los ácinos, los conductos e incluso los islotes. En la forma hemorrágica, la necrosis se acompaña de hemorragia intraparanquimatosa por lesión vascular: el páncreas se ve <strong>rojizo-negro</strong>, con focos blanquecino-amarillentos de necrosis grasa “de tiza” en el epiplón, el mesenterio y la grasa peripancreática [R p. 885].</p>
-  <figure>
-    <img src="img/fig19_4_pancreas_hemorragico.png" alt="Páncreas con hemorragia y necrosis grasa peripancreática">
-    <figcaption><strong>Figura 19.4.</strong> Páncreas seccionado longitudinalmente: áreas oscuras de hemorragia en la cabeza y un área focal de necrosis grasa clara en la grasa peripancreática. Fuente: Robbins, 10.ª ed., p. 885.</figcaption>
-  </figure>
-
-  <h3>Necrosis grasa y saponificación</h3>
-  <p>La lipasa libera ácidos grasos de los adipocitos. Los ácidos grasos se combinan con calcio y forman <strong>jabones cálcicos insolubles</strong>, que al microscopio se ven como un material <strong>azulado y granular</strong> en las células grasas supervivientes. Es la explicación directa de la hipocalcemia [R p. 885].</p>
-  <figure>
-    <img src="img/fig19_3_necrosis_grasa.png" alt="Necrosis grasa y necrosis parenquimatosa pancreática focal">
-    <figcaption><strong>Figura 19.3.</strong> Campo microscópico: necrosis grasa a la derecha y necrosis parenquimatosa pancreática focal en el centro. Fuente: Robbins, 10.ª ed., p. 885.</figcaption>
-  </figure>
-
-  <h3>Comparación morfológica</h3>
-  <table>
+  <p>Se necrosan los ácinos, los conductos e incluso los islotes. En la forma hemorrágica, la necrosis se acompaña de hemorragia intraparanquimatosa por lesión vascular: el páncreas se ve <strong>rojizo-negro</strong>, con focos blanquecino-amarillentos de necrosis grasa “de tiza” en el epiplón, el mesenterio y la grasa peripancreática <span class="cite">R p. 885</span>.</p>
+  <figure class="fig" id="fig-19-4"><a class="fig-open" href="img/fig19_4_pancreas_hemorragico.png" data-caption="Figura 19.4. Páncreas seccionado longitudinalmente: áreas oscuras de hemorragia en la cabeza y un área focal de necrosis grasa clara en la grasa peripancreática. Fuente: Robbins, 10.ª ed., p. 885." data-alt="Páncreas con hemorragia y necrosis grasa peripancreática"><img src="img/fig19_4_pancreas_hemorragico.png" alt="Páncreas con hemorragia y necrosis grasa peripancreática" loading="lazy" decoding="async"></a><figcaption><strong>Figura 19.4.</strong> Páncreas seccionado longitudinalmente: áreas oscuras de hemorragia en la cabeza y un área focal de necrosis grasa clara en la grasa peripancreática. Fuente: Robbins, 10.ª ed., p. 885.<span class="fig-source"><a href="../../creditos.html#fig-19-4">Ver créditos</a></span></figcaption>
+  </figure><h3>Necrosis grasa y saponificación</h3>
+  <p>La lipasa libera ácidos grasos de los adipocitos. Los ácidos grasos se combinan con calcio y forman <strong>jabones cálcicos insolubles</strong>, que al microscopio se ven como un material <strong>azulado y granular</strong> en las células grasas supervivientes. Es la explicación directa de la hipocalcemia <span class="cite">R p. 885</span>.</p>
+  <figure class="fig" id="fig-19-3"><a class="fig-open" href="img/fig19_3_necrosis_grasa.png" data-caption="Figura 19.3. Campo microscópico: necrosis grasa a la derecha y necrosis parenquimatosa pancreática focal en el centro. Fuente: Robbins, 10.ª ed., p. 885." data-alt="Necrosis grasa y necrosis parenquimatosa pancreática focal"><img src="img/fig19_3_necrosis_grasa.png" alt="Necrosis grasa y necrosis parenquimatosa pancreática focal" loading="lazy" decoding="async"></a><figcaption><strong>Figura 19.3.</strong> Campo microscópico: necrosis grasa a la derecha y necrosis parenquimatosa pancreática focal en el centro. Fuente: Robbins, 10.ª ed., p. 885.<span class="fig-source"><a href="../../creditos.html#fig-19-3">Ver créditos</a></span></figcaption>
+  </figure><h3>Comparación morfológica</h3>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Rasgo</th><th>Intersticial</th><th>Necrosante</th></tr></thead>
     <tbody>
       <tr><td>Parénquima</td><td>Edema, inflamación</td><td>Necrosis de ácinos, conductos e islotes</td></tr>
@@ -377,8 +712,8 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
     </tbody>
   </table>
 
-  <h3>Línea de tiempo</h3>
-  <table>
+  </div><h3>Línea de tiempo</h3>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Tiempo</th><th>Qué se ve</th></tr></thead>
     <tbody>
       <tr><td>0–24 h</td><td>Edema, activación enzimática; los cambios morfológicos pueden ser mínimos</td></tr>
@@ -388,23 +723,14 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
     </tbody>
   </table>
 
-  <h3>Infección de la necrosis</h3>
-  <p>Entre <strong>40% y 60%</strong> de las pancreatitis necrosantes infectan los residuos acelulares, generalmente por bacterias gramnegativas de origen intestinal. La translocación bacteriana y la disfunción de la barrera intestinal son los mecanismos principales. La infección cambia el pronóstico y obliga a intervenir [R p. 885; 1].</p>
+  </div><h3>Infección de la necrosis</h3>
+  <p>Entre <strong>40% y 60%</strong> de las pancreatitis necrosantes infectan los residuos acelulares, generalmente por bacterias gramnegativas de origen intestinal. La translocación bacteriana y la disfunción de la barrera intestinal son los mecanismos principales. La infección cambia el pronóstico y obliga a intervenir <span class="cite">R p. 885; 1</span>.</p>
 
   <h3>Seudoquiste</h3>
-  <p>Es una colección de jugo pancreático sin <strong>revestimiento epitelial</strong>, con pared de tejido fibroso y de granulación. Aparece tras una pancreatitis aguda o un traumatismo, mide 2–30 cm y representa ~75% de los quistes pancreáticos. Su importancia es doble: puede comprimir estructuras vecinas y debe distinguirse de una neoplasia quística [R p. 888].</p>
-  <div class="fig2">
-    <figure>
-      <img src="img/fig19_7a_seudoquiste_macro.png" alt="Seudoquiste pancreático, macroscopía">
-      <figcaption><strong>Figura 19.7 A.</strong> Seudoquiste: pared necrótica mal definida, de color pardo-negruzco. Fuente: Robbins, 10.ª ed., p. 888.</figcaption>
-    </figure>
-    <figure>
-      <img src="img/fig19_7b_seudoquiste_micro.png" alt="Seudoquiste pancreático, microscopía">
-      <figcaption><strong>Figura 19.7 B.</strong> Pared sin revestimiento epitelial, formada por fibrina y tejido de granulación. Fuente: Robbins, 10.ª ed., p. 888.</figcaption>
-    </figure>
-  </div>
-
-  <h3>Cómo describir la lámina en 5 pasos</h3>
+  <p>Es una colección de jugo pancreático sin <strong>revestimiento epitelial</strong>, con pared de tejido fibroso y de granulación. Aparece tras una pancreatitis aguda o un traumatismo, mide 2–30 cm y representa ~75% de los quistes pancreáticos. Su importancia es doble: puede comprimir estructuras vecinas y debe distinguirse de una neoplasia quística <span class="cite">R p. 888</span>.</p>
+  <figure class="fig" id="fig-19-7a"><a class="fig-open" href="img/fig19_7a_seudoquiste_macro.png" data-caption="Figura 19.7 A. Seudoquiste: pared necrótica mal definida, de color pardo-negruzco. Fuente: Robbins, 10.ª ed., p. 888." data-alt="Seudoquiste pancreático, macroscopía"><img src="img/fig19_7a_seudoquiste_macro.png" alt="Seudoquiste pancreático, macroscopía" loading="lazy" decoding="async"></a><figcaption><strong>Figura 19.7 A.</strong> Seudoquiste: pared necrótica mal definida, de color pardo-negruzco. Fuente: Robbins, 10.ª ed., p. 888.<span class="fig-source"><a href="../../creditos.html#fig-19-7">Ver créditos</a></span></figcaption>
+    </figure><figure class="fig" id="fig-19-7b"><a class="fig-open" href="img/fig19_7b_seudoquiste_micro.png" data-caption="Figura 19.7 B. Pared sin revestimiento epitelial, formada por fibrina y tejido de granulación. Fuente: Robbins, 10.ª ed., p. 888." data-alt="Seudoquiste pancreático, microscopía"><img src="img/fig19_7b_seudoquiste_micro.png" alt="Seudoquiste pancreático, microscopía" loading="lazy" decoding="async"></a><figcaption><strong>Figura 19.7 B.</strong> Pared sin revestimiento epitelial, formada por fibrina y tejido de granulación. Fuente: Robbins, 10.ª ed., p. 888.<span class="fig-source"><a href="../../creditos.html#fig-19-7">Ver créditos</a></span></figcaption>
+    </figure><h3>Cómo describir la lámina en 5 pasos</h3>
   <ol>
     <li><strong>Arquitectura:</strong> ¿se reconocen ácinos o el parénquima está borrado?</li>
     <li><strong>Necrosis:</strong> ¿hay ácinos fantasma, pérdida de núcleos, detritus?</li>
@@ -412,14 +738,13 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
     <li><strong>Vasos y sangre:</strong> ¿congestión, trombos, hemorragia intersticial?</li>
     <li><strong>Inflamación:</strong> ¿neutrófilos, macrófagos, tejido de granulación, fibrosis?</li>
   </ol>
-  <div class="tip"><b>Frase de examen:</b> “Necrosis grasa con saponificación, necrosis acinar focal e inflamación aguda, con hemorragia intersticial por daño vascular”. Con eso describes la pancreatitis aguda necrosante en una línea.</div>
+  <div class="keybox"><b>Frase de examen:</b> “Necrosis grasa con saponificación, necrosis acinar focal e inflamación aguda, con hemorragia intersticial por daño vascular”. Con eso describes la pancreatitis aguda necrosante en una línea.</div>
 </section>
 
-<section id="clinica">
-  <h2><span class="num">6</span>Clínica y diagnóstico</h2>
-  <h3>Cuadro clínico</h3>
+<section id="clinica" class="card">
+  <div class="section-kicker"><span class="n">06</span> Diagnóstico</div><h2>Clínica y diagnóstico</h2><h3>Cuadro clínico</h3>
   <ul>
-    <li><strong>Dolor:</strong> epigástrico o hipocondrio izquierdo, constante, intenso, irradiado a espalda, tórax o flancos. Puede haber dolor en hombro izquierdo. La intensidad no predice la gravedad [R p. 885; 1].</li>
+    <li><strong>Dolor:</strong> epigástrico o hipocondrio izquierdo, constante, intenso, irradiado a espalda, tórax o flancos. Puede haber dolor en hombro izquierdo. La intensidad no predice la gravedad <span class="cite">R p. 885; 1</span>.</li>
     <li><strong>Náuseas y vómitos:</strong> frecuentes; el vómito no alivia el dolor.</li>
     <li><strong>Íleo:</strong> distensión abdominal, disminución de ruidos.</li>
     <li><strong>Signos de gravedad:</strong> fiebre, taquicardia, hipotensión, taquipnea, oliguria, confusión.</li>
@@ -427,7 +752,7 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
   </ul>
 
   <h3>Laboratorio</h3>
-  <table>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Prueba</th><th>Qué aporta</th><th>Limitación</th></tr></thead>
     <tbody>
       <tr><td>Lipasa</td><td>Más específica; se eleva 4–12 h y persiste 8–14 días</td><td>Puede elevarse en otras enfermedades; el corte es &gt;3 veces el límite superior</td></tr>
@@ -439,10 +764,10 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>PCR</td><td>Se eleva a las 48–72 h; útil para gravedad tardía</td><td>No sirve para decidir al ingreso</td></tr>
     </tbody>
   </table>
-  <div class="warn"><b>Error frecuente:</b> repetir amilasa o lipasa para seguir la evolución. No se correlacionan con la gravedad ni con la decisión de realimentar o dar el alta [1].</div>
+  </div><div class="databox"><b>Error frecuente:</b> repetir amilasa o lipasa para seguir la evolución. No se correlacionan con la gravedad ni con la decisión de realimentar o dar el alta <span class="cite">1</span>.</div>
 
   <h3>Imagen</h3>
-  <table>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Modalidad</th><th>Cuándo</th><th>Qué busca</th></tr></thead>
     <tbody>
       <tr><td>Ecografía abdominal</td><td>Siempre, para causa biliar</td><td>Cálculos, barro biliar, dilatación de la vía biliar</td></tr>
@@ -451,10 +776,10 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>EUS</td><td>Pancreatitis idiopática recurrente</td><td>Microlitiasis, tumores pequeños, barro</td></tr>
     </tbody>
   </table>
-  <p>La TC precoz no detecta bien la necrosis: puede infravalorarla en las primeras 24–48 h. Por eso no se hace al ingreso si el diagnóstico es claro y el paciente mejora [1].</p>
+  </div><p>La TC precoz no detecta bien la necrosis: puede infravalorarla en las primeras 24–48 h. Por eso no se hace al ingreso si el diagnóstico es claro y el paciente mejora <span class="cite">1</span>.</p>
 
   <h3>Escalas de gravedad</h3>
-  <table>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Escala</th><th>Qué mide</th><th>Cuándo</th><th>Problema</th></tr></thead>
     <tbody>
       <tr><td>Ranson</td><td>11 variables clínicas y de laboratorio</td><td>Al ingreso y a las 48 h</td><td>Engorrosa, poco práctica</td></tr>
@@ -464,11 +789,11 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>CRP</td><td>Respuesta inflamatoria</td><td>48–72 h</td><td>Tardía; no cambia el manejo inicial</td></tr>
     </tbody>
   </table>
-  <div class="note"><b>Falla orgánica:</b> shock (TAS &lt;90 mmHg), insuficiencia respiratoria (PaO₂ &lt;60 mmHg), renal (creatinina &gt;2 mg/dL tras rehidratación) o sangrado digestivo &gt;500 mL/24 h; también un Marshall modificado ≥2 en cualquier sistema [1,2].</div>
-  <div class="note"><b>Realidad clínica:</b> ninguna escala predice con precisión la gravedad en las primeras 24 h. La mejor combinación es SIRS + BUN + hematocrito + evaluación clínica seriada [1,11,12].</div>
+  </div><div class="keybox"><b>Falla orgánica:</b> shock (TAS &lt;90 mmHg), insuficiencia respiratoria (PaO₂ &lt;60 mmHg), renal (creatinina &gt;2 mg/dL tras rehidratación) o sangrado digestivo &gt;500 mL/24 h; también un Marshall modificado ≥2 en cualquier sistema <span class="cite">1,2</span>.</div>
+  <div class="keybox"><b>Realidad clínica:</b> ninguna escala predice con precisión la gravedad en las primeras 24 h. La mejor combinación es SIRS + BUN + hematocrito + evaluación clínica seriada <span class="cite">1,11,12</span>.</div>
 
   <h3>Diagnóstico diferencial</h3>
-  <table>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Diagnóstico</th><th>Pista que lo separa</th></tr></thead>
     <tbody>
       <tr><td>Úlcera péptica perforada</td><td>Neumoperitoneo, dolor súbito, defensa abdominal</td></tr>
@@ -480,12 +805,11 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>Infarto de miocardio inferior</td><td>Cambios en el ECG, troponina</td></tr>
     </tbody>
   </table>
-</section>
+</div></section>
 
-<section id="complicaciones">
-  <h2><span class="num">7</span>Complicaciones</h2>
-  <h3>Locales</h3>
-  <table>
+<section id="complicaciones" class="card">
+  <div class="section-kicker"><span class="n">07</span> Complicaciones</div><h2>Complicaciones</h2><h3>Locales</h3>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Complicación</th><th>Cuándo</th><th>Qué es</th><th>Clave</th></tr></thead>
     <tbody>
       <tr><td>APFC</td><td>&lt;4 semanas</td><td>Líquido peripancreático sin necrosis</td><td>Generalmente se resuelve sola</td></tr>
@@ -498,9 +822,9 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
     </tbody>
   </table>
 
-  <h3>Sistémicas</h3>
-  <p>El <strong>SIRS</strong> es el motor de la falla orgánica temprana. Se define por dos o más de los siguientes [1]:</p>
-  <table>
+  </div><h3>Sistémicas</h3>
+  <p>El <strong>SIRS</strong> es el motor de la falla orgánica temprana. Se define por dos o más de los siguientes <span class="cite">1</span>:</p>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Criterio</th><th>Umbral</th></tr></thead>
     <tbody>
       <tr><td>Temperatura</td><td>&gt;38 °C o &lt;36 °C</td></tr>
@@ -509,7 +833,7 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>Leucocitos</td><td>&gt;12.000/mm³, &lt;4.000/mm³ o &gt;10% de formas inmaduras</td></tr>
     </tbody>
   </table>
-  <ul>
+  </div><ul>
     <li><strong>SIRS y sepsis:</strong> fiebre, taquicardia, taquipnea, leucocitosis o leucopenia.</li>
     <li><strong>SDRA:</strong> hipoxemia, infiltrados bilaterales, disminución de la distensibilidad.</li>
     <li><strong>Lesión renal aguda:</strong> oliguria, aumento de creatinina, necrosis tubular aguda.</li>
@@ -519,14 +843,13 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
   </ul>
 
   <h3>Tardías y a largo plazo</h3>
-  <p>Después de una pancreatitis necrosante, la carga de enfermedad persiste: recurrencia, diabetes mellitus, insuficiencia exocrina, pancreatitis crónica y necesidad de intervenciones. En una cohorte de seguimiento prolongado, la insuficiencia endocrina y exocrina fue frecuente incluso en pacientes tratados conservadoramente [8].</p>
-  <div class="tip"><b>Diferencia clave:</b> seudoquiste = líquido sin necrosis, pared formada; WON = necrosis con pared formada. Si ves “necrosis” en la definición, no es seudoquiste.</div>
+  <p>Después de una pancreatitis necrosante, la carga de enfermedad persiste: recurrencia, diabetes mellitus, insuficiencia exocrina, pancreatitis crónica y necesidad de intervenciones. En una cohorte de seguimiento prolongado, la insuficiencia endocrina y exocrina fue frecuente incluso en pacientes tratados conservadoramente <span class="cite">8</span>.</p>
+  <div class="keybox"><b>Diferencia clave:</b> seudoquiste = líquido sin necrosis, pared formada; WON = necrosis con pared formada. Si ves “necrosis” en la definición, no es seudoquiste.</div>
 </section>
 
-<section id="tratamiento">
-  <h2><span class="num">8</span>Tratamiento</h2>
-  <p>El manejo inicial es de soporte; no existe un fármaco que “apague” la autodigestión. La guía ACG 2024 actualizó varios puntos clásicos [1].</p>
-  <table>
+<section id="tratamiento" class="card">
+  <div class="section-kicker"><span class="n">08</span> Manejo</div><h2>Tratamiento</h2><p>El manejo inicial es de soporte; no existe un fármaco que “apague” la autodigestión. La guía ACG 2024 actualizó varios puntos clásicos <span class="cite">1</span>.</p>
+  <div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Medida</th><th>Qué hacer</th><th>Qué evitar</th></tr></thead>
     <tbody>
       <tr><td>Líquidos</td><td>Ringer lactato, reposición moderadamente agresiva; 1,5 mL/kg/h en ausencia de hipovolemia; bolo de 10 mL/kg si hay hipovolemia; reevaluar a las 6 h</td><td>Resucitación agresiva mantenida más allá de 24–48 h; sobrecarga</td></tr>
@@ -539,24 +862,23 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
     </tbody>
   </table>
 
-  <h3>Lo que cambió en ACG 2024</h3>
+  </div><h3>Lo que cambió en ACG 2024</h3>
   <ul>
-    <li><strong>Líquidos:</strong> se prefiere Ringer lactato y una reposición moderada, no agresiva indefinida. La meta es evitar que el BUN y el hematocrito suban, no “llenar” al paciente [1].</li>
-    <li><strong>Nutrición:</strong> realimentación oral precoz en la pancreatitis leve; la nutrición enteral es preferible a la parenteral en la grave [1].</li>
-    <li><strong>Antibióticos:</strong> no se recomienda profilaxis; solo en infección [1].</li>
-    <li><strong>CPRE:</strong> solo si hay colangitis; en la pancreatitis biliar sin colangitis, el manejo médico es preferible [1].</li>
-    <li><strong>Colecistectomía:</strong> en el mismo ingreso en la pancreatitis biliar leve, para prevenir recurrencia [1].</li>
-    <li><strong>TC:</strong> no rutinaria al ingreso para estadificar; reservarla para duda diagnóstica o falta de mejoría a las 48–72 h [1].</li>
+    <li><strong>Líquidos:</strong> se prefiere Ringer lactato y una reposición moderada, no agresiva indefinida. La meta es evitar que el BUN y el hematocrito suban, no “llenar” al paciente <span class="cite">1</span>.</li>
+    <li><strong>Nutrición:</strong> realimentación oral precoz en la pancreatitis leve; la nutrición enteral es preferible a la parenteral en la grave <span class="cite">1</span>.</li>
+    <li><strong>Antibióticos:</strong> no se recomienda profilaxis; solo en infección <span class="cite">1</span>.</li>
+    <li><strong>CPRE:</strong> solo si hay colangitis; en la pancreatitis biliar sin colangitis, el manejo médico es preferible <span class="cite">1</span>.</li>
+    <li><strong>Colecistectomía:</strong> en el mismo ingreso en la pancreatitis biliar leve, para prevenir recurrencia <span class="cite">1</span>.</li>
+    <li><strong>TC:</strong> no rutinaria al ingreso para estadificar; reservarla para duda diagnóstica o falta de mejoría a las 48–72 h <span class="cite">1</span>.</li>
   </ul>
 
   <h3>Necrosis infectada: enfoque escalonado</h3>
-  <p>El enfoque escalonado comenzó con el ensayo PANTER: drenaje percutáneo o endoscópico primero y necrosectomía mínimamente invasiva solo si no mejora, con menor morbimortalidad que la cirugía abierta inicial [9]. El ensayo endoscópico posterior mostró que el abordaje endoscópico transgástrico es una alternativa válida al quirúrgico [10]. La intervención se retrasa, si es posible, hasta que la necrosis esté encapsulada (≥4 semanas).</p>
-  <div class="trap"><b>Error clásico:</b> operar una necrosis estéril. La necrosis estéril se maneja médicamente; la indicación quirúrgica es la infección, la obstrucción o el deterioro persistente.</div>
+  <p>El enfoque escalonado comenzó con el ensayo PANTER: drenaje percutáneo o endoscópico primero y necrosectomía mínimamente invasiva solo si no mejora, con menor morbimortalidad que la cirugía abierta inicial <span class="cite">9</span>. El ensayo endoscópico posterior mostró que el abordaje endoscópico transgástrico es una alternativa válida al quirúrgico <span class="cite">10</span>. La intervención se retrasa, si es posible, hasta que la necrosis esté encapsulada (≥4 semanas).</p>
+  <div class="warnbox"><b>Error clásico:</b> operar una necrosis estéril. La necrosis estéril se maneja médicamente; la indicación quirúrgica es la infección, la obstrucción o el deterioro persistente.</div>
 </section>
 
-<section id="pronostico">
-  <h2><span class="num">9</span>Pronóstico y seguimiento</h2>
-  <table>
+<section id="pronostico" class="card">
+  <div class="section-kicker"><span class="n">09</span> Evolución</div><h2>Pronóstico y seguimiento</h2><div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Escenario</th><th>Mortalidad aproximada</th><th>Qué la determina</th></tr></thead>
     <tbody>
       <tr><td>Pancreatitis leve</td><td>&lt;1–2%</td><td>Curso autolimitado</td></tr>
@@ -565,7 +887,7 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>Necrosis infectada</td><td>Alta, incluso con tratamiento</td><td>Sepsis, falla multiorgánica, intervención tardía</td></tr>
     </tbody>
   </table>
-  <p>La muerte temprana se debe a falla orgánica; la tardía, a infección de la necrosis y complicaciones. Los predictores más útiles son SIRS persistente, BUN elevado o creciente, hematocrito elevado, obesidad, derrame pleural y falla orgánica [1,4].</p>
+  </div><p>La muerte temprana se debe a falla orgánica; la tardía, a infección de la necrosis y complicaciones. Los predictores más útiles son SIRS persistente, BUN elevado o creciente, hematocrito elevado, obesidad, derrame pleural y falla orgánica <span class="cite">1,4</span>.</p>
   <h3>Seguimiento</h3>
   <ul>
     <li><strong>Recurrencia:</strong> 20–29%; tratar la causa (colecistectomía, abstinencia, control de triglicéridos).</li>
@@ -575,9 +897,8 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
   </ul>
 </section>
 
-<section id="cifras">
-  <h2><span class="num">10</span>Cifras clave</h2>
-  <table>
+<section id="cifras" class="card">
+  <div class="section-kicker"><span class="n">10</span> Datos</div><h2>Cifras clave</h2><div class="table-wrap" role="region" aria-label="Tabla" tabindex="0"><table>
     <thead><tr><th>Dato</th><th>Valor</th><th>Fuente</th></tr></thead>
     <tbody>
       <tr><td>Litiasis + alcohol</td><td>~80% de los casos</td><td>R p. 882; 1</td></tr>
@@ -602,11 +923,10 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
       <tr><td>Recurrencia</td><td>20–29%</td><td>1</td></tr>
     </tbody>
   </table>
-</section>
+</div></section>
 
-<section id="errores">
-  <h2><span class="num">11</span>Errores típicos</h2>
-  <ol>
+<section id="errores" class="card">
+  <div class="section-kicker"><span class="n">11</span> Trampas</div><h2>Errores típicos</h2><ol>
     <li><strong>Confundir intersticial con necrosante.</strong> La intersticial no tiene necrosis parenquimatosa; la necrosante sí, y es la que se infecta.</li>
     <li><strong>Decir que la amilasa es más específica que la lipasa.</strong> Es al revés: la lipasa es más específica y persiste más.</li>
     <li><strong>Creer que la lipasa se normaliza rápido.</strong> Persiste 8–14 días; la amilasa se normaliza en 3–5 días.</li>
@@ -625,117 +945,87 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
   </ol>
 </section>
 
-<section id="conceptos">
-  <h2><span class="num">12</span>Conceptos clave y siglas</h2>
-  <dl class="kv">
-    <dt>AP</dt><dd>Pancreatitis aguda.</dd>
-    <dt>SIRS</dt><dd>Síndrome de respuesta inflamatoria sistémica.</dd>
-    <dt>SDRA</dt><dd>Síndrome de dificultad respiratoria aguda.</dd>
-    <dt>MODS</dt><dd>Falla orgánica múltiple.</dd>
-    <dt>APFC</dt><dd>Colección líquida peripancreática aguda (&lt;4 semanas, sin necrosis).</dd>
-    <dt>ANC</dt><dd>Colección necrótica aguda (&lt;4 semanas, con necrosis).</dd>
-    <dt>WON</dt><dd>Necrosis encapsulada (&gt;4 semanas, con necrosis).</dd>
-    <dt>Seudoquiste</dt><dd>Colección encapsulada sin epitelio ni necrosis, &gt;4 semanas.</dd>
-    <dt>BISAP</dt><dd>Bedside Index for Severity in Acute Pancreatitis.</dd>
-    <dt>APACHE II</dt><dd>Acute Physiology and Chronic Health Evaluation II.</dd>
-    <dt>LR</dt><dd>Ringer lactato.</dd>
-    <dt>HTG</dt><dd>Hipertrigliceridemia.</dd>
-    <dt>CPRE</dt><dd>Colangiopancreatografía retrógrada endoscópica.</dd>
-    <dt>MRCP</dt><dd>Colangiopancreatografía por resonancia magnética.</dd>
-    <dt>EUS</dt><dd>Ecografía endoscópica.</dd>
-    <dt>PRSS1</dt><dd>Gen de la tripsina catiónica; mutaciones de ganancia de función.</dd>
-    <dt>SPINK1</dt><dd>Inhibidor de la tripsina; pérdida de función.</dd>
-    <dt>CFTR</dt><dd>Canal de cloro; mutaciones en fibrosis quística y pancreatitis.</dd>
-    <dt>CTRC</dt><dd>Quimotripsina C; degrada la tripsina.</dd>
-    <dt>CASR</dt><dd>Sensor de calcio.</dd>
-    <dt>CPA1</dt><dd>Carboxipeptidasa A1.</dd>
-    <dt>NETs</dt><dd>Trampas extracelulares de neutrófilos.</dd>
-    <dt>DAMPs</dt><dd>Patrones moleculares asociados a daño.</dd>
-    <dt>Saponificación</dt><dd>Unión de ácidos grasos con calcio para formar jabones insolubles.</dd>
-  </dl>
+<section id="conceptos" class="card">
+  <div class="section-kicker"><span class="n">12</span> Glosario</div><h2>Conceptos clave y siglas</h2><div class="table-wrap" role="region" aria-label="Glosario" tabindex="0"><table><thead><tr><th>Concepto</th><th>Definición</th></tr></thead><tbody><tr><td>AP</td><td><span>Pancreatitis aguda.</span></td></tr><tr><td>SIRS</td><td><span>Síndrome de respuesta inflamatoria sistémica.</span></td></tr><tr><td>SDRA</td><td><span>Síndrome de dificultad respiratoria aguda.</span></td></tr><tr><td>MODS</td><td><span>Falla orgánica múltiple.</span></td></tr><tr><td>APFC</td><td><span>Colección líquida peripancreática aguda (&lt;4 semanas, sin necrosis).</span></td></tr><tr><td>ANC</td><td><span>Colección necrótica aguda (&lt;4 semanas, con necrosis).</span></td></tr><tr><td>WON</td><td><span>Necrosis encapsulada (&gt;4 semanas, con necrosis).</span></td></tr><tr><td>Seudoquiste</td><td><span>Colección encapsulada sin epitelio ni necrosis, &gt;4 semanas.</span></td></tr><tr><td>BISAP</td><td><span>Bedside Index for Severity in Acute Pancreatitis.</span></td></tr><tr><td>APACHE II</td><td><span>Acute Physiology and Chronic Health Evaluation II.</span></td></tr><tr><td>LR</td><td><span>Ringer lactato.</span></td></tr><tr><td>HTG</td><td><span>Hipertrigliceridemia.</span></td></tr><tr><td>CPRE</td><td><span>Colangiopancreatografía retrógrada endoscópica.</span></td></tr><tr><td>MRCP</td><td><span>Colangiopancreatografía por resonancia magnética.</span></td></tr><tr><td>EUS</td><td><span>Ecografía endoscópica.</span></td></tr><tr><td>PRSS1</td><td><span>Gen de la tripsina catiónica; mutaciones de ganancia de función.</span></td></tr><tr><td>SPINK1</td><td><span>Inhibidor de la tripsina; pérdida de función.</span></td></tr><tr><td>CFTR</td><td><span>Canal de cloro; mutaciones en fibrosis quística y pancreatitis.</span></td></tr><tr><td>CTRC</td><td><span>Quimotripsina C; degrada la tripsina.</span></td></tr><tr><td>CASR</td><td><span>Sensor de calcio.</span></td></tr><tr><td>CPA1</td><td><span>Carboxipeptidasa A1.</span></td></tr><tr><td>NETs</td><td><span>Trampas extracelulares de neutrófilos.</span></td></tr><tr><td>DAMPs</td><td><span>Patrones moleculares asociados a daño.</span></td></tr><tr><td>Saponificación</td><td><span>Unión de ácidos grasos con calcio para formar jabones insolubles.</span></td></tr></tbody></table></div></section>
+
+<section id="preguntas" class="card">
+  <div class="section-kicker"><span class="n">13</span> Autoevaluación</div><h2>Preguntas probables</h2><p class="small">Tapa la respuesta. Si no sale en 10 segundos, vuelve a la sección.</p>
+
+  <p class="small">También puedes practicar con el <a href="quiz.html">quiz de 60 preguntas</a>.</p><div class="qa-tools"><button type="button" class="openAll">Abrir todas</button><button type="button" class="closeAll">Cerrar todas</button></div><details class="qa"><summary>1. ¿Cuáles son los criterios diagnósticos de pancreatitis aguda?</summary>
+    <div class="answer"><p>Dos de tres: dolor abdominal típico, lipasa/amilasa &gt;3 veces el límite superior normal, o imagen característica. <span class="cite">R p. 882; 1</span></p></div></details>
+
+  <details class="qa"><summary>2. ¿Cuáles son las dos causas más frecuentes?</summary>
+    <div class="answer"><p>Litiasis biliar (40–70%) y alcohol (25–35%). Juntas explican ~80%. <span class="cite">R p. 882; 1</span></p></div></details>
+
+  <details class="qa"><summary>3. ¿Cuáles son las tres vías patogénicas?</summary>
+    <div class="answer"><p>Obstrucción ductal, lesión primaria de la célula acinar y transporte intracelular defectuoso. Todas convergen en activación de tripsina y lesión acinar. <span class="cite">R p. 883</span></p></div></details>
+
+  <details class="qa"><summary>4. ¿Por qué la lipasa es mejor marcador que la amilasa?</summary>
+    <div class="answer"><p>Es más específica y persiste elevada 8–14 días; la amilasa se normaliza en 3–5 días y puede ser normal en alcohol o hipertrigliceridemia. <span class="cite">R p. 885; 1</span></p></div></details>
+
+  <details class="qa"><summary>5. ¿Cómo se produce la necrosis grasa y la hipocalcemia?</summary>
+    <div class="answer"><p>La lipasa libera ácidos grasos; estos se combinan con calcio y forman jabones cálcicos insolubles (saponificación). El calcio se consume y aparece hipocalcemia. <span class="cite">R p. 885</span></p></div></details>
+
+  <details class="qa"><summary>6. ¿Cuál es la diferencia entre pancreatitis intersticial y necrosante?</summary>
+    <div class="answer"><p>La intersticial tiene edema e inflamación sin necrosis parenquimatosa; la necrosante destruye ácinos, conductos e islotes, y puede acompañarse de hemorragia. <span class="cite">R p. 885</span></p></div></details>
+
+  <details class="qa"><summary>7. ¿Cómo se clasifica la gravedad según Atlanta 2012?</summary>
+    <div class="answer"><p>Leve (sin falla orgánica ni complicaciones), moderadamente grave (falla transitoria &lt;48 h o complicaciones locales/sistémicas) y grave (falla orgánica persistente &gt;48 h). <span class="cite">2</span></p></div></details>
+
+  <details class="qa"><summary>8. ¿Qué diferencia hay entre APFC, seudoquiste, ANC y WON?</summary>
+    <div class="answer"><p>APFC: &lt;4 semanas, sin necrosis. Seudoquiste: &gt;4 semanas, sin necrosis, con pared. ANC: &lt;4 semanas, con necrosis. WON: &gt;4 semanas, con necrosis y pared. <span class="cite">2</span></p></div></details>
+
+  <details class="qa"><summary>9. ¿Qué es un seudoquiste y por qué se llama así?</summary>
+    <div class="answer"><p>Colección encapsulada de jugo pancreático sin revestimiento epitelial; la pared es fibrosa/granulación. Se llama “seudo” porque no tiene epitelio verdadero. <span class="cite">R p. 888</span></p></div></details>
+
+  <details class="qa"><summary>10. ¿Cuándo se infecta la necrosis y qué consecuencias tiene?</summary>
+    <div class="answer"><p>En 40–60% de las pancreatitis necrosantes, por translocación de bacterias gramnegativas intestinales. Aumenta la mortalidad y obliga a drenaje/necrosectomía. <span class="cite">R p. 885; 1</span></p></div></details>
+
+  <details class="qa"><summary>11. ¿Cuándo se hace TC?</summary>
+    <div class="answer"><p>No de rutina al ingreso. Se reserva para duda diagnóstica o falta de mejoría a las 48–72 h, o para evaluar complicaciones. <span class="cite">1</span></p></div></details>
+
+  <details class="qa"><summary>12. ¿Cuándo está indicada la CPRE?</summary>
+    <div class="answer"><p>En pancreatitis biliar con colangitis, dentro de 24 h. Sin colangitis, el manejo médico es preferible; si se sospecha cálculo, MRCP/EUS primero. <span class="cite">1</span></p></div></details>
+
+  <details class="qa"><summary>13. ¿Cuándo se hace colecistectomía?</summary>
+    <div class="answer"><p>En la pancreatitis biliar leve, en el mismo ingreso, para prevenir recurrencia. <span class="cite">1</span></p></div></details>
+
+  <details class="qa"><summary>14. ¿Qué líquido y qué ritmo se usan?</summary>
+    <div class="answer"><p>Ringer lactato; reposición moderada, ~1,5 mL/kg/h si no hay hipovolemia; bolo de 10 mL/kg si hay hipovolemia; reevaluar a las 6 h. Evitar sobrecarga después de 24–48 h. <span class="cite">1</span></p></div></details>
+
+  <details class="qa"><summary>15. ¿Se usan antibióticos profilácticos?</summary>
+    <div class="answer"><p>No. Solo si hay infección de la necrosis u otra infección demostrada. <span class="cite">1</span></p></div></details>
+
+  <details class="qa"><summary>16. ¿Cómo se alimenta al paciente?</summary>
+    <div class="answer"><p>En la leve, dieta oral baja en grasa precoz (24–48 h). En la grave, nutrición enteral; la parenteral se reserva para cuando la enteral no es tolerada. <span class="cite">1</span></p></div></details>
+
+  <details class="qa"><summary>17. ¿Qué escala de gravedad usar?</summary>
+    <div class="answer"><p>Ninguna es precisa al ingreso. BISAP es simple y útil; SIRS, BUN y hematocrito seriados son más prácticos. La falla orgánica persistente define la gravedad. <span class="cite">1,4</span></p></div></details>
+
+  <details class="qa"><summary>18. ¿Cuál es la mortalidad?</summary>
+    <div class="answer"><p>Global 1–2%; en la grave, 20–30%. La necrosis infectada y la falla multiorgánica son los principales determinantes. <span class="cite">1,4</span></p></div></details>
+
+  <details class="qa"><summary>19. ¿Qué secuelas a largo plazo puede dejar?</summary>
+    <div class="answer"><p>Recurrencia, diabetes mellitus, insuficiencia exocrina, pancreatitis crónica y necesidad de intervenciones. <span class="cite">8</span></p></div></details>
+
+  <details class="qa"><summary>20. ¿Qué triglicéridos se consideran causa?</summary>
+    <div class="answer"><p>&gt;1.000 mg/dL. El riesgo aumenta con cada 100 mg/dL por encima del límite normal. <span class="cite">1</span></p></div></details>
+
+  <details class="qa"><summary>21. ¿Cómo se describe microscópicamente una pancreatitis aguda necrosante?</summary>
+    <div class="answer"><p>Necrosis grasa con saponificación (material azulado granular), necrosis acinar focal, inflamación aguda y hemorragia intersticial por daño vascular. <span class="cite">R p. 885</span></p></div></details>
+
+  <details class="qa"><summary>22. ¿Por qué la pancreatitis aguda es reversible y la crónica no?</summary>
+    <div class="answer"><p>La aguda es inflamación y necrosis con capacidad de reparación; la crónica es fibrosis y pérdida acinar irreversible. <span class="cite">R p. 886</span></p></div></details>
 </section>
 
-<section id="preguntas">
-  <h2><span class="num">13</span>Preguntas probables</h2>
-  <p class="small">Tapa la respuesta. Si no sale en 10 segundos, vuelve a la sección.</p>
-
-  <details><summary>1. ¿Cuáles son los criterios diagnósticos de pancreatitis aguda?</summary>
-    <p>Dos de tres: dolor abdominal típico, lipasa/amilasa &gt;3 veces el límite superior normal, o imagen característica. [R p. 882; 1]</p></details>
-
-  <details><summary>2. ¿Cuáles son las dos causas más frecuentes?</summary>
-    <p>Litiasis biliar (40–70%) y alcohol (25–35%). Juntas explican ~80%. [R p. 882; 1]</p></details>
-
-  <details><summary>3. ¿Cuáles son las tres vías patogénicas?</summary>
-    <p>Obstrucción ductal, lesión primaria de la célula acinar y transporte intracelular defectuoso. Todas convergen en activación de tripsina y lesión acinar. [R p. 883]</p></details>
-
-  <details><summary>4. ¿Por qué la lipasa es mejor marcador que la amilasa?</summary>
-    <p>Es más específica y persiste elevada 8–14 días; la amilasa se normaliza en 3–5 días y puede ser normal en alcohol o hipertrigliceridemia. [R p. 885; 1]</p></details>
-
-  <details><summary>5. ¿Cómo se produce la necrosis grasa y la hipocalcemia?</summary>
-    <p>La lipasa libera ácidos grasos; estos se combinan con calcio y forman jabones cálcicos insolubles (saponificación). El calcio se consume y aparece hipocalcemia. [R p. 885]</p></details>
-
-  <details><summary>6. ¿Cuál es la diferencia entre pancreatitis intersticial y necrosante?</summary>
-    <p>La intersticial tiene edema e inflamación sin necrosis parenquimatosa; la necrosante destruye ácinos, conductos e islotes, y puede acompañarse de hemorragia. [R p. 885]</p></details>
-
-  <details><summary>7. ¿Cómo se clasifica la gravedad según Atlanta 2012?</summary>
-    <p>Leve (sin falla orgánica ni complicaciones), moderadamente grave (falla transitoria &lt;48 h o complicaciones locales/sistémicas) y grave (falla orgánica persistente &gt;48 h). [2]</p></details>
-
-  <details><summary>8. ¿Qué diferencia hay entre APFC, seudoquiste, ANC y WON?</summary>
-    <p>APFC: &lt;4 semanas, sin necrosis. Seudoquiste: &gt;4 semanas, sin necrosis, con pared. ANC: &lt;4 semanas, con necrosis. WON: &gt;4 semanas, con necrosis y pared. [2]</p></details>
-
-  <details><summary>9. ¿Qué es un seudoquiste y por qué se llama así?</summary>
-    <p>Colección encapsulada de jugo pancreático sin revestimiento epitelial; la pared es fibrosa/granulación. Se llama “seudo” porque no tiene epitelio verdadero. [R p. 888]</p></details>
-
-  <details><summary>10. ¿Cuándo se infecta la necrosis y qué consecuencias tiene?</summary>
-    <p>En 40–60% de las pancreatitis necrosantes, por translocación de bacterias gramnegativas intestinales. Aumenta la mortalidad y obliga a drenaje/necrosectomía. [R p. 885; 1]</p></details>
-
-  <details><summary>11. ¿Cuándo se hace TC?</summary>
-    <p>No de rutina al ingreso. Se reserva para duda diagnóstica o falta de mejoría a las 48–72 h, o para evaluar complicaciones. [1]</p></details>
-
-  <details><summary>12. ¿Cuándo está indicada la CPRE?</summary>
-    <p>En pancreatitis biliar con colangitis, dentro de 24 h. Sin colangitis, el manejo médico es preferible; si se sospecha cálculo, MRCP/EUS primero. [1]</p></details>
-
-  <details><summary>13. ¿Cuándo se hace colecistectomía?</summary>
-    <p>En la pancreatitis biliar leve, en el mismo ingreso, para prevenir recurrencia. [1]</p></details>
-
-  <details><summary>14. ¿Qué líquido y qué ritmo se usan?</summary>
-    <p>Ringer lactato; reposición moderada, ~1,5 mL/kg/h si no hay hipovolemia; bolo de 10 mL/kg si hay hipovolemia; reevaluar a las 6 h. Evitar sobrecarga después de 24–48 h. [1]</p></details>
-
-  <details><summary>15. ¿Se usan antibióticos profilácticos?</summary>
-    <p>No. Solo si hay infección de la necrosis u otra infección demostrada. [1]</p></details>
-
-  <details><summary>16. ¿Cómo se alimenta al paciente?</summary>
-    <p>En la leve, dieta oral baja en grasa precoz (24–48 h). En la grave, nutrición enteral; la parenteral se reserva para cuando la enteral no es tolerada. [1]</p></details>
-
-  <details><summary>17. ¿Qué escala de gravedad usar?</summary>
-    <p>Ninguna es precisa al ingreso. BISAP es simple y útil; SIRS, BUN y hematocrito seriados son más prácticos. La falla orgánica persistente define la gravedad. [1,4]</p></details>
-
-  <details><summary>18. ¿Cuál es la mortalidad?</summary>
-    <p>Global 1–2%; en la grave, 20–30%. La necrosis infectada y la falla multiorgánica son los principales determinantes. [1,4]</p></details>
-
-  <details><summary>19. ¿Qué secuelas a largo plazo puede dejar?</summary>
-    <p>Recurrencia, diabetes mellitus, insuficiencia exocrina, pancreatitis crónica y necesidad de intervenciones. [8]</p></details>
-
-  <details><summary>20. ¿Qué triglicéridos se consideran causa?</summary>
-    <p>&gt;1.000 mg/dL. El riesgo aumenta con cada 100 mg/dL por encima del límite normal. [1]</p></details>
-
-  <details><summary>21. ¿Cómo se describe microscópicamente una pancreatitis aguda necrosante?</summary>
-    <p>Necrosis grasa con saponificación (material azulado granular), necrosis acinar focal, inflamación aguda y hemorragia intersticial por daño vascular. [R p. 885]</p></details>
-
-  <details><summary>22. ¿Por qué la pancreatitis aguda es reversible y la crónica no?</summary>
-    <p>La aguda es inflamación y necrosis con capacidad de reparación; la crónica es fibrosis y pérdida acinar irreversible. [R p. 886]</p></details>
-</section>
-
-<section id="treslineas">
-  <h2><span class="num">14</span>Lo que tienes que poder decir en 3 líneas</h2>
-  <div class="tip" style="font-size:17px">
+<section id="treslineas" class="card">
+  <div class="section-kicker"><span class="n">14</span> Cierre</div><h2>Lo que tienes que poder decir en 3 líneas</h2><div class="keybox" style="font-size:17px">
     <p>“La pancreatitis aguda es una inflamación reversible del páncreas por activación intraglandular de la tripsina. La gravedad depende de la necrosis y de la falla orgánica persistente, no del dolor ni de la amilasa. La morfología va del edema y la necrosis grasa con saponificación a la hemorragia, la infección de la necrosis y las colecciones encapsuladas.”</p>
   </div>
 </section>
 
-<section id="bibliografia">
-  <h2><span class="num">15</span>Bibliografía Q1</h2>
-  <p class="small">Solo se incluyen revistas verificadas en JCR/Clarivate como Q1 en su categoría. No se usó Scopus ni SCImago. El libro de Robbins se cita aparte porque no es una revista.</p>
+<section id="bibliografia" class="card">
+  <div class="section-kicker"><span class="n">15</span> Fuentes</div><h2>Bibliografía Q1</h2><p class="small">Solo se incluyen revistas verificadas en JCR/Clarivate como Q1 en su categoría. No se usó Scopus ni SCImago. El libro de Robbins se cita aparte porque no es una revista.</p>
   <ol class="ref">
     <li>Tenner S, Vege SS, Sheth SG, Sauer B, Yang A, Conwell DL, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. <em>Am J Gastroenterol</em>. 2024;119(3):419–437. doi:10.14309/ajg.0000000000002645. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
     <li>Banks PA, Bollen TL, Dervenis C, Gooszen HG, Johnson CD, Sarr MG, et al. Classification of acute pancreatitis—2012: revision of the Atlanta classification and definitions by international consensus. <em>Gut</em>. 2013;62(1):102–111. doi:10.1136/gutjnl-2012-302779. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
@@ -755,22 +1045,117 @@ footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe 
   <p class="small">Nota de verificación: los cuartiles se comprobaron en Journal Citation Reports (Clarivate) y en las páginas editoriales de cada revista. No se utilizó Scopus, SCImago ni SJR. Si una fuente no pudo confirmarse como Q1, se excluyó.</p>
 </section>
 
-<footer>
-  <p>Guía de estudio de pancreatitis aguda · Anatomía Patológica · Certamen 2</p>
-  <p>Material docente. No reemplaza la guía clínica ni el juicio médico.</p>
+
+  </main>
+</div>
+
+<footer class="site-footer">
+  <p><strong>Anatomía Patológica · Medicina UBB 2026-2.</strong> Material de estudio, no una recomendación clínica.</p>
+  <p>Basado en Robbins y Cotran, <em>Patología Estructural y Funcional</em>, 10ª ed. No se distribuyen los PDF originales.</p>
+  <p><a href="../../creditos.html">Créditos y fuentes de las figuras</a></p>
 </footer>
 
-</main>
+<dialog id="figDialog" class="fig-dialog" aria-label="Visor de figuras">
+  <button class="fig-dialog-close" type="button" aria-label="Cerrar">Cerrar</button>
+  <img id="figDialogImg" alt="">
+  <p id="figDialogCaption"></p>
+</dialog>
 
 <script>
-const links=[...document.querySelectorAll('#side a')];
-const secs=[...document.querySelectorAll('section')];
-const io=new IntersectionObserver(es=>{
-  es.forEach(e=>{ if(e.isIntersecting){
-    links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id));
-  }});
-},{rootMargin:'-15% 0px -70% 0px'});
-secs.forEach(s=>io.observe(s));
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const printBtn = document.getElementById('printBtn');
+
+  function setTheme(theme){
+    root.dataset.theme = theme;
+    const dark = theme === 'dark';
+    themeBtn.textContent = dark ? 'Modo claro' : 'Modo oscuro';
+    themeBtn.setAttribute('aria-pressed', String(dark));
+    try { localStorage.setItem('guia-theme', theme); } catch(e) {}
+  }
+  try {
+    const saved = localStorage.getItem('guia-theme');
+    if (saved === 'dark' || saved === 'light') setTheme(saved);
+  } catch(e) {}
+  if (themeBtn) themeBtn.addEventListener('click', () => setTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
+  if (printBtn) printBtn.addEventListener('click', () => window.print());
+  window.addEventListener('beforeprint', () => document.querySelectorAll('details').forEach(d => d.open = true));
+
+  const links = [...document.querySelectorAll('.toc a[href^="#"]')];
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.id;
+        links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      });
+    }, {rootMargin: '-15% 0px -70% 0px', threshold: 0});
+    sections.forEach(s => obs.observe(s));
+  }
+
+  document.querySelectorAll('.openAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = true)));
+  document.querySelectorAll('.closeAll').forEach(b => b.addEventListener('click', () =>
+    b.closest('section').querySelectorAll('details.qa').forEach(d => d.open = false)));
+
+/* Visor de figuras */
+(function(){
+  const dialog = document.getElementById('figDialog');
+  if (!dialog) return;
+  const img = document.getElementById('figDialogImg');
+  const cap = document.getElementById('figDialogCaption');
+  const closeBtn = dialog.querySelector('.fig-dialog-close');
+  const links = Array.from(document.querySelectorAll('.fig-open'));
+  let current = 0;
+  let savedScroll = 0;
+
+  /* El diálogo modal puede arrastrar el scroll al abrirse. Guardar y
+     restaurar la posición sin que la animación suave del sitio la delate. */
+  function restoreScroll(y){
+    if (Math.abs(window.scrollY - y) < 2) return;
+    const html = document.documentElement;
+    const prev = html.style.scrollBehavior;
+    html.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y);
+    html.style.scrollBehavior = prev;
+  }
+
+  function show(i){
+    if (i < 0 || i >= links.length) return;
+    current = i;
+    const a = links[i];
+    img.src = a.getAttribute('href');
+    img.alt = a.getAttribute('data-alt') || '';
+    cap.textContent = a.getAttribute('data-caption') || '';
+    if (!dialog.open) {
+      savedScroll = window.scrollY;
+      dialog.showModal();
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      restoreScroll(savedScroll);
+      requestAnimationFrame(() => restoreScroll(savedScroll));
+    }
+  }
+
+  links.forEach((a, i) => {
+    a.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey) return;
+      event.preventDefault();
+      show(i);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => restoreScroll(savedScroll));
+  if (closeBtn) closeBtn.addEventListener('click', () => dialog.close());
+  document.addEventListener('keydown', event => {
+    if (!dialog.open) return;
+    if (event.key === 'Escape') dialog.close();
+    if (event.key === 'ArrowRight') show(current + 1);
+    if (event.key === 'ArrowLeft') show(current - 1);
+  });
+})();
 </script>
 </body>
 </html>
