@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guía de Estudio: Pancreatitis aguda</title>
+<style>
+:root{
+  --bg:#f1ede4; --paper:#fffdf8; --ink:#22262b; --muted:#626a73;
+  --line:#d8d0c2; --accent:#0b6b5b; --accent2:#8a4b2a;
+  --tip:#e7f2ec; --warn:#fbf1d8; --trap:#fbe8e5; --note:#e8eff7;
+  --code:#f1ece2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:17px/1.68 Georgia,"Times New Roman",serif;}
+#side{position:fixed;top:0;left:0;bottom:0;width:276px;overflow-y:auto;
+  background:#e9e3d6;border-right:1px solid var(--line);padding:22px 14px 40px}
+#side .brand{font:700 12px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 10px 4px}
+#side .sub{font:12.5px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--muted);margin:0 10px 16px}
+#side a{display:block;color:#3d464f;text-decoration:none;padding:6px 10px;border-radius:6px;
+  font:13.5px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+#side a:hover{background:#ded7c8;color:#111}
+#side a.on{background:#d7e8e2;color:var(--accent);font-weight:600}
+#side .sep{height:1px;background:var(--line);margin:14px 10px}
+#main{margin-left:276px;padding:26px 46px 120px;max-width:1040px}
+header.hero{background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  padding:30px 34px 26px;margin-bottom:26px;box-shadow:0 2px 0 #00000008}
+header.hero .kicker{font:700 11.5px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+header.hero h1{font:700 34px/1.15 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  margin:0 0 10px;letter-spacing:-.02em;color:#17252a}
+header.hero .lead{font:16.5px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  color:#4c555e;margin:0;max-width:780px}
+header.hero .meta{font:12.5px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--muted);margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:26px 32px 30px;margin:0 0 22px;scroll-margin-top:16px}
+h2{font:700 24px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  margin:0 0 6px;color:#17252a;letter-spacing:-.01em}
+h2 .num{color:var(--accent);font-weight:700;margin-right:8px}
+h3{font:700 17px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  margin:24px 0 6px;color:#243138}
+h4{font:700 14.5px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  margin:18px 0 4px;color:#2d3a42;text-transform:uppercase;letter-spacing:.05em}
+p{margin:8px 0}
+ul,ol{margin:8px 0 8px 22px;padding:0}
+li{margin:4px 0}
+strong{color:#16242a}
+em{color:#3d4a52}
+blockquote.alc{margin:14px 0 0;padding:12px 16px;border-left:4px solid var(--accent);
+  background:var(--tip);border-radius:0 8px 8px 0;font-size:15.5px;color:#33433f}
+blockquote.alc p{margin:4px 0}
+.tip,.warn,.trap,.note{border-radius:9px;padding:12px 15px;margin:14px 0;font-size:15.5px;line-height:1.55}
+.tip{background:var(--tip);border-left:4px solid var(--accent)}
+.warn{background:var(--warn);border-left:4px solid #b07a12}
+.trap{background:var(--trap);border-left:4px solid #a33a2a}
+.note{background:var(--note);border-left:4px solid #3c6e9e}
+.tip b,.warn b,.trap b,.note b{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+table{width:100%;border-collapse:collapse;margin:14px 0;font:14.5px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#efe9dd;color:#2a383f;font-weight:700}
+tr:nth-child(even) td{background:#faf7f0}
+td:first-child{font-weight:600;color:#2a383f}
+figure{margin:18px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+figure img{display:block;width:100%;height:auto}
+figcaption{font:13px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  color:#5a636b;padding:9px 12px;border-top:1px solid var(--line);background:#faf7f0}
+.fig2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.fig2{grid-template-columns:1fr}}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;
+  background:var(--code);padding:1px 5px;border-radius:4px}
+.small{font-size:14px;color:var(--muted)}
+.kv{display:grid;grid-template-columns:180px 1fr;gap:4px 14px;margin:10px 0;
+  font:14.5px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.kv dt{font-weight:700;color:#2a383f}
+.kv dd{margin:0}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:8px 0;background:#fcfaf5}
+details summary{cursor:pointer;font:600 15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+details[open] summary{margin-bottom:7px}
+details p{margin:6px 0}
+.toc{columns:2;column-gap:28px;margin:8px 0 0 20px;font:14.5px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.toc a{color:var(--accent);text-decoration:none}
+.toc a:hover{text-decoration:underline}
+@media(max-width:600px){.toc{columns:1}}
+.ref{font:13.5px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+.ref li{margin:7px 0}
+footer{color:var(--muted);font:13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  text-align:center;margin:30px 0 10px}
+.toplink{font:12.5px -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:var(--muted);
+  text-decoration:none;float:right}
+.toplink:hover{color:var(--accent)}
+@media(max-width:900px){
+  #side{display:none}
+  #main{margin-left:0;padding:16px 15px 70px}
+  header.hero{padding:22px 20px}
+  header.hero h1{font-size:27px}
+  section{padding:20px 18px 24px}
+}
+@media print{
+  #side,.toplink{display:none!important}
+  body{background:#fff;font-size:11pt}
+  #main{margin:0;max-width:none;padding:0}
+  section{border:0;border-radius:0;padding:0;margin:0 0 16pt;page-break-before:auto}
+  h2{break-after:avoid}
+  h3{break-after:avoid}
+  header.hero{border:0;box-shadow:none;padding:0 0 12pt;margin-bottom:12pt}
+  a{color:inherit;text-decoration:none}
+  details{border:0;padding:0}
+  details:not([open]) summary{list-style:none}
+  details:not([open]) summary::after{content:" (respuesta en la versión digital)";color:#666;font-weight:400}
+  .tip,.warn,.trap,.note{break-inside:avoid}
+  #indice{break-inside:avoid;page-break-inside:avoid}
+  #bibliografia{page-break-before:always}
+  table{font-size:9.5pt}
+  figure{break-inside:avoid}
+  figure img{max-height:58vh;object-fit:contain}
+  .fig2{grid-template-columns:1fr 1fr}
+  .fig2 figure img{max-height:40vh}
+}
+</style>
+</head>
+<body>
+
+<nav id="side">
+  <p class="brand">Anatomía Patológica</p>
+  <p class="sub">Guía de estudio · Certamen 2<br>Pancreatitis aguda</p>
+  <a href="../index.html" style="border:1px solid var(--line);margin-bottom:8px">← Remedial</a>
+  <div class="sep"></div>
+  <a href="#alcance">Alcance</a>
+  <a href="#como">Cómo usar esta guía</a>
+  <a href="#indice">Contenido</a>
+  <a href="#esqueleto">Esqueleto</a>
+  <div class="sep"></div>
+  <a href="#definicion">1. Definición y clasificación</a>
+  <a href="#epidemiologia">2. Epidemiología</a>
+  <a href="#etiologia">3. Etiología</a>
+  <a href="#fisiopatologia">4. Fisiopatología</a>
+  <a href="#morfologia">5. Anatomía patológica</a>
+  <a href="#clinica">6. Clínica y diagnóstico</a>
+  <a href="#complicaciones">7. Complicaciones</a>
+  <a href="#tratamiento">8. Tratamiento</a>
+  <a href="#pronostico">9. Pronóstico y seguimiento</a>
+  <div class="sep"></div>
+  <a href="#cifras">Cifras clave</a>
+  <a href="#errores">Errores típicos</a>
+  <a href="#conceptos">Conceptos y siglas</a>
+  <a href="#preguntas">Preguntas probables</a>
+  <a href="#treslineas">En 3 líneas</a>
+  <a href="#bibliografia">Bibliografía Q1</a>
+  <div class="sep"></div>
+  <a href="quiz.html" style="border:1px solid var(--line);margin-top:4px">Entrenador · 60 preguntas →</a>
+</nav>
+
+<main id="main">
+
+<header class="hero">
+  <p class="kicker">Guía de estudio · Certamen 2</p>
+  <h1>Pancreatitis aguda</h1>
+  <p class="lead">De la autodigestión enzimática a la necrosis grasa, la falla orgánica y la necrosis infectada. Una guía para entenderla, describirla y responder sin depender de la memoria literal.</p>
+  <p class="meta">Base: Robbins y Cotran, 10.ª ed., cap. 19, pp. 881–894 · Clase 19 · Literatura Q1 2019–2026 · Figuras 19.2, 19.3, 19.4 y 19.7</p>
+</header>
+
+<section id="alcance">
+  <h2>Alcance</h2>
+  <blockquote class="alc">
+    <p><strong>Qué cubre:</strong> pancreatitis aguda, desde la definición y la patogenia hasta la morfología, las complicaciones y el manejo inicial. Incluye el seudoquiste y la necrosis encapsulada porque son la evolución natural de la enfermedad.</p>
+    <p><strong>Qué queda fuera:</strong> pancreatitis crónica, pancreatitis autoinmunitaria, neoplasias quísticas y adenocarcinoma pancreático, salvo lo imprescindible para el diagnóstico diferencial.</p>
+  </blockquote>
+  <p class="small">Las citas <code>[R p. 882]</code> corresponden a Robbins, 10.ª edición. Los números entre corchetes <code>[1]</code>, <code>[2]</code> remiten a la bibliografía Q1 del final. Las afirmaciones mecanísticas obtenidas de modelos animales se marcan como <em>mecanismo propuesto</em>.</p>
+</section>
+
+<section id="como">
+  <h2>Cómo usar esta guía</h2>
+  <ol>
+    <li><strong>Lee el Esqueleto.</strong> Son siete ideas; si las puedes explicar sin mirar, el resto se ordena solo.</li>
+    <li><strong>Estudia por secciones.</strong> Después de cada una, tapa el texto y responde en voz alta las preguntas de esa sección.</li>
+    <li><strong>Haz el quiz.</strong> 60 preguntas: 30 de recall, 20 de mecanismo y 10 casos clínicos. No pases a la siguiente sección con menos de 80% en la anterior.</li>
+    <li><strong>Cierra con “En 3 líneas”.</strong> Si no puedes decirlo en tres frases, todavía no lo dominas.</li>
+  </ol>
+  <div class="tip"><b>Regla de oro:</b> la pancreatitis aguda se entiende como una cascada, no como una lista. Todo lo que memorices debe colgar de una de estas tres ramas: activación de tripsina, necrosis grasa o respuesta sistémica.</div>
+</section>
+
+<section id="indice">
+  <h2>Contenido</h2>
+  <ol class="toc">
+    <li><a href="#definicion">Definición y clasificación</a></li>
+    <li><a href="#epidemiologia">Epidemiología</a></li>
+    <li><a href="#etiologia">Etiología</a></li>
+    <li><a href="#fisiopatologia">Fisiopatología</a></li>
+    <li><a href="#morfologia">Anatomía patológica</a></li>
+    <li><a href="#clinica">Clínica y diagnóstico</a></li>
+    <li><a href="#complicaciones">Complicaciones</a></li>
+    <li><a href="#tratamiento">Tratamiento</a></li>
+    <li><a href="#pronostico">Pronóstico y seguimiento</a></li>
+    <li><a href="#cifras">Cifras clave</a></li>
+    <li><a href="#errores">Errores típicos</a></li>
+    <li><a href="#conceptos">Conceptos y siglas</a></li>
+    <li><a href="#preguntas">Preguntas probables</a></li>
+    <li><a href="#treslineas">En 3 líneas</a></li>
+    <li><a href="#bibliografia">Bibliografía Q1</a></li>
+  </ol>
+</section>
+
+<section id="esqueleto">
+  <h2>Esqueleto</h2>
+  <ol>
+    <li><strong>Definición:</strong> inflamación aguda y reversible del páncreas por activación intraglandular de enzimas digestivas. Se diagnostica con 2 de 3 criterios: dolor típico, lipasa/amilasa &gt;3 veces el límite superior, o imagen característica [R p. 882; 1].</li>
+    <li><strong>Etiología:</strong> litiasis biliar y alcohol explican ~80%. El resto: hipertrigliceridemia, fármacos, hipercalcemia, CPRE, traumatismo, infecciones, genética, tumores periampulares e idiopática [R p. 882; 1].</li>
+    <li><strong>Patogenia:</strong> tres vías (obstrucción ductal, lesión acinar y transporte intracelular defectuoso) convergen en activación de tripsina y autodigestión [R p. 883].</li>
+    <li><strong>Morfología:</strong> cuatro hallazgos básicos (edema, necrosis grasa con saponificación, inflamación aguda y hemorragia). La forma leve es intersticial; la grave, necrosante [R p. 885].</li>
+    <li><strong>Clínica:</strong> dolor epigástrico constante irradiado a la espalda, náuseas y vómitos. La lipasa es el marcador más específico; la hipocalcemia traduce saponificación [R p. 885; 1].</li>
+    <li><strong>Complicaciones:</strong> locales (colección, seudoquiste, necrosis encapsulada, infección) y sistémicas (SIRS, SDRA, lesión renal aguda, shock) [R p. 885; 2].</li>
+    <li><strong>Pronóstico:</strong> 80% leve; 20% moderada o grave. La mortalidad global es 1–2%, pero en la grave llega a 20–30% [1,4].</li>
+  </ol>
+</section>
+
+<section id="definicion">
+  <h2><span class="num">1</span>Definición y clasificación</h2>
+  <p>La pancreatitis aguda es una <strong>inflamación aguda del parénquima pancreático</strong> producida por activación y liberación intraglandular de enzimas digestivas. Es <strong>reversible</strong>: esa es la diferencia conceptual con la pancreatitis crónica, donde la fibrosis y la pérdida acinar son irreversibles [R p. 882, 886].</p>
+
+  <h3>Criterios diagnósticos</h3>
+  <p>Se necesitan <strong>dos de tres</strong> criterios [1]:</p>
+  <table>
+    <thead><tr><th>Criterio</th><th>Detalle</th><th>Comentario</th></tr></thead>
+    <tbody>
+      <tr><td>Dolor típico</td><td>Epigástrico o hipocondrio izquierdo, constante, irradiado a espalda, tórax o flancos</td><td>La intensidad no se correlaciona con la gravedad</td></tr>
+      <tr><td>Enzimas</td><td>Lipasa y/o amilasa &gt;3 veces el límite superior normal</td><td>La lipasa es más específica y persiste más</td></tr>
+      <tr><td>Imagen</td><td>Hallazgos característicos en TC, RM o ecografía</td><td>La TC no es necesaria al ingreso si el cuadro es típico</td></tr>
+    </tbody>
+  </table>
+  <div class="warn"><b>No confundir:</b> una lipasa elevada aislada, sin dolor compatible, no diagnostica pancreatitis. La elevación necesita contexto clínico [1].</div>
+
+  <h3>Clasificación morfológica</h3>
+  <table>
+    <thead><tr><th>Tipo</th><th>Qué se necrosa</th><th>Frecuencia aproximada</th><th>Curso típico</th></tr></thead>
+    <tbody>
+      <tr><td>Intersticial edematosa</td><td>No hay necrosis verdadera; edema e inflamación</td><td>~80–85%</td><td>Leve, autolimitada</td></tr>
+      <tr><td>Necrosante</td><td>Parénquima pancreático y/o grasa peripancreática</td><td>~15–20%</td><td>Moderada o grave; riesgo de infección</td></tr>
+    </tbody>
+  </table>
+  <p>La necrosis puede ser solo peripancreática, pancreática y peripancreática, o solo pancreática. La necrosis de parénquima es la que más se asocia a falla orgánica y a complicaciones tardías [1,2]. Se considera necrosis cuando hay áreas no viables mayores de 3 cm o que afectan más de 30% del páncreas [1].</p>
+
+  <h3>Clasificación de Atlanta 2012</h3>
+  <p>Define <strong>dos fases</strong> (temprana, &lt;1 semana, y tardía, &gt;1 semana) y <strong>tres grados de gravedad</strong> [2]:</p>
+  <table>
+    <thead><tr><th>Gravedad</th><th>Definición</th><th>Mortalidad aproximada</th></tr></thead>
+    <tbody>
+      <tr><td>Leve</td><td>Sin falla orgánica y sin complicaciones locales o sistémicas</td><td>&lt;1–2%</td></tr>
+      <tr><td>Moderadamente grave</td><td>Falla orgánica transitoria (&lt;48 h) y/o complicaciones locales o sistémicas</td><td>Variable; menor que la grave</td></tr>
+      <tr><td>Grave</td><td>Falla orgánica persistente (&gt;48 h)</td><td>20–30%</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>Concepto clave:</b> la gravedad la define la <strong>falla orgánica persistente</strong>, no el dolor, la amilasa ni el tamaño de la necrosis. Una pancreatitis necrosante sin falla orgánica puede ser “moderadamente grave”, no “grave” [2].</div>
+
+  <h3>Léxico de las colecciones</h3>
+  <table>
+    <thead><tr><th>Colección</th><th>Tiempo</th><th>¿Necrosis?</th><th>¿Pared?</th></tr></thead>
+    <tbody>
+      <tr><td>Colección líquida peripancreática aguda (APFC)</td><td>&lt;4 semanas</td><td>No</td><td>No</td></tr>
+      <tr><td>Seudoquiste</td><td>&gt;4 semanas</td><td>No</td><td>Sí, fibrosa/granulación</td></tr>
+      <tr><td>Colección necrótica aguda (ANC)</td><td>&lt;4 semanas</td><td>Sí</td><td>No</td></tr>
+      <tr><td>Necrosis encapsulada (WON)</td><td>&gt;4 semanas</td><td>Sí</td><td>Sí</td></tr>
+    </tbody>
+  </table>
+  <p>El seudoquiste y la WON son la misma evolución temporal de dos sustratos distintos: líquido sin necrosis y necrosis licuada, respectivamente. La pared se forma después de unas cuatro semanas [2].</p>
+</section>
+
+<section id="epidemiologia">
+  <h2><span class="num">2</span>Epidemiología</h2>
+  <p>La incidencia mundial varía ampliamente, entre <strong>3,4 y 73,4 casos por 100.000 personas/año</strong>, según definiciones, codificación y región. La incidencia está aumentando entre <strong>2% y 5% por año</strong> [1]. Un metaanálisis global mostró un aumento medio anual de <strong>3,07%</strong> entre 1961 y 2016 [3].</p>
+  <ul>
+    <li><strong>Gravedad:</strong> ~80% leve; 20% moderada o grave. La mayoría de la mortalidad se concentra en el grupo grave [1,4].</li>
+    <li><strong>Mortalidad global:</strong> 1–2%. En la pancreatitis grave, 20–30% [1,4].</li>
+    <li><strong>Recurrencia:</strong> 20–29% después de un primer episodio; depende de que se trate la causa (litiasis, alcohol, hipertrigliceridemia) [1].</li>
+    <li><strong>Coste:</strong> en EE. UU. genera ~300.000 ingresos anuales y más de 2.500 millones de dólares [1].</li>
+  </ul>
+  <div class="note"><b>Dato local:</b> no se incluyen cifras chilenas porque los estudios nacionales disponibles están en revistas que no son Q1. Si se necesita contexto local, debe citarse aparte como dato oficial (DEIS/MINSAL), no como literatura Q1.</div>
+  <p class="small">La discrepancia entre “10–20/100.000” del libro y “3,4–73,4/100.000” de la guía no es un error: refleja diferencias de definición, población y sistema de registro. En una respuesta oral, di el rango y explica por qué varía.</p>
+</section>
+
+<section id="etiologia">
+  <h2><span class="num">3</span>Etiología</h2>
+  <p>Dos causas explican ~80% de los casos: <strong>litiasis biliar</strong> (40–70%) y <strong>alcohol</strong> (25–35%) [1,4]. El resto obliga a buscar activamente porque cambia el manejo.</p>
+  <table>
+    <thead><tr><th>Causa</th><th>Mecanismo</th><th>Pista clínica</th></tr></thead>
+    <tbody>
+      <tr><td>Litiasis biliar</td><td>Obstrucción ampular, reflujo biliar, aumento de presión ductal</td><td>ALT/AST elevadas, dolor cólico previo, ecografía con cálculos</td></tr>
+      <tr><td>Alcohol</td><td>Obstrucción transitoria del esfínter de Oddi, tapones proteicos, estrés oxidativo, aumento de calcio intracelular</td><td>Consumo &gt;50 g/día durante años; episodios previos</td></tr>
+      <tr><td>Hipertrigliceridemia</td><td>Quilomicrones, ácidos grasos libres, isquemia e inhibición mitocondrial</td><td>TG &gt;1.000 mg/dL; suero lactescente; diabetes, alcohol, fármacos</td></tr>
+      <tr><td>Fármacos</td><td>Lesión acinar idiosincrásica</td><td>Azatioprina, 6-mercaptopurina, didanosina; la mayoría de los fármacos tiene evidencia débil</td></tr>
+      <tr><td>Hipercalcemia</td><td>Activación dependiente de calcio de la tripsina</td><td>Hiperparatiroidismo, mieloma, metástasis óseas</td></tr>
+      <tr><td>CPRE</td><td>Instrumentación, inyección de contraste, obstrucción transitoria</td><td>Dolor típico en las horas siguientes al procedimiento</td></tr>
+      <tr><td>Traumatismo</td><td>Contusión, laceración, cirugía</td><td>Antecedente de golpe abdominal o posoperatorio</td></tr>
+      <tr><td>Infecciones</td><td>Lesión acinar directa</td><td>Parotiditis, virus Coxsackie, CMV, VIH</td></tr>
+      <tr><td>Genética</td><td>Ganancia de función de tripsina o pérdida de inhibidores</td><td>PRSS1, SPINK1, CFTR, CTRC, CASR, CPA1; episodios recurrentes desde jóvenes</td></tr>
+      <tr><td>Tumor periampular</td><td>Obstrucción ductal</td><td>&gt;40 años, pancreatitis idiopática o recurrente, pérdida de peso</td></tr>
+      <tr><td>Idiopática</td><td>Microlitiasis, barro biliar, disfunción del esfínter, causas no identificadas</td><td>Diagnóstico de exclusión; repetir ecografía y medir TG</td></tr>
+    </tbody>
+  </table>
+  <div class="tip"><b>Regla práctica:</b> en toda pancreatitis aguda: ecografía abdominal, ALT/AST, triglicéridos y calcio. Si no hay causa y el paciente tiene &gt;40 años, piensa en tumor periampular [1].</div>
+  <h3>Pancreatitis por hipertrigliceridemia</h3>
+  <p>Se acepta como causa cuando los triglicéridos superan <strong>1.000 mg/dL</strong>; el riesgo aumenta con cada 100 mg/dL por encima del límite normal. Representa ~5% de los casos, pero hasta 56% de las pancreatitis en el embarazo [1]. El mecanismo combina hiperviscosidad por quilomicrones, isquemia de la microcirculación y liberación de ácidos grasos libres que lesionan la célula acinar y la mitocondria.</p>
+</section>
+
+<section id="fisiopatologia">
+  <h2><span class="num">4</span>Fisiopatología</h2>
+  <p>El páncreas fabrica enzimas digestivas como <strong>proenzimas inactivas</strong> (tripsinógeno, quimotripsinógeno, procarboxipeptidasa, proelastasa, profosfolipasa). Se activan en el duodeno por la enteropeptidasa, y la propia célula acinar secreta inhibidores de tripsina, como <strong>SPINK1</strong> [R p. 882]. La pancreatitis aparece cuando ese sistema de seguridad falla y la tripsina se activa dentro de la glándula.</p>
+
+  <h3>Las tres vías iniciadoras</h3>
+  <figure>
+    <img src="img/fig19_2_tres_vias.png" alt="Tres vías propuestas para la patogenia de la pancreatitis aguda">
+    <figcaption><strong>Figura 19.2.</strong> Tres vías propuestas para la patogenia de la pancreatitis aguda. Todas convergen en lesión de la célula acinar y activación enzimática. Fuente: Robbins, 10.ª ed., p. 883.</figcaption>
+  </figure>
+  <ol>
+    <li><strong>Obstrucción ductal.</strong> Cálculos, barro biliar, tumores periampulares, coledococeles, parásitos o páncreas dividido. Aumenta la presión intrapancreática, se acumula líquido rico en enzimas y la lipasa, que se secreta activa, produce necrosis grasa. El edema y la isquemia amplifican la lesión [R p. 883].</li>
+    <li><strong>Lesión primaria de la célula acinar.</strong> Alcohol, fármacos, isquemia, virus, hipercalcemia o traumatismo. El estrés oxidativo, el aumento de calcio intracelular y la disfunción mitocondrial favorecen la autoactivación de la tripsina [R p. 883].</li>
+    <li><strong>Transporte intracelular defectuoso.</strong> Las proenzimas se desvían a lisosomas, donde las catepsinas las activan. Es una vía propuesta, con evidencia más sólida en modelos experimentales que en humanos [R p. 884].</li>
+  </ol>
+
+  <h3>De la tripsina a la necrosis</h3>
+  <p>La tripsina activada corta otras proenzimas: la <strong>fosfolipasa</strong> destruye las membranas de los adipocitos y la <strong>elastasa</strong> daña las fibras elásticas de los vasos. También activa coagulación, complemento, calicreína y fibrinólisis. El resultado es un círculo vicioso de edema, isquemia, trombosis de pequeños vasos y más activación enzimática [R p. 883].</p>
+  <table>
+    <thead><tr><th>Mecanismo</th><th>Consecuencia anatomopatológica</th><th>Traducción clínica</th></tr></thead>
+    <tbody>
+      <tr><td>Lipasa activa</td><td>Necrosis grasa y saponificación</td><td>Hipocalcemia, manchas de necrosis grasa</td></tr>
+      <tr><td>Elastasa</td><td>Daño de paredes vasculares</td><td>Hemorragia intersticial, trombosis</td></tr>
+      <tr><td>Fosfolipasa</td><td>Destrucción de membranas celulares</td><td>Necrosis parenquimatosa</td></tr>
+      <tr><td>Activación sistémica</td><td>SIRS, aumento de permeabilidad capilar</td><td>Edema, tercer espacio, SDRA, shock</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Mecanismos moleculares que el libro no desarrolla</h3>
+  <ul>
+    <li><strong>Calcio intracelular sostenido.</strong> El calcio alto favorece la autoactivación de la tripsina y la disfunción mitocondrial; el agotamiento de ATP impide la autodestrucción de la tripsina. La entrada de calcio por canales SOCE/ORAI1 y el sensor CASR son blancos de investigación [5,6].</li>
+    <li><strong>Autofagia alterada.</strong> La autofagia es un mecanismo de limpieza; cuando se bloquea, los gránulos de cimógeno se acumulan y la tripsina se activa dentro de la célula. Se han implicado ATG, LAMP2 y TFEB [5,6].</li>
+    <li><strong>Estrés del retículo endoplásmico y NF-κB.</strong> La célula acinar libera citocinas (IL-1β, IL-6, TNF, IL-8) y quimiocinas que reclutan neutrófilos y monocitos [5,6].</li>
+    <li><strong>NETs y DAMPs.</strong> Los neutrófilos forman redes extracelulares de ADN e histonas que amplifican la lesión y la inflamación; también se liberan patrones moleculares asociados a daño (HMGB1, ATP, ADN mitocondrial) [7].</li>
+    <li><strong>Microcirculación y barrera intestinal.</strong> La isquemia y la trombosis de vasos pequeños aumentan la necrosis; la disfunción de la barrera intestinal facilita la translocación bacteriana y la infección de la necrosis [5,6].</li>
+  </ul>
+  <div class="note"><b>Nivel de evidencia:</b> los puntos anteriores son mecanismos fisiopatológicos y, en parte, datos de modelos animales. No los presentes como recomendaciones clínicas. La traducción clínica sólida está en la guía ACG 2024 y en las revisiones clínicas [1,4].</div>
+</section>
+
+<section id="morfologia">
+  <h2><span class="num">5</span>Anatomía patológica</h2>
+  <p>La morfología oscila entre una inflamación edematosa limitada y una necrosis hemorrágica extensa. Los <strong>cuatro hallazgos básicos</strong> son: fuga microvascular y edema, necrosis grasa, inflamación aguda y afectación vascular con hemorragia intersticial [R p. 885].</p>
+
+  <h3>Pancreatitis intersticial aguda</h3>
+  <p>Es la forma leve. Hay edema intersticial, infiltrado inflamatorio y necrosis grasa focal en el páncreas y la grasa peripancreática. No hay necrosis parenquimatosa extensa [R p. 885].</p>
+
+  <h3>Pancreatitis necrosante aguda</h3>
+  <p>Se necrosan los ácinos, los conductos e incluso los islotes. En la forma hemorrágica, la necrosis se acompaña de hemorragia intraparanquimatosa por lesión vascular: el páncreas se ve <strong>rojizo-negro</strong>, con focos blanquecino-amarillentos de necrosis grasa “de tiza” en el epiplón, el mesenterio y la grasa peripancreática [R p. 885].</p>
+  <figure>
+    <img src="img/fig19_4_pancreas_hemorragico.png" alt="Páncreas con hemorragia y necrosis grasa peripancreática">
+    <figcaption><strong>Figura 19.4.</strong> Páncreas seccionado longitudinalmente: áreas oscuras de hemorragia en la cabeza y un área focal de necrosis grasa clara en la grasa peripancreática. Fuente: Robbins, 10.ª ed., p. 885.</figcaption>
+  </figure>
+
+  <h3>Necrosis grasa y saponificación</h3>
+  <p>La lipasa libera ácidos grasos de los adipocitos. Los ácidos grasos se combinan con calcio y forman <strong>jabones cálcicos insolubles</strong>, que al microscopio se ven como un material <strong>azulado y granular</strong> en las células grasas supervivientes. Es la explicación directa de la hipocalcemia [R p. 885].</p>
+  <figure>
+    <img src="img/fig19_3_necrosis_grasa.png" alt="Necrosis grasa y necrosis parenquimatosa pancreática focal">
+    <figcaption><strong>Figura 19.3.</strong> Campo microscópico: necrosis grasa a la derecha y necrosis parenquimatosa pancreática focal en el centro. Fuente: Robbins, 10.ª ed., p. 885.</figcaption>
+  </figure>
+
+  <h3>Comparación morfológica</h3>
+  <table>
+    <thead><tr><th>Rasgo</th><th>Intersticial</th><th>Necrosante</th></tr></thead>
+    <tbody>
+      <tr><td>Parénquima</td><td>Edema, inflamación</td><td>Necrosis de ácinos, conductos e islotes</td></tr>
+      <tr><td>Grasa</td><td>Necrosis grasa focal</td><td>Necrosis grasa extensa, saponificación</td></tr>
+      <tr><td>Vasos</td><td>Congestión</td><td>Trombosis, hemorragia intersticial</td></tr>
+      <tr><td>Evolución</td><td>Resolución</td><td>Colecciones, WON, infección</td></tr>
+      <tr><td>Clínica</td><td>Leve</td><td>Moderada o grave</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Línea de tiempo</h3>
+  <table>
+    <thead><tr><th>Tiempo</th><th>Qué se ve</th></tr></thead>
+    <tbody>
+      <tr><td>0–24 h</td><td>Edema, activación enzimática; los cambios morfológicos pueden ser mínimos</td></tr>
+      <tr><td>1–3 días</td><td>Necrosis grasa, necrosis acinar, hemorragia intersticial</td></tr>
+      <tr><td>1–4 semanas</td><td>Organización, tejido de granulación, licuefacción</td></tr>
+      <tr><td>&gt;4 semanas</td><td>Seudoquiste o WON encapsulados</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Infección de la necrosis</h3>
+  <p>Entre <strong>40% y 60%</strong> de las pancreatitis necrosantes infectan los residuos acelulares, generalmente por bacterias gramnegativas de origen intestinal. La translocación bacteriana y la disfunción de la barrera intestinal son los mecanismos principales. La infección cambia el pronóstico y obliga a intervenir [R p. 885; 1].</p>
+
+  <h3>Seudoquiste</h3>
+  <p>Es una colección de jugo pancreático sin <strong>revestimiento epitelial</strong>, con pared de tejido fibroso y de granulación. Aparece tras una pancreatitis aguda o un traumatismo, mide 2–30 cm y representa ~75% de los quistes pancreáticos. Su importancia es doble: puede comprimir estructuras vecinas y debe distinguirse de una neoplasia quística [R p. 888].</p>
+  <div class="fig2">
+    <figure>
+      <img src="img/fig19_7a_seudoquiste_macro.png" alt="Seudoquiste pancreático, macroscopía">
+      <figcaption><strong>Figura 19.7 A.</strong> Seudoquiste: pared necrótica mal definida, de color pardo-negruzco. Fuente: Robbins, 10.ª ed., p. 888.</figcaption>
+    </figure>
+    <figure>
+      <img src="img/fig19_7b_seudoquiste_micro.png" alt="Seudoquiste pancreático, microscopía">
+      <figcaption><strong>Figura 19.7 B.</strong> Pared sin revestimiento epitelial, formada por fibrina y tejido de granulación. Fuente: Robbins, 10.ª ed., p. 888.</figcaption>
+    </figure>
+  </div>
+
+  <h3>Cómo describir la lámina en 5 pasos</h3>
+  <ol>
+    <li><strong>Arquitectura:</strong> ¿se reconocen ácinos o el parénquima está borrado?</li>
+    <li><strong>Necrosis:</strong> ¿hay ácinos fantasma, pérdida de núcleos, detritus?</li>
+    <li><strong>Grasa:</strong> ¿adipocitos con sombras y depósitos azulados? Eso es saponificación.</li>
+    <li><strong>Vasos y sangre:</strong> ¿congestión, trombos, hemorragia intersticial?</li>
+    <li><strong>Inflamación:</strong> ¿neutrófilos, macrófagos, tejido de granulación, fibrosis?</li>
+  </ol>
+  <div class="tip"><b>Frase de examen:</b> “Necrosis grasa con saponificación, necrosis acinar focal e inflamación aguda, con hemorragia intersticial por daño vascular”. Con eso describes la pancreatitis aguda necrosante en una línea.</div>
+</section>
+
+<section id="clinica">
+  <h2><span class="num">6</span>Clínica y diagnóstico</h2>
+  <h3>Cuadro clínico</h3>
+  <ul>
+    <li><strong>Dolor:</strong> epigástrico o hipocondrio izquierdo, constante, intenso, irradiado a espalda, tórax o flancos. Puede haber dolor en hombro izquierdo. La intensidad no predice la gravedad [R p. 885; 1].</li>
+    <li><strong>Náuseas y vómitos:</strong> frecuentes; el vómito no alivia el dolor.</li>
+    <li><strong>Íleo:</strong> distensión abdominal, disminución de ruidos.</li>
+    <li><strong>Signos de gravedad:</strong> fiebre, taquicardia, hipotensión, taquipnea, oliguria, confusión.</li>
+    <li><strong>Signos raros:</strong> Cullen (equimosis periumbilical) y Grey Turner (equimosis en flancos) por hemorragia retroperitoneal.</li>
+  </ul>
+
+  <h3>Laboratorio</h3>
+  <table>
+    <thead><tr><th>Prueba</th><th>Qué aporta</th><th>Limitación</th></tr></thead>
+    <tbody>
+      <tr><td>Lipasa</td><td>Más específica; se eleva 4–12 h y persiste 8–14 días</td><td>Puede elevarse en otras enfermedades; el corte es &gt;3 veces el límite superior</td></tr>
+      <tr><td>Amilasa</td><td>Se eleva rápido; se normaliza en 3–5 días</td><td>Menos específica; puede ser normal en alcohol e hipertrigliceridemia</td></tr>
+      <tr><td>ALT/AST</td><td>ALT &gt;150 U/L sugiere causa biliar</td><td>No es diagnóstica por sí sola</td></tr>
+      <tr><td>Calcio</td><td>Hipocalcemia por saponificación; hipercalcemia como causa</td><td>Corregir por albúmina</td></tr>
+      <tr><td>Triglicéridos</td><td>Diagnóstico de causa por HTG si &gt;1.000 mg/dL</td><td>Medir en ayunas o repetir al mes</td></tr>
+      <tr><td>BUN y hematocrito</td><td>Marcadores de hipovolemia y gravedad</td><td>Deben reevaluarse en 6–24 h</td></tr>
+      <tr><td>PCR</td><td>Se eleva a las 48–72 h; útil para gravedad tardía</td><td>No sirve para decidir al ingreso</td></tr>
+    </tbody>
+  </table>
+  <div class="warn"><b>Error frecuente:</b> repetir amilasa o lipasa para seguir la evolución. No se correlacionan con la gravedad ni con la decisión de realimentar o dar el alta [1].</div>
+
+  <h3>Imagen</h3>
+  <table>
+    <thead><tr><th>Modalidad</th><th>Cuándo</th><th>Qué busca</th></tr></thead>
+    <tbody>
+      <tr><td>Ecografía abdominal</td><td>Siempre, para causa biliar</td><td>Cálculos, barro biliar, dilatación de la vía biliar</td></tr>
+      <tr><td>TC con contraste</td><td>Si no mejora a las 48–72 h o se sospecha complicación</td><td>Necrosis, colecciones, trombosis, gas</td></tr>
+      <tr><td>RM/MRCP</td><td>Duda de causa biliar o de conducto</td><td>Cálculos del colédoco, alteraciones ductales</td></tr>
+      <tr><td>EUS</td><td>Pancreatitis idiopática recurrente</td><td>Microlitiasis, tumores pequeños, barro</td></tr>
+    </tbody>
+  </table>
+  <p>La TC precoz no detecta bien la necrosis: puede infravalorarla en las primeras 24–48 h. Por eso no se hace al ingreso si el diagnóstico es claro y el paciente mejora [1].</p>
+
+  <h3>Escalas de gravedad</h3>
+  <table>
+    <thead><tr><th>Escala</th><th>Qué mide</th><th>Cuándo</th><th>Problema</th></tr></thead>
+    <tbody>
+      <tr><td>Ranson</td><td>11 variables clínicas y de laboratorio</td><td>Al ingreso y a las 48 h</td><td>Engorrosa, poco práctica</td></tr>
+      <tr><td>APACHE II</td><td>Fisiología, edad, comorbilidad</td><td>24 h</td><td>Compleja; sobreestima en ancianos</td></tr>
+      <tr><td>BISAP</td><td>BUN &gt;25, alteración mental, SIRS, edad &gt;60, derrame pleural</td><td>24 h</td><td>Mejor para descartar gravedad que para predecirla</td></tr>
+      <tr><td>Marshall modificado</td><td>Falla respiratoria, renal y cardiovascular</td><td>Evolución</td><td>Define gravedad, no predice al ingreso</td></tr>
+      <tr><td>CRP</td><td>Respuesta inflamatoria</td><td>48–72 h</td><td>Tardía; no cambia el manejo inicial</td></tr>
+    </tbody>
+  </table>
+  <div class="note"><b>Falla orgánica:</b> shock (TAS &lt;90 mmHg), insuficiencia respiratoria (PaO₂ &lt;60 mmHg), renal (creatinina &gt;2 mg/dL tras rehidratación) o sangrado digestivo &gt;500 mL/24 h; también un Marshall modificado ≥2 en cualquier sistema [1,2].</div>
+  <div class="note"><b>Realidad clínica:</b> ninguna escala predice con precisión la gravedad en las primeras 24 h. La mejor combinación es SIRS + BUN + hematocrito + evaluación clínica seriada [1,11,12].</div>
+
+  <h3>Diagnóstico diferencial</h3>
+  <table>
+    <thead><tr><th>Diagnóstico</th><th>Pista que lo separa</th></tr></thead>
+    <tbody>
+      <tr><td>Úlcera péptica perforada</td><td>Neumoperitoneo, dolor súbito, defensa abdominal</td></tr>
+      <tr><td>Colecistitis aguda</td><td>Dolor en hipocondrio derecho, Murphy positivo, pared vesicular engrosada</td></tr>
+      <tr><td>Colangitis</td><td>Fiebre, ictericia, dolor; dilatación de la vía biliar</td></tr>
+      <tr><td>Isquemia mesentérica</td><td>Dolor desproporcionado, acidosis láctica, fibrilación auricular</td></tr>
+      <tr><td>Aneurisma de aorta abdominal</td><td>Dolor lumbar, masa pulsátil, hipotensión</td></tr>
+      <tr><td>Cetoacidosis diabética</td><td>Hiperglucemia, cetonas, acidosis</td></tr>
+      <tr><td>Infarto de miocardio inferior</td><td>Cambios en el ECG, troponina</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="complicaciones">
+  <h2><span class="num">7</span>Complicaciones</h2>
+  <h3>Locales</h3>
+  <table>
+    <thead><tr><th>Complicación</th><th>Cuándo</th><th>Qué es</th><th>Clave</th></tr></thead>
+    <tbody>
+      <tr><td>APFC</td><td>&lt;4 semanas</td><td>Líquido peripancreático sin necrosis</td><td>Generalmente se resuelve sola</td></tr>
+      <tr><td>Seudoquiste</td><td>&gt;4 semanas</td><td>Colección encapsulada sin necrosis ni epitelio</td><td>Drenar solo si es sintomático o complicado</td></tr>
+      <tr><td>ANC</td><td>&lt;4 semanas</td><td>Colección con necrosis</td><td>Puede infectarse</td></tr>
+      <tr><td>WON</td><td>&gt;4 semanas</td><td>Necrosis encapsulada</td><td>Drenaje/necrosectomía si hay infección o síntomas</td></tr>
+      <tr><td>Necrosis infectada</td><td>2–4 semanas</td><td>Necrosis con bacterias</td><td>Gas en TC, sepsis; 40–60% de las necrosantes</td></tr>
+      <tr><td>Hemorragia</td><td>Cualquier momento</td><td>Pseudoaneurisma, trombosis venosa</td><td>TC con contraste; angioembolización</td></tr>
+      <tr><td>Trombosis venosa</td><td>Tardía</td><td>Esplénica, portal, mesentérica</td><td>Puede evolucionar a hipertensión portal</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Sistémicas</h3>
+  <p>El <strong>SIRS</strong> es el motor de la falla orgánica temprana. Se define por dos o más de los siguientes [1]:</p>
+  <table>
+    <thead><tr><th>Criterio</th><th>Umbral</th></tr></thead>
+    <tbody>
+      <tr><td>Temperatura</td><td>&gt;38 °C o &lt;36 °C</td></tr>
+      <tr><td>Frecuencia cardíaca</td><td>&gt;90/min</td></tr>
+      <tr><td>Frecuencia respiratoria</td><td>&gt;20/min o PaCO₂ &lt;32 mmHg</td></tr>
+      <tr><td>Leucocitos</td><td>&gt;12.000/mm³, &lt;4.000/mm³ o &gt;10% de formas inmaduras</td></tr>
+    </tbody>
+  </table>
+  <ul>
+    <li><strong>SIRS y sepsis:</strong> fiebre, taquicardia, taquipnea, leucocitosis o leucopenia.</li>
+    <li><strong>SDRA:</strong> hipoxemia, infiltrados bilaterales, disminución de la distensibilidad.</li>
+    <li><strong>Lesión renal aguda:</strong> oliguria, aumento de creatinina, necrosis tubular aguda.</li>
+    <li><strong>Shock:</strong> hipotensión por hipovolemia y vasodilatación; puede requerir vasopresores.</li>
+    <li><strong>Falla orgánica múltiple:</strong> la principal causa de muerte temprana.</li>
+    <li><strong>Metabólicas:</strong> hipocalcemia, hiperglucemia, hipertrigliceridemia.</li>
+  </ul>
+
+  <h3>Tardías y a largo plazo</h3>
+  <p>Después de una pancreatitis necrosante, la carga de enfermedad persiste: recurrencia, diabetes mellitus, insuficiencia exocrina, pancreatitis crónica y necesidad de intervenciones. En una cohorte de seguimiento prolongado, la insuficiencia endocrina y exocrina fue frecuente incluso en pacientes tratados conservadoramente [8].</p>
+  <div class="tip"><b>Diferencia clave:</b> seudoquiste = líquido sin necrosis, pared formada; WON = necrosis con pared formada. Si ves “necrosis” en la definición, no es seudoquiste.</div>
+</section>
+
+<section id="tratamiento">
+  <h2><span class="num">8</span>Tratamiento</h2>
+  <p>El manejo inicial es de soporte; no existe un fármaco que “apague” la autodigestión. La guía ACG 2024 actualizó varios puntos clásicos [1].</p>
+  <table>
+    <thead><tr><th>Medida</th><th>Qué hacer</th><th>Qué evitar</th></tr></thead>
+    <tbody>
+      <tr><td>Líquidos</td><td>Ringer lactato, reposición moderadamente agresiva; 1,5 mL/kg/h en ausencia de hipovolemia; bolo de 10 mL/kg si hay hipovolemia; reevaluar a las 6 h</td><td>Resucitación agresiva mantenida más allá de 24–48 h; sobrecarga</td></tr>
+      <tr><td>Analgesia</td><td>Analgesia adecuada; opioides si es necesario</td><td>Retrasar la analgesia por miedo a enmascarar el cuadro</td></tr>
+      <tr><td>Nutrición</td><td>Dieta oral baja en grasa precoz (24–48 h) en la leve; nutrición enteral en la grave</td><td>Ayuno prolongado; nutrición parenteral rutinaria</td></tr>
+      <tr><td>Antibióticos</td><td>Solo si infección demostrada o sospecha sólida de necrosis infectada</td><td>Profilaxis antibiótica rutinaria</td></tr>
+      <tr><td>CPRE</td><td>Dentro de 24 h si hay colangitis; MRCP/EUS antes si solo se sospecha cálculo</td><td>CPRE precoz en toda pancreatitis biliar sin colangitis</td></tr>
+      <tr><td>Colecistectomía</td><td>En el mismo ingreso en la pancreatitis biliar leve</td><td>Dejar la vesícula para “otro momento” sin causa justificada</td></tr>
+      <tr><td>Necrosis</td><td>Estéril: observar. Infectada: enfoque escalonado (drenaje percutáneo/endoscópico y luego necrosectomía), idealmente después de 4 semanas</td><td>Necrosectomía abierta inmediata de entrada</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Lo que cambió en ACG 2024</h3>
+  <ul>
+    <li><strong>Líquidos:</strong> se prefiere Ringer lactato y una reposición moderada, no agresiva indefinida. La meta es evitar que el BUN y el hematocrito suban, no “llenar” al paciente [1].</li>
+    <li><strong>Nutrición:</strong> realimentación oral precoz en la pancreatitis leve; la nutrición enteral es preferible a la parenteral en la grave [1].</li>
+    <li><strong>Antibióticos:</strong> no se recomienda profilaxis; solo en infección [1].</li>
+    <li><strong>CPRE:</strong> solo si hay colangitis; en la pancreatitis biliar sin colangitis, el manejo médico es preferible [1].</li>
+    <li><strong>Colecistectomía:</strong> en el mismo ingreso en la pancreatitis biliar leve, para prevenir recurrencia [1].</li>
+    <li><strong>TC:</strong> no rutinaria al ingreso para estadificar; reservarla para duda diagnóstica o falta de mejoría a las 48–72 h [1].</li>
+  </ul>
+
+  <h3>Necrosis infectada: enfoque escalonado</h3>
+  <p>El enfoque escalonado comenzó con el ensayo PANTER: drenaje percutáneo o endoscópico primero y necrosectomía mínimamente invasiva solo si no mejora, con menor morbimortalidad que la cirugía abierta inicial [9]. El ensayo endoscópico posterior mostró que el abordaje endoscópico transgástrico es una alternativa válida al quirúrgico [10]. La intervención se retrasa, si es posible, hasta que la necrosis esté encapsulada (≥4 semanas).</p>
+  <div class="trap"><b>Error clásico:</b> operar una necrosis estéril. La necrosis estéril se maneja médicamente; la indicación quirúrgica es la infección, la obstrucción o el deterioro persistente.</div>
+</section>
+
+<section id="pronostico">
+  <h2><span class="num">9</span>Pronóstico y seguimiento</h2>
+  <table>
+    <thead><tr><th>Escenario</th><th>Mortalidad aproximada</th><th>Qué la determina</th></tr></thead>
+    <tbody>
+      <tr><td>Pancreatitis leve</td><td>&lt;1–2%</td><td>Curso autolimitado</td></tr>
+      <tr><td>Moderadamente grave</td><td>Variable</td><td>Complicaciones locales o falla transitoria</td></tr>
+      <tr><td>Grave</td><td>20–30%</td><td>Falla orgánica persistente, necrosis infectada</td></tr>
+      <tr><td>Necrosis infectada</td><td>Alta, incluso con tratamiento</td><td>Sepsis, falla multiorgánica, intervención tardía</td></tr>
+    </tbody>
+  </table>
+  <p>La muerte temprana se debe a falla orgánica; la tardía, a infección de la necrosis y complicaciones. Los predictores más útiles son SIRS persistente, BUN elevado o creciente, hematocrito elevado, obesidad, derrame pleural y falla orgánica [1,4].</p>
+  <h3>Seguimiento</h3>
+  <ul>
+    <li><strong>Recurrencia:</strong> 20–29%; tratar la causa (colecistectomía, abstinencia, control de triglicéridos).</li>
+    <li><strong>Diabetes:</strong> frecuente después de necrosis extensa; tamizar con glucemia/HbA1c.</li>
+    <li><strong>Insuficiencia exocrina:</strong> esteatorrea, pérdida de peso; considerar enzimas pancreáticas.</li>
+    <li><strong>Pancreatitis crónica:</strong> puede aparecer tras episodios recurrentes o necrosis extensa.</li>
+  </ul>
+</section>
+
+<section id="cifras">
+  <h2><span class="num">10</span>Cifras clave</h2>
+  <table>
+    <thead><tr><th>Dato</th><th>Valor</th><th>Fuente</th></tr></thead>
+    <tbody>
+      <tr><td>Litiasis + alcohol</td><td>~80% de los casos</td><td>R p. 882; 1</td></tr>
+      <tr><td>Litiasis biliar</td><td>40–70%</td><td>1</td></tr>
+      <tr><td>Alcohol</td><td>25–35%</td><td>1</td></tr>
+      <tr><td>Hipertrigliceridemia</td><td>~5%; TG &gt;1.000 mg/dL</td><td>1</td></tr>
+      <tr><td>Incidencia global</td><td>3,4–73,4/100.000/año</td><td>1</td></tr>
+      <tr><td>Aumento anual</td><td>2–5%</td><td>1</td></tr>
+      <tr><td>Moderada o grave</td><td>~20%</td><td>1,4</td></tr>
+      <tr><td>Mortalidad global</td><td>1–2%</td><td>1,4</td></tr>
+      <tr><td>Mortalidad grave</td><td>20–30%</td><td>1,4</td></tr>
+      <tr><td>Infección de necrosis</td><td>40–60%</td><td>R p. 885</td></tr>
+      <tr><td>Seudoquistes</td><td>~75% de los quistes pancreáticos</td><td>R p. 888</td></tr>
+      <tr><td>Tamaño del seudoquiste</td><td>2–30 cm</td><td>R p. 888</td></tr>
+      <tr><td>Lipasa elevada</td><td>8–14 días</td><td>R p. 885</td></tr>
+      <tr><td>Amilasa elevada</td><td>3–5 días</td><td>R p. 885</td></tr>
+      <tr><td>Corte diagnóstico</td><td>&gt;3 veces el límite superior</td><td>1</td></tr>
+      <tr><td>Encapsulación</td><td>≥4 semanas</td><td>2</td></tr>
+      <tr><td>Líquidos</td><td>1,5 mL/kg/h; bolo 10 mL/kg si hipovolemia</td><td>1</td></tr>
+      <tr><td>TC si no mejora</td><td>48–72 h</td><td>1</td></tr>
+      <tr><td>CPRE en colangitis</td><td>&lt;24 h</td><td>1</td></tr>
+      <tr><td>Recurrencia</td><td>20–29%</td><td>1</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="errores">
+  <h2><span class="num">11</span>Errores típicos</h2>
+  <ol>
+    <li><strong>Confundir intersticial con necrosante.</strong> La intersticial no tiene necrosis parenquimatosa; la necrosante sí, y es la que se infecta.</li>
+    <li><strong>Decir que la amilasa es más específica que la lipasa.</strong> Es al revés: la lipasa es más específica y persiste más.</li>
+    <li><strong>Creer que la lipasa se normaliza rápido.</strong> Persiste 8–14 días; la amilasa se normaliza en 3–5 días.</li>
+    <li><strong>Indicar antibióticos profilácticos.</strong> No se recomiendan; solo si hay infección.</li>
+    <li><strong>Hacer TC a todos al ingreso.</strong> La TC precoz no estadifica bien; se reserva para duda o falta de mejoría a las 48–72 h.</li>
+    <li><strong>Indicar CPRE en toda pancreatitis biliar.</strong> Solo si hay colangitis; sin colangitis, el manejo médico es preferible.</li>
+    <li><strong>Confundir seudoquiste con neoplasia quística.</strong> El seudoquiste no tiene revestimiento epitelial.</li>
+    <li><strong>Confundir WON con seudoquiste.</strong> La WON tiene necrosis; el seudoquiste, no.</li>
+    <li><strong>Operar toda necrosis.</strong> La necrosis estéril se observa; la infectada se drena.</li>
+    <li><strong>Decir que la hipocalcemia es la causa.</strong> Es consecuencia de la saponificación.</li>
+    <li><strong>Olvidar la causa biliar.</strong> Sin colecistectomía, la recurrencia es alta.</li>
+    <li><strong>Correlacionar el dolor con la gravedad.</strong> No se correlaciona.</li>
+    <li><strong>Olvidar la hipertrigliceridemia.</strong> Medir TG en todo paciente sin causa clara.</li>
+    <li><strong>Confundir pancreatitis aguda con crónica.</strong> La aguda es reversible; la crónica, fibrosis irreversible.</li>
+    <li><strong>Creer que la escala de gravedad predice todo.</strong> Ninguna es precisa en las primeras 24 h.</li>
+  </ol>
+</section>
+
+<section id="conceptos">
+  <h2><span class="num">12</span>Conceptos clave y siglas</h2>
+  <dl class="kv">
+    <dt>AP</dt><dd>Pancreatitis aguda.</dd>
+    <dt>SIRS</dt><dd>Síndrome de respuesta inflamatoria sistémica.</dd>
+    <dt>SDRA</dt><dd>Síndrome de dificultad respiratoria aguda.</dd>
+    <dt>MODS</dt><dd>Falla orgánica múltiple.</dd>
+    <dt>APFC</dt><dd>Colección líquida peripancreática aguda (&lt;4 semanas, sin necrosis).</dd>
+    <dt>ANC</dt><dd>Colección necrótica aguda (&lt;4 semanas, con necrosis).</dd>
+    <dt>WON</dt><dd>Necrosis encapsulada (&gt;4 semanas, con necrosis).</dd>
+    <dt>Seudoquiste</dt><dd>Colección encapsulada sin epitelio ni necrosis, &gt;4 semanas.</dd>
+    <dt>BISAP</dt><dd>Bedside Index for Severity in Acute Pancreatitis.</dd>
+    <dt>APACHE II</dt><dd>Acute Physiology and Chronic Health Evaluation II.</dd>
+    <dt>LR</dt><dd>Ringer lactato.</dd>
+    <dt>HTG</dt><dd>Hipertrigliceridemia.</dd>
+    <dt>CPRE</dt><dd>Colangiopancreatografía retrógrada endoscópica.</dd>
+    <dt>MRCP</dt><dd>Colangiopancreatografía por resonancia magnética.</dd>
+    <dt>EUS</dt><dd>Ecografía endoscópica.</dd>
+    <dt>PRSS1</dt><dd>Gen de la tripsina catiónica; mutaciones de ganancia de función.</dd>
+    <dt>SPINK1</dt><dd>Inhibidor de la tripsina; pérdida de función.</dd>
+    <dt>CFTR</dt><dd>Canal de cloro; mutaciones en fibrosis quística y pancreatitis.</dd>
+    <dt>CTRC</dt><dd>Quimotripsina C; degrada la tripsina.</dd>
+    <dt>CASR</dt><dd>Sensor de calcio.</dd>
+    <dt>CPA1</dt><dd>Carboxipeptidasa A1.</dd>
+    <dt>NETs</dt><dd>Trampas extracelulares de neutrófilos.</dd>
+    <dt>DAMPs</dt><dd>Patrones moleculares asociados a daño.</dd>
+    <dt>Saponificación</dt><dd>Unión de ácidos grasos con calcio para formar jabones insolubles.</dd>
+  </dl>
+</section>
+
+<section id="preguntas">
+  <h2><span class="num">13</span>Preguntas probables</h2>
+  <p class="small">Tapa la respuesta. Si no sale en 10 segundos, vuelve a la sección.</p>
+
+  <details><summary>1. ¿Cuáles son los criterios diagnósticos de pancreatitis aguda?</summary>
+    <p>Dos de tres: dolor abdominal típico, lipasa/amilasa &gt;3 veces el límite superior normal, o imagen característica. [R p. 882; 1]</p></details>
+
+  <details><summary>2. ¿Cuáles son las dos causas más frecuentes?</summary>
+    <p>Litiasis biliar (40–70%) y alcohol (25–35%). Juntas explican ~80%. [R p. 882; 1]</p></details>
+
+  <details><summary>3. ¿Cuáles son las tres vías patogénicas?</summary>
+    <p>Obstrucción ductal, lesión primaria de la célula acinar y transporte intracelular defectuoso. Todas convergen en activación de tripsina y lesión acinar. [R p. 883]</p></details>
+
+  <details><summary>4. ¿Por qué la lipasa es mejor marcador que la amilasa?</summary>
+    <p>Es más específica y persiste elevada 8–14 días; la amilasa se normaliza en 3–5 días y puede ser normal en alcohol o hipertrigliceridemia. [R p. 885; 1]</p></details>
+
+  <details><summary>5. ¿Cómo se produce la necrosis grasa y la hipocalcemia?</summary>
+    <p>La lipasa libera ácidos grasos; estos se combinan con calcio y forman jabones cálcicos insolubles (saponificación). El calcio se consume y aparece hipocalcemia. [R p. 885]</p></details>
+
+  <details><summary>6. ¿Cuál es la diferencia entre pancreatitis intersticial y necrosante?</summary>
+    <p>La intersticial tiene edema e inflamación sin necrosis parenquimatosa; la necrosante destruye ácinos, conductos e islotes, y puede acompañarse de hemorragia. [R p. 885]</p></details>
+
+  <details><summary>7. ¿Cómo se clasifica la gravedad según Atlanta 2012?</summary>
+    <p>Leve (sin falla orgánica ni complicaciones), moderadamente grave (falla transitoria &lt;48 h o complicaciones locales/sistémicas) y grave (falla orgánica persistente &gt;48 h). [2]</p></details>
+
+  <details><summary>8. ¿Qué diferencia hay entre APFC, seudoquiste, ANC y WON?</summary>
+    <p>APFC: &lt;4 semanas, sin necrosis. Seudoquiste: &gt;4 semanas, sin necrosis, con pared. ANC: &lt;4 semanas, con necrosis. WON: &gt;4 semanas, con necrosis y pared. [2]</p></details>
+
+  <details><summary>9. ¿Qué es un seudoquiste y por qué se llama así?</summary>
+    <p>Colección encapsulada de jugo pancreático sin revestimiento epitelial; la pared es fibrosa/granulación. Se llama “seudo” porque no tiene epitelio verdadero. [R p. 888]</p></details>
+
+  <details><summary>10. ¿Cuándo se infecta la necrosis y qué consecuencias tiene?</summary>
+    <p>En 40–60% de las pancreatitis necrosantes, por translocación de bacterias gramnegativas intestinales. Aumenta la mortalidad y obliga a drenaje/necrosectomía. [R p. 885; 1]</p></details>
+
+  <details><summary>11. ¿Cuándo se hace TC?</summary>
+    <p>No de rutina al ingreso. Se reserva para duda diagnóstica o falta de mejoría a las 48–72 h, o para evaluar complicaciones. [1]</p></details>
+
+  <details><summary>12. ¿Cuándo está indicada la CPRE?</summary>
+    <p>En pancreatitis biliar con colangitis, dentro de 24 h. Sin colangitis, el manejo médico es preferible; si se sospecha cálculo, MRCP/EUS primero. [1]</p></details>
+
+  <details><summary>13. ¿Cuándo se hace colecistectomía?</summary>
+    <p>En la pancreatitis biliar leve, en el mismo ingreso, para prevenir recurrencia. [1]</p></details>
+
+  <details><summary>14. ¿Qué líquido y qué ritmo se usan?</summary>
+    <p>Ringer lactato; reposición moderada, ~1,5 mL/kg/h si no hay hipovolemia; bolo de 10 mL/kg si hay hipovolemia; reevaluar a las 6 h. Evitar sobrecarga después de 24–48 h. [1]</p></details>
+
+  <details><summary>15. ¿Se usan antibióticos profilácticos?</summary>
+    <p>No. Solo si hay infección de la necrosis u otra infección demostrada. [1]</p></details>
+
+  <details><summary>16. ¿Cómo se alimenta al paciente?</summary>
+    <p>En la leve, dieta oral baja en grasa precoz (24–48 h). En la grave, nutrición enteral; la parenteral se reserva para cuando la enteral no es tolerada. [1]</p></details>
+
+  <details><summary>17. ¿Qué escala de gravedad usar?</summary>
+    <p>Ninguna es precisa al ingreso. BISAP es simple y útil; SIRS, BUN y hematocrito seriados son más prácticos. La falla orgánica persistente define la gravedad. [1,4]</p></details>
+
+  <details><summary>18. ¿Cuál es la mortalidad?</summary>
+    <p>Global 1–2%; en la grave, 20–30%. La necrosis infectada y la falla multiorgánica son los principales determinantes. [1,4]</p></details>
+
+  <details><summary>19. ¿Qué secuelas a largo plazo puede dejar?</summary>
+    <p>Recurrencia, diabetes mellitus, insuficiencia exocrina, pancreatitis crónica y necesidad de intervenciones. [8]</p></details>
+
+  <details><summary>20. ¿Qué triglicéridos se consideran causa?</summary>
+    <p>&gt;1.000 mg/dL. El riesgo aumenta con cada 100 mg/dL por encima del límite normal. [1]</p></details>
+
+  <details><summary>21. ¿Cómo se describe microscópicamente una pancreatitis aguda necrosante?</summary>
+    <p>Necrosis grasa con saponificación (material azulado granular), necrosis acinar focal, inflamación aguda y hemorragia intersticial por daño vascular. [R p. 885]</p></details>
+
+  <details><summary>22. ¿Por qué la pancreatitis aguda es reversible y la crónica no?</summary>
+    <p>La aguda es inflamación y necrosis con capacidad de reparación; la crónica es fibrosis y pérdida acinar irreversible. [R p. 886]</p></details>
+</section>
+
+<section id="treslineas">
+  <h2><span class="num">14</span>Lo que tienes que poder decir en 3 líneas</h2>
+  <div class="tip" style="font-size:17px">
+    <p>“La pancreatitis aguda es una inflamación reversible del páncreas por activación intraglandular de la tripsina. La gravedad depende de la necrosis y de la falla orgánica persistente, no del dolor ni de la amilasa. La morfología va del edema y la necrosis grasa con saponificación a la hemorragia, la infección de la necrosis y las colecciones encapsuladas.”</p>
+  </div>
+</section>
+
+<section id="bibliografia">
+  <h2><span class="num">15</span>Bibliografía Q1</h2>
+  <p class="small">Solo se incluyen revistas verificadas en JCR/Clarivate como Q1 en su categoría. No se usó Scopus ni SCImago. El libro de Robbins se cita aparte porque no es una revista.</p>
+  <ol class="ref">
+    <li>Tenner S, Vege SS, Sheth SG, Sauer B, Yang A, Conwell DL, et al. American College of Gastroenterology Guidelines: Management of Acute Pancreatitis. <em>Am J Gastroenterol</em>. 2024;119(3):419–437. doi:10.14309/ajg.0000000000002645. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+    <li>Banks PA, Bollen TL, Dervenis C, Gooszen HG, Johnson CD, Sarr MG, et al. Classification of acute pancreatitis—2012: revision of the Atlanta classification and definitions by international consensus. <em>Gut</em>. 2013;62(1):102–111. doi:10.1136/gutjnl-2012-302779. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+    <li>Iannuzzi JP, King JA, Leong JH, Quan J, Windsor JW, Tanyingoh D, et al. Global Incidence of Acute Pancreatitis Is Increasing Over Time: A Systematic Review and Meta-Analysis. <em>Gastroenterology</em>. 2022;162(1):122–134.e5. doi:10.1053/j.gastro.2021.09.043. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+    <li>Trikudanathan G, Yazici C, Evans Phillips A, Forsmark CE. Diagnosis and Management of Acute Pancreatitis. <em>Gastroenterology</em>. 2024;167(4):673–688. doi:10.1053/j.gastro.2024.02.052. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+    <li>Hu Q, et al. Acute pancreatitis: mechanisms and therapeutic approaches. <em>Signal Transduct Target Ther</em>. 2026. doi:10.1038/s41392-025-02394-6. <span class="small">JCR: Biochemistry &amp; Molecular Biology / Cell Biology, Q1.</span></li>
+    <li>Lee PJ, Papachristou GI. New insights into acute pancreatitis. <em>Nat Rev Gastroenterol Hepatol</em>. 2019;16(8):479–496. doi:10.1038/s41575-019-0158-2. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+    <li>Merza M, Hartman H, Rahman M, Hwaiz R, Zhang E, Renström E, et al. Neutrophil Extracellular Traps Induce Trypsin Activation, Inflammation, and Tissue Damage in Mice With Severe Acute Pancreatitis. <em>Gastroenterology</em>. 2015;149(7):1920–1931.e8. doi:10.1053/j.gastro.2015.08.026. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+    <li>Hollemans RA, Timmerhuis HC, Besselink MG, et al. Long-term follow-up study of necrotising pancreatitis: interventions, complications and quality of life. <em>Gut</em>. 2024;73(5):787–796. doi:10.1136/gutjnl-2023-329735. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+    <li>van Santvoort HC, Besselink MG, Bakker OJ, Hofker HS, Boermeester MA, Dejong CH, et al. A step-up approach or open necrosectomy for necrotizing pancreatitis. <em>N Engl J Med</em>. 2010;362(16):1491–1502. doi:10.1056/NEJMoa0908821. <span class="small">JCR: Medicine, General &amp; Internal, Q1.</span></li>
+    <li>van Brunschot S, van Grinsven J, van Santvoort HC, Bakker OJ, Besselink MG, Boermeester MA, et al. Endoscopic or surgical step-up approach for infected necrotising pancreatitis: a multicentre randomised trial. <em>Lancet</em>. 2018;391(10115):51–58. doi:10.1016/S0140-6736(17)32404-2. <span class="small">JCR: Medicine, General &amp; Internal, Q1.</span></li>
+    <li>Bollen TL, Singh VK, Maurer R, Repas K, van Es HW, Banks PA, et al. A comparative evaluation of radiologic and clinical scoring systems in the early prediction of severity in acute pancreatitis. <em>Am J Gastroenterol</em>. 2012;107(4):612–619. doi:10.1038/ajg.2011.438. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+    <li>Wu BU, Johannes RS, Sun X, Tabak Y, Conwell DL, Banks PA. The early prediction of mortality in acute pancreatitis: a large population-based study. <em>Gut</em>. 2008;57(12):1698–1703. doi:10.1136/gut.2008.152702. <span class="small">JCR: Gastroenterology &amp; Hepatology, Q1.</span></li>
+  </ol>
+  <h3>Libro base</h3>
+  <p class="ref">Robbins y Cotran. <em>Patología Estructural y Funcional</em>. 10.ª ed. Capítulo 19: Páncreas. Pp. 881–894. Pancreatitis aguda: pp. 882–885; seudoquiste: p. 888.</p>
+  <p class="small">Nota de verificación: los cuartiles se comprobaron en Journal Citation Reports (Clarivate) y en las páginas editoriales de cada revista. No se utilizó Scopus, SCImago ni SJR. Si una fuente no pudo confirmarse como Q1, se excluyó.</p>
+</section>
+
+<footer>
+  <p>Guía de estudio de pancreatitis aguda · Anatomía Patológica · Certamen 2</p>
+  <p>Material docente. No reemplaza la guía clínica ni el juicio médico.</p>
+</footer>
+
+</main>
+
+<script>
+const links=[...document.querySelectorAll('#side a')];
+const secs=[...document.querySelectorAll('section')];
+const io=new IntersectionObserver(es=>{
+  es.forEach(e=>{ if(e.isIntersecting){
+    links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id));
+  }});
+},{rootMargin:'-15% 0px -70% 0px'});
+secs.forEach(s=>io.observe(s));
+</script>
+</body>
+</html>

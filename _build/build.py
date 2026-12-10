@@ -551,6 +551,14 @@ def index_page(cert: int) -> str:
             '      <div class="badges"><span>190 preguntas</span><span>16 temas</span><span>integrador</span></div>\n'
             '    </a>'
         )
+        cards += "\n" + (
+            '    <a href="../remedial/index.html">\n'
+            '      <span class="gn">R</span>\n'
+            '      <h3>Remedial</h3>\n'
+            '      <p>Guías focalizadas por patología. Primera entrega: pancreatitis aguda, con morfología, Atlanta 2012, ACG 2024 y literatura Q1.</p>\n'
+            '      <div class="badges"><span>pancreatitis aguda</span><span>60 preguntas</span><span>Q1</span></div>\n'
+            '    </a>'
+        )
     if cert == 1:
         steps = (
             "<li><strong>Manual:</strong> empieza por el mapa y las cifras. "
@@ -639,7 +647,7 @@ def index_page(cert: int) -> str:
         <li><a href="#orden">Orden de estudio</a></li>
         <li><a href="#cobertura">Cobertura</a></li>
         <li><a href="#fuentes">Fuentes</a></li>"""
-    nav = '<a href="../index.html">Portada</a>'
+    nav = '<a href="../index.html">Portada</a> &nbsp;·&nbsp; <a href="../remedial/index.html">Remedial</a>'
     out = TPL
     for key, val in {
         "%%TITLE%%": f"Certamen {cert} · Anatomía Patológica UBB",
@@ -707,6 +715,20 @@ def root_page() -> str:
       <p>{len(c2)} capítulos del Robbins con citas por página: de vasos sanguíneos a huesos, articulaciones y partes blandas.</p>
       <div class="badges"><span>{len(c2)} capítulos</span><span>con citas</span><span>{c2_cites_fmt} citas</span><span>{c2_figs} figuras</span></div>
     </a>
+    <a class="cert-card" href="final/index.html">
+      <p class="eyebrow">Examen final</p>
+      <div class="big">03</div>
+      <h3>Banco de preguntas</h3>
+      <p>2.260 preguntas de las clases, una por tarjeta, con la respuesta oculta y su cita. Incluye anexos de listas, superlativos, genes, morfología y cifras, más un simulacro de 150.</p>
+      <div class="badges"><span>29 temas</span><span>2.260 preguntas</span><span>6 anexos</span><span>simulacro</span></div>
+    </a>
+    <a class="cert-card" href="remedial/index.html">
+      <p class="eyebrow">Remedial</p>
+      <div class="big">R</div>
+      <h3>Una patología a fondo</h3>
+      <p>Guía focalizada de pancreatitis aguda: libro, literatura Q1, figuras, morfología y autoevaluación. Pensada para dominar un tema, no para repasar todo.</p>
+      <div class="badges"><span>1 tema</span><span>guía completa</span><span>60 preguntas</span><span>Q1</span></div>
+    </a>
   </div>
 </section>
 
@@ -744,7 +766,7 @@ def root_page() -> str:
         "%%CSS%%": CSS,
         "%%HERO%%": hero,
         "%%TOC%%": toc,
-        "%%NAV%%": '<a href="c1/index.html">C1</a> &nbsp;·&nbsp; <a href="c2/index.html">C2</a>',
+        "%%NAV%%": '<a href="c1/index.html">C1</a> &nbsp;·&nbsp; <a href="c2/index.html">C2</a> &nbsp;·&nbsp; <a href="final/index.html">Examen final</a> &nbsp;·&nbsp; <a href="remedial/index.html">Remedial</a>',
         "%%BODY%%": body,
         "%%JS%%": JS,
         "%%CREDITS%%": "creditos.html",

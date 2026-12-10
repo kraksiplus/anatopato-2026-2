@@ -11,6 +11,7 @@ Publicado en https://kraksiplus.github.io/anatopato-2026-2/
 | [Certamen 1](c1/index.html) | 10 capítulos del Robbins con citas por página, el Manual integrado y un atlas visual de 30 figuras |
 | [Certamen 2](c2/index.html) | 16 capítulos del Robbins, con cita de la página impresa |
 | [Examen final](final/index.html) | Banco de 2.260 preguntas de las clases, por tema, con anexos y un simulacro de 150 |
+| [Remedial](remedial/index.html) | Guías focalizadas por patología: pancreatitis aguda, con libro, literatura Q1, figuras y quiz de 60 preguntas |
 
 Cada guía es un HTML autocontenido: funciona sin internet, guarda el tema claro u oscuro y se imprime o exporta a PDF desde el navegador.
 
@@ -40,6 +41,7 @@ creditos.html       Fuente y titularidad de cada figura
 c1/                 Certamen 1: índice, manual y 10 capítulos
 c2/                 Certamen 2: índice y 16 capítulos
 final/              Examen final: índice, 29 temas, 5 anexos, simulacro
+remedial/           Sección remedial: pancreatitis aguda, con guía, figuras y quiz
 assets/fig/         Figuras recortadas en WebP
 _build/             Plantilla, estilos, manifiesto, generador y metadatos de figuras
 ```
