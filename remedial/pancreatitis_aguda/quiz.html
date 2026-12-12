@@ -537,7 +537,7 @@
     <p class="lede">75 preguntas: 30 de recall, 20 de mecanismo, 10 casos clínicos y 15 de histología y diferencial. Cada respuesta trae explicación y cita.</p>
     <div class="meta-grid">
       <div><span>Preguntas</span><strong>75</strong></div>
-      <div><span>Bloques</span><strong>3</strong></div>
+      <div><span>Bloques</span><strong>5</strong></div>
       <div><span>Formato</span><strong>Una respuesta</strong></div>
       <div><span>Fuente</span><strong>Robbins + Q1</strong></div>
     </div>
@@ -807,7 +807,7 @@ function render(){
   $("bar").firstElementChild.style.width = ((state.i)/n*100)+"%";
   $("counter").textContent = `Pregunta ${state.i+1} de ${n}`;
   $("score").textContent = `Aciertos: ${state.score}`;
-  $("block").textContent = q.b==="recall"?"Recall":q.b==="mechanism"?"Mecanismo":"Caso clínico";
+  $("block").textContent = ({recall:"Recall",mechanism:"Mecanismo",case:"Caso clínico",hist:"Histología",dd:"Diferencial"})[q.b] || "Pregunta";
   $("question").textContent = q.q;
   $("opts").innerHTML = "";
   const letters = ["A","B","C","D"];

@@ -8,7 +8,7 @@ Base: Robbins y Cotran, 10.ª ed., cap. 19, pp. 881–894 · Clase 19 · Literat
 
 > **Qué cubre:** pancreatitis aguda, desde la definición y la patogenia hasta la morfología, las complicaciones y el manejo inicial. Incluye el seudoquiste y la necrosis encapsulada porque son la evolución natural de la enfermedad.
 >
-> **Qué queda fuera:** pancreatitis crónica, pancreatitis autoinmunitaria, neoplasias quísticas y adenocarcinoma pancreático, salvo lo imprescindible para el diagnóstico diferencial.
+> **Qué queda fuera:** pancreatitis crónica, pancreatitis autoinmunitaria, neoplasias quísticas y adenocarcinoma pancreático como temas propios. Aparecen solo donde hacen falta: el diferencial morfológico, la clasificación de colecciones y la subsección sobre riesgo de cáncer.
 
 Las citas `[R p. 882]` corresponden a Robbins, 10.ª edición. Los números entre corchetes `[1]`, `[2]` remiten a la bibliografía Q1 del final. Las afirmaciones mecanísticas obtenidas de modelos animales se marcan como *mecanismo propuesto*.
 
