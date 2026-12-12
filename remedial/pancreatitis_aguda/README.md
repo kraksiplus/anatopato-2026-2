@@ -34,9 +34,14 @@ El HTML tiene índice lateral, buscador visual por secciones y versión imprimib
 
 - **Robbins 19.2, 19.3, 19.4 y 19.7:** uso docente, con pie de página y fuente.
 - **Necrosis grasa (dos cortes):** Wikimedia Commons, autor «Patho», CC BY-SA 3.0.
+- **Tomografía (tres imágenes):** Wikimedia Commons, autores «Hellerhoff» y «JasonRobertYoungMD», CC BY-SA 3.0 y 4.0.
 - **Páncreas normal (cuatro cortes):** Histology Guide. Sus términos permiten descargar para uso personal y no comercial, pero no publicar. Por eso los archivos viven en `img/hg/`, están en `.gitignore` y el sitio publicado muestra el visor original en un `iframe` bajo demanda.
 
 Consecuencia práctica: los cuatro cortes de Histology Guide **solo se ven al abrir el archivo local**. En la versión publicada de la guía, esas figuras muestran un botón que abre el visor interactivo del sitio original.
+
+## Imagen
+
+La sección de clínica incluye dos TC de pancreatitis aguda (edema y exudado peripancreático, con reconstrucción coronal) y una TC de seudoquiste en complicaciones, con una tabla de qué buscar y cuándo aparece cada hallazgo.
 
 ## Histología
 

@@ -317,16 +317,35 @@ La pancreatitis aguda no produce una lesión única: produce un mosaico. En un m
 
 **Error frecuente:** repetir amilasa o lipasa para seguir la evolución. No se correlacionan con la gravedad ni con la decisión de realimentar o dar el alta [1].
 
-### Imagen
+### Imagen: el tercer criterio diagnóstico
 
-| Modalidad | Cuándo | Qué busca |
+El tercer criterio diagnóstico es la imagen característica, y basta con dos de los tres. La imagen no se pide para "confirmar lo obvio": se pide cuando el cuadro no cierra, cuando hay que descartar otra causa o cuando hay que saber si hay necrosis.
+
+| Modalidad | Qué aporta | Cuándo usarla | Límite |
+|----|----|----|----|
+| Ecografía abdominal | Litiasis biliar, dilatación de la vía biliar | Al ingreso, en toda pancreatitis | Gas intestinal y obesidad la limitan |
+| TC con contraste | Edema, líquido, necrosis, gas, colecciones | A las 72 h si no mejora, o si hay duda | No evalúa el conducto; contraste en falla renal |
+| RM y colangio-RM | Conducto, colecciones, necrosis sin radiación | Duda diagnóstica, alergia al contraste | Disponibilidad y costo |
+| Ecoendoscopia | Microlitiasis, colecciones, masa oculta | Pancreatitis idiopática o recurrente | Depende del operador |
+
+> **Figura TC 1.** TC axial con contraste: páncreas aumentado, realce heterogéneo y líquido peripancreático (Wikimedia Commons, Hellerhoff, CC BY-SA 3.0).
+
+#### Qué mirar en la TC
+
+| Hallazgo | Qué significa | Cuándo aparece |
 |----|----|----|
-| Ecografía abdominal | Siempre, para causa biliar | Cálculos, barro biliar, dilatación de la vía biliar |
-| TC con contraste | Si no mejora a las 48–72 h o se sospecha complicación | Necrosis, colecciones, trombosis, gas |
-| RM/MRCP | Duda de causa biliar o de conducto | Cálculos del colédoco, alteraciones ductales |
-| EUS | Pancreatitis idiopática recurrente | Microlitiasis, tumores pequeños, barro |
+| Páncreas aumentado, hipodenso, con realce heterogéneo | Edema intersticial | Primeras horas |
+| Líquido peripancreático | Exudado inflamatorio | Primeras horas |
+| Grasa con densidad aumentada y estrías | Necrosis grasa | 1 a 2 semanas |
+| Áreas de parénquima sin realce | Necrosis pancreática | 72 h a 1 semana |
+| Gas dentro de la necrosis | Infección | 2 a 4 semanas |
+| Colección con pared que realza | Seudoquiste o necrosis encapsulada | Después de 4 semanas |
 
-La TC precoz no detecta bien la necrosis: puede infravalorarla en las primeras 24–48 h. Por eso no se hace al ingreso si el diagnóstico es claro y el paciente mejora [1].
+> **Figura TC 2.** TC axial y coronal: el exudado diseca la grasa de la cola y se extiende por el espacio pararrenal anterior (Wikimedia Commons, Hellerhoff, CC BY-SA 4.0).
+
+> **Regla práctica:** la TC no se pide al ingreso para estadificar. Se pide cuando el diagnóstico no está claro, cuando el paciente no mejora a las 48 a 72 h o cuando aparece fiebre o deterioro, que es cuando la necrosis ya se puede ver [1]. Para la litiasis, la ecografía sigue siendo el primer examen.
+
+> **Trampa de examen:** la necrosis no se ve el primer día. Tarda entre 72 h y una semana en hacerse visible como falta de realce. Una TC normal al ingreso no descarta pancreatitis grave, y una TC con necrosis no la convierte en infectada hasta que hay gas o el paciente se deteriora.
 
 ### Escalas de gravedad
 
@@ -451,6 +470,8 @@ La complicación se entiende por el tiempo. Lo que mata en la primera semana es 
 | Necrosis infectada | 2 a 4 semanas | Necrosis con bacterias | Gas en TC, sepsis |
 | Hemorragia | Cualquier momento | Pseudoaneurisma, erosión vascular | TC con contraste, angioembolización |
 | Trombosis venosa | Tardía | Esplénica, portal, mesentérica | Puede evolucionar a hipertensión portal |
+
+> **Figura TC 3.** TC coronal a las seis semanas: colección con pared definida que desplaza el estómago (Wikimedia Commons, JasonRobertYoungMD, CC BY-SA 4.0).
 
 ### Necrosis grasa y saponificación
 

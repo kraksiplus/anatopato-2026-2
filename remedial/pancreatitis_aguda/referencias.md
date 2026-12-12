@@ -86,3 +86,4 @@ Guía de estudio de pancreatitis aguda. Anatomía Patológica, Certamen 2. Basad
 - **Páncreas normal (4 campos).** Histology Guide, cortes MH 131, MHS 211 y MHS 232. Titularidad de T. Clark Brelje y Robert L. Sorenson. Sus términos permiten la descarga para uso personal y no comercial, pero no la publicación: los archivos viven en `img/hg/`, excluidos de git, y el sitio publicado solo incrusta el visor original.
 - **Necrosis grasa (2 campos).** Wikimedia Commons, autor «Patho», *Tryptic fat tissue necrosis in severe pancreatitis, HE 1* y *HE 2*. CC BY-SA 3.0.
 - **Figuras 19.2, 19.3, 19.4 y 19.7.** Robbins y Cotran, 10.ª ed., pp. 883–888. Uso educativo con cita.
+- **Tomografía (TC 1, TC 2, TC 3).** Wikimedia Commons: «Hellerhoff» (CC BY-SA 3.0 y 4.0) y «JasonRobertYoungMD» (CC BY-SA 4.0).
