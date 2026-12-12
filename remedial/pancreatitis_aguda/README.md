@@ -7,16 +7,17 @@ Material de estudio para dominar la pancreatitis aguda como patología del Certa
 | Archivo | Qué es |
 |---|---|
 | `index.html` | Guía de estudio completa, con figuras, tablas, errores típicos y preguntas. |
-| `quiz.html` | 60 preguntas con corrección, explicación y cita: 30 recall, 20 mecanismo, 10 casos. |
+| `quiz.html` | 75 preguntas con corrección, explicación y cita: 30 recall, 20 mecanismo, 10 casos, 8 histología y 7 diferencial. |
 | `guia.md` | Fuente editable de la guía, en Markdown. |
 | `referencias.md` | Bibliografía anotada y verificación de cuartiles Q1. |
-| `img/` | Figuras 19.2, 19.3, 19.4 y 19.7 del Robbins. |
+| `img/` | Figuras 19.2, 19.3, 19.4 y 19.7 del Robbins, más dos cortes de necrosis grasa (CC BY-SA). |
+| `img/hg/` | **Solo local, excluido de git.** Cuatro cortes de páncreas normal tomados de Histology Guide para uso personal. |
 
 ## Cómo usarlo
 
 1. Abre `index.html` en el navegador.
 2. Lee el **Esqueleto** y la sección que toque.
-3. Haz el quiz por bloques: Recall → Mecanismo → Casos.
+3. Haz el quiz por bloques: Recall → Mecanismo → Casos → Histología → Diferencial.
 4. Si no llegas a 80%, vuelve a la sección y repite.
 5. Cierra con “Lo que tienes que poder decir en 3 líneas”.
 
@@ -31,7 +32,21 @@ El HTML tiene índice lateral, buscador visual por secciones y versión imprimib
 
 ## Figuras
 
-Las figuras 19.2, 19.3, 19.4 y 19.7 provienen de Robbins y Cotran, 10.ª ed. Se usan con fines docentes. Cada una tiene pie con página y fuente.
+- **Robbins 19.2, 19.3, 19.4 y 19.7:** uso docente, con pie de página y fuente.
+- **Necrosis grasa (dos cortes):** Wikimedia Commons, autor «Patho», CC BY-SA 3.0.
+- **Páncreas normal (cuatro cortes):** Histology Guide. Sus términos permiten descargar para uso personal y no comercial, pero no publicar. Por eso los archivos viven en `img/hg/`, están en `.gitignore` y el sitio publicado muestra el visor original en un `iframe` bajo demanda.
+
+Consecuencia práctica: los cuatro cortes de Histology Guide **solo se ven al abrir el archivo local**. En la versión publicada de la guía, esas figuras muestran un botón que abre el visor interactivo del sitio original.
+
+## Histología
+
+La sección 6 contrasta el páncreas normal con el daño: acinos, islotes, cápsula, necrosis grasa, saponificación y necrosis acinar. Cinco campos rotulados y una tabla de "estructura normal, hallazgo, cómo se ve el daño".
+
+## Diagnóstico diferencial
+
+La sección 8 tiene cuatro capas: abdomen agudo, hiperamilasemia sin pancreatitis, diferencial morfológico y colecciones o masas.
+
+La subsección "¿Puede evolucionar a cáncer?" está en Complicaciones: la pancreatitis aguda no es premaligna y no existe adenoma ductal; los precursores son PanIN, IPMN y MCN, y la pancreatitis crónica sí aumenta el riesgo de adenocarcinoma (Am J Gastroenterol 2017).
 
 ## Nota
 

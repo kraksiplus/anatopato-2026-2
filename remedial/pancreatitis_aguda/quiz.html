@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quiz · Pancreatitis aguda · Anatomía Patológica UBB</title>
-<meta name="description" content="60 preguntas de autoevaluación sobre pancreatitis aguda.">
+<meta name="description" content="75 preguntas de autoevaluación sobre pancreatitis aguda.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237f1d1d'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='30' fill='%23f7e4e4' text-anchor='middle'%3EAP%3C/text%3E%3C/svg%3E">
 <style>  :root{
     --bg:#f6f4ee;
@@ -534,9 +534,9 @@
   <div class="hero-inner">
     <p class="eyebrow">Remedial · Pancreatitis aguda</p>
     <h1>Quiz de autoevaluación</h1>
-    <p class="lede">60 preguntas: 30 de recall, 20 de mecanismo y 10 casos clínicos. Cada respuesta trae explicación y cita.</p>
+    <p class="lede">75 preguntas: 30 de recall, 20 de mecanismo, 10 casos clínicos y 15 de histología y diferencial. Cada respuesta trae explicación y cita.</p>
     <div class="meta-grid">
-      <div><span>Preguntas</span><strong>60</strong></div>
+      <div><span>Preguntas</span><strong>75</strong></div>
       <div><span>Bloques</span><strong>3</strong></div>
       <div><span>Formato</span><strong>Una respuesta</strong></div>
       <div><span>Fuente</span><strong>Robbins + Q1</strong></div>
@@ -564,6 +564,8 @@
       <button data-mode="recall">Recall</button>
       <button data-mode="mechanism">Mecanismo</button>
       <button data-mode="case">Casos</button>
+      <button data-mode="hist">Histología</button>
+      <button data-mode="dd">Diferencial</button>
     </div>
     <div id="card">
       <p class="q" id="question"></p>
@@ -751,7 +753,24 @@ const QUESTIONS = [
   {b:"case",q:"Paciente con pancreatitis biliar, fiebre, ictericia y colangitis. ¿Cuándo hacer CPRE?",o:["En 2 semanas","Dentro de 24 h","Solo si hay necrosis","Nunca"],a:1,e:"La CPRE dentro de 24 h está indicada en pancreatitis biliar con colangitis.",r:"ACG 2024"},
   {b:"case",q:"Paciente con pancreatitis biliar leve que mejora en 48 h. ¿Cuándo hacer colecistectomía?",o:["En el mismo ingreso","A los 6 meses","Solo si recurre","No se hace"],a:0,e:"En la pancreatitis biliar leve se recomienda colecistectomía en el mismo ingreso.",r:"ACG 2024"},
   {b:"case",q:"Paciente con seudoquiste de 5 cm a las 6 semanas, asintomático. ¿Qué conducta corresponde?",o:["Cirugía inmediata","Observar y controlar; drenar solo si hay síntomas o complicaciones","Punción diagnóstica urgente","Necrosectomía"],a:1,e:"Los seudoquistes asintomáticos se observan; el drenaje se reserva para los sintomáticos o complicados.",r:"R p. 888; ACG 2024"},
-  {b:"case",q:"Paciente con pancreatitis grave que desarrolla disnea, hipoxemia y oliguria. ¿Qué complicaciones presenta?",o:["SDRA y lesión renal aguda","Solo dolor","Solo hiperglucemia","Solo estreñimiento"],a:0,e:"La respuesta sistémica puede producir SDRA, lesión renal aguda, shock y falla multiorgánica.",r:"R p. 885; ACG 2024"}
+  {b:"case",q:"Paciente con pancreatitis grave que desarrolla disnea, hipoxemia y oliguria. ¿Qué complicaciones presenta?",o:["SDRA y lesión renal aguda","Solo dolor","Solo hiperglucemia","Solo estreñimiento"],a:0,e:"La respuesta sistémica puede producir SDRA, lesión renal aguda, shock y falla multiorgánica.",r:"R p. 885; ACG 2024"},
+  // ===== HISTOLOGÍA (8) =====
+  {b:"hist",q:"En un corte de páncreas normal, ¿qué distingue al islote de Langerhans de los acinos?",o:["Es más oscuro y granular","Es pálido y uniforme","Tiene gránulos apicales","Está rodeado de calcio"],a:1,e:"El islote es un nódulo pálido de células uniformes; el acino es oscuro por su basofilia y granular por los zimógenos.",r:"R p. 881; Histology Guide"},
+  {b:"hist",q:"¿Dónde se ubican los gránulos de zimógeno en la célula acinar?",o:["En la base, junto al núcleo","En el ápice, hacia la luz","En el citoplasma perinuclear","Dentro del núcleo"],a:1,e:"La célula acinar es piramidal: base basófila con retículo endoplásmico rugoso y ápice eosinófilo con gránulos de zimógeno.",r:"R p. 883"},
+  {b:"hist",q:"La basofilia de la base del acino se debe a:",o:["Retículo endoplásmico rugoso","Aparato de Golgi yuxtanuclear","Lisosomas secundarios","Haces de colágeno periacinar"],a:0,e:"La base concentra retículo endoplásmico rugoso, que sintetiza las enzimas; por eso se tiñe azul con hematoxilina.",r:"R p. 883"},
+  {b:"hist",q:"¿Cuál es el hallazgo que define la necrosis grasa?",o:["Adipocitos fantasma","Neutrófilos en el septo","Fibrosis periductal","Hiperplasia ductal"],a:0,e:"La lipasa digiere el adipocito y deja su contorno sin núcleo ni contenido: el adipocito fantasma.",r:"R p. 884"},
+  {b:"hist",q:"El depósito basófilo granular en el borde de la necrosis grasa corresponde a:",o:["Pigmento biliar","Jabones de calcio","Bacterias","Hemosiderina"],a:1,e:"Los ácidos grasos liberados se unen al calcio y forman jabones insolubles: eso es la saponificación.",r:"R p. 884"},
+  {b:"hist",q:"En la necrosis acinar coagulativa, ¿qué se conserva?",o:["Los núcleos celulares","La arquitectura del acino","El infiltrado inflamatorio","La fibrosis intersticial"],a:1,e:"El contorno del acino se mantiene, pero el citoplasma se vuelve homogéneo y los núcleos desaparecen.",r:"R p. 884"},
+  {b:"hist",q:"¿Qué hallazgo descarta una pancreatitis aguda no complicada?",o:["Edema intersticial leve","Fibrosis difusa con calcios","Necrosis grasa focal","Neutrófilos en el septo"],a:1,e:"La fibrosis difusa con calcificaciones ductales y atrofia lobulillar corresponden a pancreatitis crónica.",r:"R p. 885"},
+  {b:"hist",q:"En una necrosis pancreática extensa, ¿qué ocurre con los islotes?",o:["Se hipertrofian y se fibrosan","Desaparecen en el área necrótica","Migran hacia la grasa vecina","Aumentan su población celular"],a:1,e:"El islote se destruye junto con el parénquima; la pérdida de masa endocrina explica la diabetes tipo 3c.",r:"R p. 884; 8"},
+  // ===== DIFERENCIAL (7) =====
+  {b:"dd",q:"Colección peripancreática de 6 semanas, líquida, con pared fibrosa y sin necrosis. Diagnóstico:",o:["Seudoquiste","Necrosis encapsulada","Colección necrótica aguda","Absceso"],a:0,e:"Líquido sin necrosis, pared madura y más de 4 semanas: seudoquiste. Si hubiera necrosis sería necrosis encapsulada.",r:"Atlanta 2012"},
+  {b:"dd",q:"Colección de 6 semanas con necrosis y pared madura:",o:["Seudoquiste maduro","Necrosis encapsulada","Colección líquida aguda","Absceso con pared"],a:1,e:"La necrosis encapsulada (WON) es necrosis con pared formada después de 4 semanas.",r:"Atlanta 2012"},
+  {b:"dd",q:"¿Qué distingue un quiste neoplásico de un seudoquiste?",o:["El tamaño de la lesión","El revestimiento epitelial","La localización en la cola","El contenido líquido"],a:1,e:"El seudoquiste no tiene epitelio; su pared es fibrina y tejido de granulación. Un revestimiento epitelial obliga a pensar en neoplasia quística.",r:"R p. 888"},
+  {b:"dd",q:"Amilasa alta, lipasa normal y amilasa urinaria baja. Sospecha:",o:["Pancreatitis aguda","Macroamilasemia","Colangitis","Cetoacidosis"],a:1,e:"La macroamilasemia es amilasa unida a inmunoglobulinas que no se filtra: amilasa sérica alta con amilasa urinaria baja y lipasa normal.",r:"R p. 885"},
+  {b:"dd",q:"¿Cuál es un precursor reconocido del adenocarcinoma ductal?",o:["Adenoma ductal","PanIN","Seudoquiste","Pancreatitis aguda"],a:1,e:"Los precursores son PanIN y las neoplasias quísticas mucinosas (IPMN, MCN); el adenoma ductal no es una entidad.",r:"R pp. 889-892"},
+  {b:"dd",q:"¿Qué neoplasia quística pancreática es benigna en la gran mayoría?",o:["Neoplasia papilar intraductal","Neoplasia mucinosa quística","Cistoadenoma seroso","Seudoquiste pospancreatitis"],a:2,e:"El cistoadenoma seroso tiene riesgo maligno muy bajo; IPMN y MCN sí son premalignas.",r:"R p. 890"},
+  {b:"dd",q:"Masa pancreática con lobulillos conservados y sin atipia. Sospecha:",o:["Adenocarcinoma ductal","Pancreatitis focal","Linfoma pancreático","Metástasis pancreática"],a:1,e:"La masa inflamatoria respeta los lobulillos; el adenocarcinoma los destruye, produce desmoplasia y daña nervios.",r:"R p. 892; 13"},
 ];
 
 const state = {mode:"all", pool:[], i:0, score:0, answered:false, wrong:[]};

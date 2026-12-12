@@ -13,6 +13,7 @@
 | 5 | *Nature Reviews Gastroenterology & Hepatology* | Gastroenterology & Hepatology | Q1 | Revisión de mecanismos y manejo |
 | 6 | *New England Journal of Medicine* | Medicine, General & Internal | Q1 | Ensayo PANTER (step-up) |
 | 7 | *The Lancet* | Medicine, General & Internal | Q1 | Ensayo endoscópico step-up |
+| 13 | *American Journal of Gastroenterology* | Gastroenterology & Hepatology | Q1 | Riesgo de cáncer tras pancreatitis crónica |
 
 > **Nota:** la tabla lista las revistas que sostienen las citas principales. Los artículos concretos y sus DOI están en la bibliografía numerada de `index.html`. Los cuartiles se comprobaron en JCR/Clarivate y en las páginas editoriales; si una revista no se pudo confirmar como Q1, se excluyó.
 
@@ -54,6 +55,11 @@
 12. **Wu BU, Johannes RS, Sun X, Tabak Y, Conwell DL, Banks PA.** The early prediction of mortality in acute pancreatitis: a large population-based study. *Gut*. 2008;57(12):1698–1703. doi:10.1136/gut.2008.152702.  
     *Qué aporta:* valida el BISAP y muestra sus límites.
 
+
+13. **Kirkegård J, Mortensen FV, Cronin-Fenton D.** Chronic Pancreatitis and Pancreatic Cancer Risk: A Systematic Review and Meta-analysis. *Am J Gastroenterol*. 2017;112(9):1366–1372. doi:10.1038/ajg.2017.218.  
+    *Qué aporta:* magnitud y temporalidad del riesgo de adenocarcinoma ductal en pancreatitis crónica: exceso de 16,16 (IC 95% 12,59–20,73) en los primeros 2 años, 7,90 a los 5 años y 3,53 a los 9 años o más. La caída del riesgo con el tiempo sugiere causalidad inversa en el exceso temprano. Es la fuente de la subsección "¿Puede evolucionar a cáncer?".
+
+## Imágenes
 ## Libro base
 
 Robbins y Cotran. *Patología Estructural y Funcional*. 10.ª ed. Capítulo 19: Páncreas. Pp. 881–894.  
@@ -74,3 +80,9 @@ Robbins y Cotran. *Patología Estructural y Funcional*. 10.ª ed. Capítulo 19: 
 ## Cómo citar esta guía
 
 Guía de estudio de pancreatitis aguda. Anatomía Patológica, Certamen 2. Basada en Robbins 10.ª ed., cap. 19, y literatura Q1 2019–2026. Archivo: `remedial/pancreatitis_aguda/index.html`.
+
+## Imágenes
+
+- **Páncreas normal (4 campos).** Histology Guide, cortes MH 131, MHS 211 y MHS 232. Titularidad de T. Clark Brelje y Robert L. Sorenson. Sus términos permiten la descarga para uso personal y no comercial, pero no la publicación: los archivos viven en `img/hg/`, excluidos de git, y el sitio publicado solo incrusta el visor original.
+- **Necrosis grasa (2 campos).** Wikimedia Commons, autor «Patho», *Tryptic fat tissue necrosis in severe pancreatitis, HE 1* y *HE 2*. CC BY-SA 3.0.
+- **Figuras 19.2, 19.3, 19.4 y 19.7.** Robbins y Cotran, 10.ª ed., pp. 883–888. Uso educativo con cita.

@@ -238,7 +238,62 @@ Es una colección de jugo pancreático sin **revestimiento epitelial**, con pare
 
 **Frase de examen:** “Necrosis grasa con saponificación, necrosis acinar focal e inflamación aguda, con hemorragia intersticial por daño vascular”. Con eso describes la pancreatitis aguda necrosante en una línea.
 
-## 6. Clínica y diagnóstico
+## 6. Histología: del páncreas normal al daño
+
+El certamen pide describir lo que se ve, no recitar. La forma más corta de aprenderlo es fijar la arquitectura normal y después preguntar qué falta: si se pierden los lobulillos, si los núcleos desaparecen, si la grasa se convierte en sombras rosadas o si aparecen depósitos azules.
+
+### La arquitectura normal, de lejos a cerca
+
+> **Figura H1.** Páncreas normal, panorámica de un corte completo (Histology Guide, MHS 211; archivo local, no publicado).
+
+> **Figura H2.** Lobulillos, septos y conducto interlobular, campo de ~7 mm (Histology Guide, MHS 232; archivo local).
+
+> **Figura H3.** Cápsula, grasa y vasos, campo de ~3,8 mm (Histology Guide, MH 131; archivo local).
+
+> **Figura H4.** Acino seroso a gran aumento, campo de ~845 µm (Histology Guide, MH 131; archivo local).
+
+### De la estructura normal al hallazgo
+
+| Estructura normal | Cómo se ve en H&E | Qué le hace la pancreatitis aguda | Cómo se ve el daño |
+|----|----|----|----|
+| Acino seroso | Pirámide con base basófila y ápice eosinófilo granular | Necrosis coagulativa por enzimas activadas | Contornos conservados, citoplasma homogéneo rosado, núcleos ausentes (cariolisis) |
+| Gránulos de zimógeno | Gránulos eosinófilos apicales | Se liberan y activan fuera de la célula | Pérdida de la granularidad, detritus |
+| Grasa peripancreática | Adipocitos claros con núcleo periférico | Lipasa digiere la grasa y libera ácidos grasos | Adipocitos fantasma, saponificación, infiltrado |
+| Septos y vasos | Tejido fibroso laxo con arteriolas y vénulas | Edema, trombosis, erosión vascular | Septos anchos, hemorragia intersticial |
+| Islote de Langerhans | Nódulo pálido, células uniformes | Se respeta en la fase aguda; se pierde en la necrosis extensa | Desaparece dentro del área necrótica |
+| Cápsula | Banda fibrosa fina en el borde | Se levanta por el edema y el líquido | Despegamiento, colección subcapsular |
+
+### El daño en tres planos
+
+La pancreatitis aguda no produce una lesión única: produce un mosaico. En un mismo campo pueden convivir necrosis grasa, necrosis acinar y hemorragia, y esa mezcla es la que hay que describir.
+
+> **Figura H5.** Necrosis grasa tríptica: adipocitos fantasma, saponificación y páncreas residual (Wikimedia Commons, CC BY-SA 3.0).
+
+> **Figura H6.** Interfase de reparación: fibrosis, inflamación crónica y calcio (Wikimedia Commons, CC BY-SA 3.0).
+
+> **Figura H7.** Necrosis grasa y necrosis parenquimatosa focal (Robbins, 10.ª ed., p. 885).
+
+| Patrón | Qué es | Hallazgo que lo define |
+|----|----|----|
+| Necrosis grasa | Digestión del tejido adiposo por lipasa | Adipocitos fantasma: contornos celulares sin núcleo ni contenido |
+| Saponificación | Ácidos grasos + calcio | Depósito basófilo granular en el borde de la necrosis; explica la hipocalcemia |
+| Necrosis acinar | Muerte coagulativa del parénquima | Arquitectura conservada, citoplasma eosinófilo, núcleos ausentes |
+| Hemorragia | Ruptura de vasos por enzimas y necrosis | Eritrocitos entre los septos y en el intersticio |
+| Infiltrado | Respuesta inflamatoria | Neutrófilos en la fase aguda, macrófagos y fibrosis después |
+
+### Cómo leer un campo en 60 segundos
+
+1. **¿Hay lobulillos?** Si están conservados, buscas necrosis focal. Si no se reconocen, la necrosis es extensa.
+2. **¿Los núcleos están?** Núcleo ausente con contorno celular conservado es necrosis; núcleo presente con citoplasma sucio es otra cosa.
+3. **¿La grasa tiene núcleos?** Si no, necrosis grasa. Si hay depósito basófilo en el borde, saponificación.
+4. **¿Hay eritrocitos libres?** Hemorragia, y sugiere lesión vascular.
+5. **¿Qué predomina: necrosis o fibrosis?** Necrosis y neutrófilos es agudo; fibrosis, calcio y atrofia es crónico.
+
+> **Clave:** **Lo que no debería estar.** Fibrosis establecida, cálculos ductales y atrofia lobulillar apuntan a pancreatitis crónica. Atipia nuclear, desmoplasia y pérdida de lobulillos apuntan a adenocarcinoma. Granulomas apuntan a tuberculosis. Infiltrado linfoplasmocitario con fibrosis estrellada y flebitis apunta a pancreatitis autoinmunitaria IgG4. Si ves alguno de estos, el diagnóstico de pancreatitis aguda "pura" está incompleto.
+
+> **Ojo:** **Trampa de examen.** La necrosis grasa no es caseosa: no hay material grumoso central ni células gigantes de Langhans, hay sombras de adipocitos y calcio. Y el depósito basófilo no es pigmento ni bacterias: es jabón de calcio, o sea saponificación.
+
+## 7. Clínica y diagnóstico
 
 ### Cuadro clínico
 
@@ -287,57 +342,197 @@ La TC precoz no detecta bien la necrosis: puede infravalorarla en las primeras 2
 
 **Realidad clínica:** ninguna escala predice con precisión la gravedad en las primeras 24 h. La mejor combinación es SIRS + BUN + hematocrito + evaluación clínica seriada [1,11,12].
 
-### Diagnóstico diferencial
 
-| Diagnóstico | Pista que lo separa |
+## 8. Diagnóstico diferencial
+
+El diagnóstico de pancreatitis aguda es fácil cuando hay dolor típico y lipasa tres veces sobre el límite. El diferencial aparece en tres escenarios distintos: el abdomen agudo que no es pancreatitis, la lipasa alta que no es pancreatitis, y la masa o la colección que hay que clasificar.
+
+### Capa 1: el abdomen agudo superior
+
+| Diagnóstico | Pista clínica | Confirmación | Dónde te engaña |
+|----|----|----|----|
+| Colecistitis aguda | Dolor en hipocondrio derecho, Murphy positivo, fiebre | Ecografía: pared >3 mm, líquido pericolecístico | La lipasa puede subir levemente por vecindad |
+| Coledocolitiasis y colangitis | Ictericia, fiebre, dolor en hipocondrio derecho | Ecografía, MRCP; CPRE si hay colangitis | En la colangitis la lipasa puede ser normal |
+| Úlcera péptica perforada | Dolor súbito, defensa, rigidez | Neumoperitoneo en TC o radiografía | La amilasa se eleva en un tercio por irritación peritoneal |
+| Isquemia mesentérica | Dolor desproporcionado al examen, acidosis láctica, fibrilación auricular | AngioTC | Amilasa alta sin inflamación pancreática |
+| Aneurisma de aorta abdominal | Dolor lumbar, masa pulsátil, hipotensión | Ecografía o TC | Cursa con lipasa normal |
+| Infarto de miocardio inferior | Dolor epigástrico, diaforesis, factores de riesgo | ECG y troponina | Se olvida si el dolor es abdominal |
+| Apendicitis retrocecal | Dolor difuso o suprapúbico, sin defensa localizada | TC o ecografía | No da dolor en cinturón |
+| Hepatitis aguda | Ictericia, transaminasas muy altas | Serologías virales | Dolor difuso sin lipasa elevada |
+| Pielonefritis y cólico renal | Puño-percusión, hematuria | Sedimento, ecografía | Dolor irradiado a flanco |
+| Neumonía basal | Fiebre, tos, hipoxemia | Radiografía de tórax | Puede simular dolor abdominal alto |
+| Cetoacidosis diabética | Hiperglicemia, cetosis, respiración de Kussmaul | Gases y cetonas | Eleva amilasa sin pancreatitis |
+
+### Capa 2: lipasa o amilasa altas sin pancreatitis
+
+| Causa | Mecanismo | Cómo se descarta |
+|----|----|----|
+| Macroamilasemia | Amilasa unida a inmunoglobulinas, no se filtra | Amilasa urinaria baja, precipitación con polietilenglicol |
+| Insuficiencia renal | Menor aclaramiento de la enzima | Creatinina |
+| Cetoacidosis diabética | Acidosis y deshidratación | Cetonas, pH |
+| Parotiditis y sialoadenitis | Amilasa de origen salival | Isoenzimas, clínica |
+| Perforación de víscera hueca | Reabsorción peritoneal de amilasa | Neumoperitoneo |
+| Obstrucción o infarto intestinal | Lesión de la pared | TC, lactato |
+| Apendicitis, colecistitis, salpingitis, embarazo ectópico | Amilasa de origen peritoneal o tubárico | Clínica y ecografía |
+| Carcinoma ovárico, mieloma | Producción ectópica | Imagen y estudio hematológico |
+| Fármacos | Toxicidad directa | Cronología de inicio |
+| Quemaduras y trauma craneal | Liberación tisular | Contexto |
+
+> **Clave:** **Regla práctica.** La lipasa es más específica que la amilasa. Una amilasa normal no descarta pancreatitis; una lipasa normal, con clínica típica, obliga a buscar otra causa. El corte de tres veces el límite superior existe para aumentar la especificidad, no para descartar valores menores con imagen compatible.
+
+### Capa 3: el diferencial morfológico
+
+Es el que evalúa el certamen. Se resuelve con cuatro preguntas al portaobjetos: ¿hay necrosis, hay fibrosis, hay atipia, hay inflamación de qué tipo?
+
+| Entidad | Necrosis | Fibrosis | Inflamación | Calcio | Ductos | Atipia | Pista que decide |
+|----|----|----|----|----|----|----|----|
+| Pancreatitis aguda | Sí, grasa y acinar | No | Neutrófilos | Saponificación | Conservados | No | Adipocitos fantasma |
+| Pancreatitis crónica | Variable | Sí, difusa | Mononuclear | Cálcica ductal | Dilatados, tapones | No | Atrofia lobulillar con fibrosis |
+| Pancreatitis autoinmunitaria IgG4 | No | Estrellada | Linfoplasmocitaria | No | Estenosados | No | Flebitis obliterante, IgG4+ |
+| Adenocarcinoma ductal | No | Desmoplasia | Escasa | No | Destruidos | Sí | Reacción perineural, pérdida de lobulillos |
+| Metástasis | Según origen | Variable | Variable | No | Respetados | Sí | Múltiples nódulos, bordes netos |
+| Isquemia | Coagulativa | No | Escasa | No | Respetados | No | Necrosis en cuña, vaso trombosado |
+
+> **Ojo:** **Lo que más se confunde.** La masa inflamatoria de una pancreatitis focal respeta los lobulillos y tiene ductos conservados; el adenocarcinoma los destruye y los engloba. Si dudas, la atipia y la reacción perineural deciden, no el tamaño de la masa.
+
+### Capa 4: colecciones y masas
+
+**Colecciones.** Se clasifican con dos preguntas: ¿hay necrosis? ¿hay pared madura?
+
+| Lesión | Tiempo | Contenido | Pared | Conducta |
+|----|----|----|----|----|
+| Colección líquida peripancreática aguda | <4 semanas | Líquido, sin necrosis | No | Observación |
+| Colección necrótica aguda | <4 semanas | Necrosis sólida y líquida | No | Observación; drenaje si infección |
+| Seudoquiste | >4 semanas | Líquido, sin necrosis | Sí, fibrosa sin epitelio | Drenaje si síntomas o complicación |
+| Necrosis encapsulada | >4 semanas | Necrosis | Sí | Drenaje escalonado si infección |
+| Absceso | Cualquiera | Pus | Sí | Drenaje y antibióticos |
+
+**Neoplasias quísticas.** La pregunta es si la pared tiene epitelio y qué tipo.
+
+| Lesión | Quién la tiene | Epitelio | Riesgo maligno |
+|----|----|----|----|
+| Neoplasia papilar mucinosa intraductal | Conductos, cabeza | Mucinoso, papilar | Alto, requiere seguimiento |
+| Neoplasia mucinosa quística | Mujeres de mediana edad, cuerpo o cola | Mucinoso con estroma ovárico | Alto |
+| Cistoadenoma seroso | Mujeres mayores, cualquier sitio | Cuboide, microquístico | Muy bajo |
+| Seudoquiste | Post pancreatitis | Sin epitelio | Ninguno |
+
+**Masas sólidas.**
+
+| Lesión | Qué la distingue |
 |----|----|
-| Úlcera péptica perforada | Neumoperitoneo, dolor súbito, defensa abdominal |
-| Colecistitis aguda | Dolor en hipocondrio derecho, Murphy positivo, pared vesicular engrosada |
-| Colangitis | Fiebre, ictericia, dolor; dilatación de la vía biliar |
-| Isquemia mesentérica | Dolor desproporcionado, acidosis láctica, fibrilación auricular |
-| Aneurisma de aorta abdominal | Dolor lumbar, masa pulsátil, hipotensión |
-| Cetoacidosis diabética | Hiperglucemia, cetonas, acidosis |
-| Infarto de miocardio inferior | Cambios en el ECG, troponina |
+| Adenocarcinoma ductal | Desmoplasia, atipia, perineural, pérdida de lobulillos |
+| Pancreatitis focal (masa inflamatoria) | Lobulillos conservados, inflamación mixta, sin atipia |
+| Pancreatitis autoinmunitaria | Aumento difuso, IgG4, flebitis obliterante |
+| Tumor neuroendocrino | Nidos uniformes, cromatina sal y pimienta, sin desmoplasia |
+| Linfoma | Sábanas linfoides, sin cohesión epitelial |
+| Metástasis | Múltiples, bordes netos, historia de primario |
 
-## 7. Complicaciones
+> **Clave:** **Las tres preguntas.** ¿Hay necrosis? ¿Hay pared madura? ¿Hay epitelio? Con eso clasificas casi toda colección pancreática y distingues un seudoquiste de un quiste neoplásico sin memorizar listas.
+
+## 9. Complicaciones
+
+La complicación se entiende por el tiempo. Lo que mata en la primera semana es la respuesta sistémica; lo que mata después es la necrosis infectada; lo que deja secuelas es la destrucción del parénquima. Esta sección está ordenada así.
+
+| Momento | Lo que domina | Riesgo principal |
+|----|----|----|
+| Primeras 72 horas | SIRS, extravasación de líquido | Shock, falla orgánica temprana |
+| Primera a cuarta semana | Colecciones, necrosis | Infección de la necrosis |
+| Después de 4 semanas | Colecciones encapsuladas | Compresión, fístulas, hemorragia |
+| Meses a años | Pérdida de parénquima | Diabetes, insuficiencia exocrina, recurrencia |
 
 ### Locales
 
 | Complicación | Cuándo | Qué es | Clave |
 |----|----|----|----|
-| APFC | \<4 semanas | Líquido peripancreático sin necrosis | Generalmente se resuelve sola |
+| APFC | <4 semanas | Líquido peripancreático sin necrosis | Generalmente se resuelve sola |
 | Seudoquiste | >4 semanas | Colección encapsulada sin necrosis ni epitelio | Drenar solo si es sintomático o complicado |
-| ANC | \<4 semanas | Colección con necrosis | Puede infectarse |
-| WON | >4 semanas | Necrosis encapsulada | Drenaje/necrosectomía si hay infección o síntomas |
-| Necrosis infectada | 2–4 semanas | Necrosis con bacterias | Gas en TC, sepsis; 40–60% de las necrosantes |
-| Hemorragia | Cualquier momento | Pseudoaneurisma, trombosis venosa | TC con contraste; angioembolización |
+| ANC | <4 semanas | Colección con necrosis | Puede infectarse |
+| WON | >4 semanas | Necrosis encapsulada | Drenaje o necrosectomía si infección o síntomas |
+| Necrosis infectada | 2 a 4 semanas | Necrosis con bacterias | Gas en TC, sepsis |
+| Hemorragia | Cualquier momento | Pseudoaneurisma, erosión vascular | TC con contraste, angioembolización |
 | Trombosis venosa | Tardía | Esplénica, portal, mesentérica | Puede evolucionar a hipertensión portal |
+
+### Necrosis grasa y saponificación
+
+La lipasa no necesita activación: se secreta activa y digiere la grasa peripancreática y a distancia. Por eso la necrosis grasa puede aparecer en mesenterio, epiplón, retroperitoneo y tejido subcutáneo, y por eso el hallazgo morfológico es un adipocito fantasma, no una célula inflamatoria.
+
+- **Local:** manchas blanquecinas de bordes mal definidos en la grasa peripancreática, con saponificación en el borde.
+- **A distancia:** paniculitis pancreática, con nódulos subcutáneos dolorosos en extremidades; es un hallazgo que puede preceder al diagnóstico.
+- **Hipocalcemia:** los ácidos grasos liberados se unen al calcio y forman jabones insolubles. El calcio sérico baja por secuestro, no por deficiencia. Es un marcador de necrosis extensa.
+- **En imagen:** la necrosis grasa no se ve como colección; se ve como grasa con densidad aumentada y estrías.
+
+### Vasculares y hemorrágicas
+
+- **Pseudoaneurisma:** la erosión de la arteria esplénica o gastroduodenal produce una cavidad que comunica con el vaso. Se sospecha por caída del hematocrito o sangrado digestivo; se confirma con angioTC y se trata con embolización.
+- **Signos cutáneos:** equimosis periumbilical (Cullen) o en flancos (Grey Turner) por hemorragia retroperitoneal. Son tardíos y de mal pronóstico.
+- **Trombosis esplénica:** puede producir varices gástricas aisladas e hipertensión portal segmentaria, sin cirrosis.
+- **Trombosis portal o mesentérica:** edema intestinal, isquemia y ascitis.
+
+### De vecindad
+
+- **Obstrucción duodenal o gástrica:** por inflamación o por la propia colección; produce vómitos y intolerancia oral.
+- **Estenosis biliar:** ictericia por compresión del colédoco intrapancreático.
+- **Fístulas:** pancreatocolónica, pancreatogástrica y pancreatopleural. La colónica puede producir diarrea y sepsis por translocación.
+- **Ascitis pancreática:** líquido rico en amilasa, con albúmina baja y gradiente bajo.
+- **Derrame pleural:** más frecuente izquierdo, también rico en amilasa.
+
+### Infección de la necrosis
+
+La necrosis estéril no se opera. La infección cambia el pronóstico y la indicación. Se sospecha por fiebre persistente, leucocitosis, deterioro después de la primera semana o gas en la TC. El germen más frecuente es intestinal, por translocación.
+
+- La infección aparece en un 40 a 60% de las pancreatitis necrosantes.
+- El drenaje escalonado, con abordaje percutáneo o endoscópico y necrosectomía mínimamente invasiva solo si no mejora, reemplazó a la cirugía abierta de entrada [9,10].
+- Si es posible, la intervención se retrasa hasta que la necrosis esté encapsulada, alrededor de las 4 semanas.
 
 ### Sistémicas
 
 El **SIRS** es el motor de la falla orgánica temprana. Se define por dos o más de los siguientes [1]:
 
 | Criterio | Umbral |
-|---|---|
+|----|----|
 | Temperatura | >38 °C o <36 °C |
 | Frecuencia cardíaca | >90/min |
 | Frecuencia respiratoria | >20/min o PaCO₂ <32 mmHg |
 | Leucocitos | >12.000/mm³, <4.000/mm³ o >10% de formas inmaduras |
 
-- **SIRS y sepsis:** fiebre, taquicardia, taquipnea, leucocitosis o leucopenia.
 - **SDRA:** hipoxemia, infiltrados bilaterales, disminución de la distensibilidad.
 - **Lesión renal aguda:** oliguria, aumento de creatinina, necrosis tubular aguda.
 - **Shock:** hipotensión por hipovolemia y vasodilatación; puede requerir vasopresores.
 - **Falla orgánica múltiple:** la principal causa de muerte temprana.
-- **Metabólicas:** hipocalcemia, hiperglucemia, hipertrigliceridemia.
+- **Metabólicas:** hipocalcemia por saponificación, hiperglucemia por estrés e hipertrigliceridemia.
 
-### Tardías y a largo plazo
+### Secuelas a largo plazo
 
-Después de una pancreatitis necrosante, la carga de enfermedad persiste: recurrencia, diabetes mellitus, insuficiencia exocrina, pancreatitis crónica y necesidad de intervenciones. En una cohorte de seguimiento prolongado, la insuficiencia endocrina y exocrina fue frecuente incluso en pacientes tratados conservadoramente [8].
+Después de una pancreatitis necrosante la carga de enfermedad persiste: recurrencia, diabetes mellitus, insuficiencia exocrina, pancreatitis crónica y necesidad de intervenciones. En una cohorte de seguimiento prolongado, la insuficiencia endocrina y exocrina fue frecuente incluso en pacientes tratados conservadoramente [8].
 
-**Diferencia clave:** seudoquiste = líquido sin necrosis, pared formada; WON = necrosis con pared formada. Si ves “necrosis” en la definición, no es seudoquiste.
+- **Recurrencia:** 20 a 29%; depende de tratar la causa (colecistectomía, abstinencia, control de triglicéridos).
+- **Diabetes:** se llama tipo 3c cuando es secundaria a enfermedad del páncreas exocrino. Aparece tras necrosis extensa y se tamiza con glucemia y HbA1c.
+- **Insuficiencia exocrina:** esteatorrea, pérdida de peso; se trata con enzimas pancreáticas.
+- **Pancreatitis crónica:** puede aparecer tras episodios recurrentes o necrosis extensa, con dolor y calcificaciones.
 
-## 8. Tratamiento
+> **Clave:** **Diferencia clave.** Seudoquiste es líquido sin necrosis y con pared formada; WON es necrosis con pared formada. Si la definición dice necrosis, no es seudoquiste.
+
+### ¿Puede evolucionar a cáncer?
+
+**No.** La pancreatitis aguda no es una lesión premaligna: no hay una secuencia aguda, displasia, carcinoma, y no existe el equivalente pancreático del adenoma colorrectal. El adenoma ductal no es una entidad diagnóstica. Los precursores reconocidos del adenocarcinoma ductal son las neoplasias intraepiteliales pancreáticas (PanIN) y las neoplasias quísticas mucinosas (IPMN y MCN); el cistoadenoma seroso es benigno [R pp. 889-892].
+
+Lo que sí es cierto, y es lo que se pregunta, son tres cosas distintas:
+
+1. **La pancreatitis crónica aumenta el riesgo de adenocarcinoma ductal.** El exceso se concentra en los primeros años: 16 veces cuando el cáncer aparece dentro de los primeros 2 años, 7,9 a los 5 años y 3,5 a los 9 años o más [13]. Esa caída es la pista: buena parte del riesgo temprano son cánceres que ya estaban ahí y que produjeron la pancreatitis, no pancreatitis que se transformaron.
+2. **La pancreatitis aguda puede ser la primera manifestación de un cáncer periampular o ductal.** El tumor obstruye el conducto y desencadena el episodio; es una de las tres vías fisiopatológicas clásicas, la obstrucción ductal [R p. 883]. Sospecharlo en mayores de 50 años sin causa, en la pancreatitis recurrente en el mismo segmento y cuando hay pérdida de peso o ictericia.
+3. **El adenocarcinoma puede simular una pancreatitis focal.** La masa inflamatoria respeta los lobulillos; el carcinoma los destruye, produce desmoplasia y daña nervios.
+
+| Pregunta | Respuesta | Por qué |
+|----|----|----|
+| ¿La pancreatitis aguda se transforma en cáncer? | No | No es lesión premaligna |
+| ¿Existe un adenoma pancreático? | No como entidad | Los precursores son PanIN, IPMN y MCN |
+| ¿Qué quiste es premaligno? | IPMN y MCN | El seroso es benigno |
+| ¿Qué pancreatitis aumenta el riesgo? | La crónica, sobre todo hereditaria | Inflamación y fibrosis sostenidas |
+| ¿Cuándo sospechar tumor? | Mayor de 50 años sin causa, recurrencia focal, pérdida de peso, ictericia | Obstrucción ductal por el tumor |
+
+> **Ojo:** **No confundir.** Fibrosis difusa, calcios ductales y atrofia lobulillar son pancreatitis crónica. Desmoplasia, atipia y destrucción de lobulillos son adenocarcinoma. La pancreatitis aguda, por sí sola, no deja fibrosis ni atipia.
+
+## 10. Tratamiento
 
 El manejo inicial es de soporte; no existe un fármaco que “apague” la autodigestión. La guía ACG 2024 actualizó varios puntos clásicos [1].
 
@@ -366,7 +561,7 @@ El enfoque escalonado comenzó con el ensayo PANTER: drenaje percutáneo o endos
 
 **Error clásico:** operar una necrosis estéril. La necrosis estéril se maneja médicamente; la indicación quirúrgica es la infección, la obstrucción o el deterioro persistente.
 
-## 9. Pronóstico y seguimiento
+## 11. Pronóstico y seguimiento
 
 | Escenario | Mortalidad aproximada | Qué la determina |
 |----|----|----|
@@ -384,7 +579,7 @@ La muerte temprana se debe a falla orgánica; la tardía, a infección de la nec
 - **Insuficiencia exocrina:** esteatorrea, pérdida de peso; considerar enzimas pancreáticas.
 - **Pancreatitis crónica:** puede aparecer tras episodios recurrentes o necrosis extensa.
 
-## 10. Cifras clave
+## 12. Cifras clave
 
 | Dato | Valor | Fuente |
 |----|----|----|
@@ -409,7 +604,7 @@ La muerte temprana se debe a falla orgánica; la tardía, a infección de la nec
 | CPRE en colangitis | \<24 h | 1 |
 | Recurrencia | 20–29% | 1 |
 
-## 11. Errores típicos
+## 13. Errores típicos
 
 1.  **Confundir intersticial con necrosante.** La intersticial no tiene necrosis parenquimatosa; la necrosante sí, y es la que se infecta.
 2.  **Decir que la amilasa es más específica que la lipasa.** Es al revés: la lipasa es más específica y persiste más.
@@ -427,7 +622,7 @@ La muerte temprana se debe a falla orgánica; la tardía, a infección de la nec
 14. **Confundir pancreatitis aguda con crónica.** La aguda es reversible; la crónica, fibrosis irreversible.
 15. **Creer que la escala de gravedad predice todo.** Ninguna es precisa en las primeras 24 h.
 
-## 12. Conceptos clave y siglas
+## 14. Conceptos clave y siglas
 
 AP  
 Pancreatitis aguda.
@@ -501,7 +696,7 @@ Patrones moleculares asociados a daño.
 Saponificación  
 Unión de ácidos grasos con calcio para formar jabones insolubles.
 
-## 13. Preguntas probables
+## 15. Preguntas probables
 
 Tapa la respuesta. Si no sale en 10 segundos, vuelve a la sección.
 
@@ -593,11 +788,11 @@ Necrosis grasa con saponificación (material azulado granular), necrosis acinar 
 
 La aguda es inflamación y necrosis con capacidad de reparación; la crónica es fibrosis y pérdida acinar irreversible. [R p. 886]
 
-## 14. Lo que tienes que poder decir en 3 líneas
+## 16. Lo que tienes que poder decir en 3 líneas
 
 “La pancreatitis aguda es una inflamación reversible del páncreas por activación intraglandular de la tripsina. La gravedad depende de la necrosis y de la falla orgánica persistente, no del dolor ni de la amilasa. La morfología va del edema y la necrosis grasa con saponificación a la hemorragia, la infección de la necrosis y las colecciones encapsuladas.”
 
-## 15. Bibliografía Q1
+## 17. Bibliografía Q1
 
 Solo se incluyen revistas verificadas en JCR/Clarivate como Q1 en su categoría. No se usó Scopus ni SCImago. El libro de Robbins se cita aparte porque no es una revista.
 
