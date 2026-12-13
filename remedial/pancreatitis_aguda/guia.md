@@ -60,7 +60,7 @@ Se necesitan **dos de tres** criterios [1]:
 | Criterio | Detalle | Comentario |
 |----|----|----|
 | Dolor típico | Epigástrico o hipocondrio izquierdo, constante, irradiado a espalda, tórax o flancos | La intensidad no se correlaciona con la gravedad |
-| Enzimas | Lipasa y/o amilasa >3 veces el límite superior normal | La lipasa es más específica y persiste más |
+| Enzimas | Lipasa y/o amilasa >3 veces el límite superior del laboratorio (orientativo: amilasa 30–110 U/L, lipasa 0–160 U/L) | La lipasa es más específica y persiste más; con lipasa de hasta 160 U/L el corte son 480 U/L |
 | Imagen | Hallazgos característicos en TC, RM o ecografía | La TC no es necesaria al ingreso si el cuadro es típico |
 
 **No confundir:** una lipasa elevada aislada, sin dolor compatible, no diagnostica pancreatitis. La elevación necesita contexto clínico [1].
@@ -304,6 +304,12 @@ La pancreatitis aguda no produce una lesión única: produce un mosaico. En un m
 - **Signos raros:** Cullen (equimosis periumbilical) y Grey Turner (equimosis en flancos) por hemorragia retroperitoneal.
 
 ### Laboratorio
+
+Los límites dependen del método y del laboratorio, así que el criterio siempre se escribe como múltiplo del límite superior local. Como orientación en adulto: **amilasa total 30 a 110 U/L** y **lipasa 0 a 160 U/L**; hay laboratorios con amilasa de 23 a 85 U/L y con lipasa de 10 a 140 U/L.
+
+> **El ×3, con números:** si el laboratorio informa lipasa hasta 160 U/L, el corte diagnóstico está en **480 U/L**. Si informa hasta 60 U/L, el corte está en 180 U/L. Dos pacientes con la misma lipasa absoluta pueden cumplir o no el criterio según el rango del laboratorio que procesó la muestra.
+
+*Valores de referencia de uso clínico habitual; no provienen de Robbins ni de las guías citadas, que definen el criterio como >3 veces el límite superior de cada laboratorio.*
 
 | Prueba | Qué aporta | Limitación |
 |----|----|----|
